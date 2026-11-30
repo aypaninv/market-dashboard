@@ -232,7 +232,7 @@ function buildNseRcrTable(table, rows) {
             openCandleChart(r.Symbol, "Y");
           };
           td.appendChild(a);
-        } else if (["BO_P", "SL_P", "W_SL", "M_SL"].includes(h) && v !== "") {
+        } else if (["W_SL", "M_SL"].includes(h) && v !== "") {
           td.innerText = Number.parseFloat(v).toFixed(1);
         } else if (["F_BO", "D_BO", "W_BO", "M_BO", "D_HA", "W_HA", "M_HA"].includes(h) && v !== "") {
           td.innerText = Math.round(parseFloat(v));

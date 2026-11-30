@@ -450,7 +450,7 @@ function getChartRowMetaFromTable(symbol, table) {
   const symbolIdx = headerNames.indexOf("SYMBOL");
   if (symbolIdx < 0) return {};
 
-  const metaFields = ["BO_P", "SL_P", "BO_TH", "SL_TH", "F_BO", "D_BO", "W_BO", "M_BO"];
+  const metaFields = ["F_BO", "D_BO", "W_BO", "M_BO"];
   const rows = [...table.querySelectorAll("tr")].slice(1);
   for (const row of rows) {
     const cells = [...row.querySelectorAll("td")];
@@ -539,8 +539,6 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
       const candleCount = CHART_CANDLE_COUNTS[tf] || 30;
       const displayRows = rows.slice(-candleCount);
       const chartMeta = {
-        boP: rowMeta.BO_P ? parseFloat(rowMeta.BO_P) : null,
-        slP: rowMeta.SL_P ? parseFloat(rowMeta.SL_P) : null,
         wSlv: sourceType === "symbol" ? computeHaStopLoss(weeklyRows, W_LOOKBACK_WEEKS) : null,
         mSlv: sourceType === "symbol" ? computeHaStopLoss(monthlyRows, M_LOOKBACK_MONTHS) : null,
       };
@@ -808,18 +806,6 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
     if (tf === "D" || tf === "W" || tf === "M") {
       drawStopLossLine(chartMeta.wSlv, "#f97316", "W_SLV");
       drawStopLossLine(chartMeta.mSlv, "#0ea5e9", "M_SLV");
-    }
-
-    if (tf === "D") {
-      if (Number.isFinite(chartMeta.boP)) {
-        const yBo = Math.min(Math.max(py(chartMeta.boP), P.t + 10), priceBottom - 10);
-        drawPricePointerLine(yBo, "#22c55e", "BO_P " + chartMeta.boP.toFixed(1));
-      }
-
-      if (Number.isFinite(chartMeta.slP)) {
-        const ySl = Math.min(Math.max(py(chartMeta.slP), P.t + 10), priceBottom - 10);
-        drawPricePointerLine(ySl, "#ef4444", "SL_P " + chartMeta.slP.toFixed(1));
-      }
     }
 
     if (showRsi) drawRsiPanel(hoverIndex);
