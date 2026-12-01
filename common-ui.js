@@ -356,6 +356,57 @@ function getRowDateLabel(row) {
   return (row?.Date || row?.Datetime || "").slice(0, 10);
 }
 
+// Trade markers: holding symbols come from the portfolio report; their buy/sell trades come from the
+// trade_buy / trade_sell reports (Qty is never published, only IC).
+const TRADE_REPORT_FILES = {
+  holdings: "portfolio_report.csv",
+  buy: "trade_buy_report.csv",
+  sell: "trade_sell_report.csv",
+};
+let tradeDataPromise = null;
+
+function loadTradeData() {
+  if (tradeDataPromise) return tradeDataPromise;
+  const fetchGrouped = file => fetch(file)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(parseOHLC); // groups rows by Symbol
+  tradeDataPromise = Promise.all([
+    fetchGrouped(TRADE_REPORT_FILES.holdings),
+    fetchGrouped(TRADE_REPORT_FILES.buy),
+    fetchGrouped(TRADE_REPORT_FILES.sell),
+  ])
+    .then(([pf, buys, sells]) => ({ holdings: new Set(Object.keys(pf)), buys, sells }))
+    .catch(() => {
+      tradeDataPromise = null; // allow retry; chart still renders without markers
+      return { holdings: new Set(), buys: {}, sells: {} };
+    });
+  return tradeDataPromise;
+}
+
+// Map candle date label -> { buy, sell } summed IC. Candle dates are period-end labels (W-FRI / BME / YE),
+// so a trade belongs to the first candle dated on/after the trade date.
+function computeTradeMarks(symbol, rows, tradeData) {
+  const marks = {};
+  if (!tradeData || !tradeData.holdings.has(symbol) || !rows || !rows.length) return marks;
+  const dates = rows.map(getRowDateLabel);
+
+  const place = (dateText, icText, kind) => {
+    const d = (dateText || "").slice(0, 10);
+    const ic = parseFloat(icText);
+    if (!d || !Number.isFinite(ic)) return;
+    const idx = dates.findIndex(x => x >= d);
+    if (idx < 0) return;                      // newer than the last candle
+    if (idx === 0 && dates[0] !== d) return;  // older than the available history
+    const key = dates[idx];
+    if (!marks[key]) marks[key] = { buy: null, sell: null };
+    marks[key][kind] = (marks[key][kind] || 0) + ic;
+  };
+
+  (tradeData.buys[symbol] || []).forEach(r => place(r.Date, r.IC, "buy"));
+  (tradeData.sells[symbol] || []).forEach(r => place(r.S_Date, r.IC, "sell"));
+  return marks;
+}
+
 function getColumnForSymbolFromTable(symbol, table, columnName) {
   if (!symbol || !table) return "";
 
@@ -471,8 +522,8 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
   chartState.symbols = getActiveTableSymbols();
   chartState.index = chartState.symbols.indexOf(symbol);
 
-  Promise.all([loadOHLC(tf, sourceType), loadOHLC("W", sourceType), loadOHLC("M", sourceType)])
-    .then(([data, weeklyData, monthlyData]) => {
+  Promise.all([loadOHLC(tf, sourceType), loadOHLC("W", sourceType), loadOHLC("M", sourceType), loadTradeData()])
+    .then(([data, weeklyData, monthlyData, tradeData]) => {
       const rows = data[symbol];
       if (!rows || !rows.length) { alert("No " + (OHLC_LABELS[tf] || tf) + " data for " + symbol); return; }
 
@@ -495,6 +546,7 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
       const chartMeta = {
         wSlv: sourceType === "symbol" ? computeHaStopLoss(weeklyRows, W_LOOKBACK_WEEKS) : null,
         mSlv: sourceType === "symbol" ? computeHaStopLoss(monthlyRows, M_LOOKBACK_MONTHS) : null,
+        trades: sourceType === "symbol" ? computeTradeMarks(symbol, rows, tradeData) : {},
       };
       window.showChart(symbol, tf, displayRows, rows, refDate, chartMeta);
       setActiveChartTfButton(tf);
@@ -561,7 +613,9 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
   const mode = chartState.chartMode || "STD";
   const visibleCandles = mode === "HA" ? toHeikinAshiSeries(candles) : candles;
   const W = canvas.width, H = canvas.height;
-  const P = { t: 22, r: 16, b: 28, l: 62 };
+  const trades = chartMeta.trades || {};
+  const hasTrades = Object.keys(trades).length > 0;
+  const P = { t: hasTrades ? 44 : 22, r: 16, b: 28, l: 62 };
   const cW = W - P.l - P.r, cH = H - P.t - P.b;
   const priceBottom = P.t + cH;
   const dark = document.body.classList.contains("dark");
@@ -638,6 +692,22 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
     ctx.fillText(tag, tx + 4, ty);
   }
 
+  // Tiny trade marker (triangle + IC label) above a candle: buy = green, sell = red.
+  function drawTradeMarker(cx, yBase, color, ic) {
+    const y = Math.max(yBase, 18);
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(cx, y);
+    ctx.lineTo(cx - 3.5, y - 6);
+    ctx.lineTo(cx + 3.5, y - 6);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.font = "bold 9px Courier New";
+    ctx.textAlign = "center";
+    ctx.fillText(String(+ic.toFixed(2)), cx, y - 8);
+  }
+
   // Thin dotted horizontal line with its label/value on top of the line (left aligned).
   function drawStopLossLine(value, color, name) {
     if (!Number.isFinite(value)) return;
@@ -688,6 +758,16 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
       ctx.strokeStyle = col;
       ctx.lineWidth = isRef ? 1.6 : 1.2;
       ctx.beginPath(); ctx.moveTo(cx, py(h)); ctx.lineTo(cx, py(l)); ctx.stroke();
+
+      const tm = trades[getRowDateLabel(c)];
+      if (tm) {
+        let yBase = py(h) - (isRef ? 20 : 4);
+        [["buy", "#16a34a"], ["sell", "#dc2626"]].forEach(([kind, color]) => {
+          if (tm[kind] == null) return;
+          drawTradeMarker(cx, yBase, color, tm[kind]);
+          yBase -= 20;
+        });
+      }
 
       const yTop = py(Math.max(o, cl));
       const bH   = Math.max(1.5, py(Math.min(o, cl)) - yTop);
