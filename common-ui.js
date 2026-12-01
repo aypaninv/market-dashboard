@@ -206,52 +206,6 @@ const W_LOOKBACK_WEEKS = 10;
 const M_LOOKBACK_MONTHS = 6;
 const TF_LOOKBACK = { D: 14, W: W_LOOKBACK_WEEKS, M: M_LOOKBACK_MONTHS, Y: 10 };
 
-// RSI sub-chart settings (keep in sync with RSI_PERIOD / RSI_MIDDLE_LIMIT in technical_symbol.py)
-const CHART_RSI_PERIOD = 14;
-const CHART_RSI_MIDDLE = 55;
-const CHART_RSI_TFS = ["D", "W", "M"];
-const CHART_RSI_GAP = 14;
-const CHART_RSI_HEIGHT = 80;
-
-function chartShowsRsi(tf) {
-  return CHART_RSI_TFS.includes(tf) && chartState.sourceType === "symbol";
-}
-
-// Wilder RSI (same as compute_rsi in technical_sector.py); returns array aligned to rows (null when unavailable)
-function computeRsiSeries(rows, period) {
-  const out = new Array(rows.length).fill(null);
-  const alpha = 1 / period;
-  let avgGain = null, avgLoss = null, count = 0;
-  let prevClose = null;
-
-  rows.forEach((row, i) => {
-    const close = +row.Close;
-    if (!Number.isFinite(close)) return;
-    if (prevClose === null) { prevClose = close; return; }
-
-    const delta = close - prevClose;
-    prevClose = close;
-    const gain = Math.max(delta, 0);
-    const loss = Math.max(-delta, 0);
-
-    if (avgGain === null) {
-      avgGain = gain;
-      avgLoss = loss;
-    } else {
-      avgGain = (1 - alpha) * avgGain + alpha * gain;
-      avgLoss = (1 - alpha) * avgLoss + alpha * loss;
-    }
-    count++;
-    if (count < period) return;
-
-    if (avgGain === 0 && avgLoss === 0) out[i] = 50;
-    else if (avgLoss === 0) out[i] = 100;
-    else out[i] = 100 - 100 / (1 + avgGain / avgLoss);
-  });
-
-  return out;
-}
-
 const OHLC_LABELS = { D: "Daily", W: "Weekly", M: "Monthly", Y: "Yearly" };
 const ohlcCache = {};
 const chartState = {
@@ -560,11 +514,10 @@ const CHART_ASPECT = 0.62;
 window.showChart = function(symbol, tf, candles, allRows, refDate, chartMeta = {}) {
   const canvas = document.getElementById("chartCanvas");
   const info = document.getElementById("chartInfo");
-  const rsiBlock = chartShowsRsi(tf) ? CHART_RSI_GAP + CHART_RSI_HEIGHT : 0;
   canvas.width  = Math.min(CHART_MAX_WIDTH, window.innerWidth - 56);
   // Wider chart, but keep the whole popup (header + info + canvas) inside the viewport height
-  const maxPriceH = Math.max(260, window.innerHeight - 170 - rsiBlock);
-  canvas.height = Math.min(Math.round(canvas.width * CHART_ASPECT), maxPriceH) + rsiBlock;
+  const maxPriceH = Math.max(260, window.innerHeight - 170);
+  canvas.height = Math.min(Math.round(canvas.width * CHART_ASPECT), maxPriceH);
   if (info) info.style.maxWidth = canvas.width + "px";
   canvas.style.display = "block";
   document.getElementById("chartTitle").textContent = buildChartTitle(symbol, tf, candles);
@@ -609,12 +562,8 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
   const visibleCandles = mode === "HA" ? toHeikinAshiSeries(candles) : candles;
   const W = canvas.width, H = canvas.height;
   const P = { t: 22, r: 16, b: 28, l: 62 };
-  const showRsi = chartShowsRsi(tf);
-  const rsiBlock = showRsi ? CHART_RSI_GAP + CHART_RSI_HEIGHT : 0;
-  const cW = W - P.l - P.r, cH = H - P.t - P.b - rsiBlock;
+  const cW = W - P.l - P.r, cH = H - P.t - P.b;
   const priceBottom = P.t + cH;
-  const rsiTop = priceBottom + CHART_RSI_GAP;
-  const rsiBottom = rsiTop + CHART_RSI_HEIGHT;
   const dark = document.body.classList.contains("dark");
   const bgC    = dark ? "#161b22" : "#ffffff";
   const gridC  = dark ? "#2b313a" : "#e5e5e5";
@@ -642,52 +591,6 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
 
   const infoEl = document.getElementById("chartInfo");
   const latest = candles[candles.length - 1] || null;
-
-  // RSI aligned to the visible candles (computed on full history for warm-up)
-  let rsiVisible = [];
-  if (showRsi) {
-    const rsiAll = computeRsiSeries(allRows || candles, CHART_RSI_PERIOD);
-    rsiVisible = rsiAll.slice(Math.max(0, rsiAll.length - n));
-  }
-
-  function drawRsiPanel(hoverIndex) {
-    const rsiY = v => rsiTop + CHART_RSI_HEIGHT * (1 - v / 100);
-    const midY = rsiY(CHART_RSI_MIDDLE);
-
-    // Middle limit (dotted)
-    ctx.strokeStyle = labelC;
-    ctx.lineWidth = 1;
-    ctx.setLineDash([2, 3]);
-    ctx.beginPath();
-    ctx.moveTo(P.l, midY);
-    ctx.lineTo(W - P.r, midY);
-    ctx.stroke();
-    ctx.setLineDash([]);
-
-    ctx.fillStyle = labelC;
-    ctx.font = "10px Courier New";
-    ctx.textAlign = "right";
-    ctx.fillText(String(CHART_RSI_MIDDLE), P.l - 5, midY + 3);
-
-    // RSI thin line
-    ctx.strokeStyle = "#ef4444";
-    ctx.lineWidth = 1;
-    ctx.beginPath();
-    let started = false;
-    rsiVisible.forEach((v, i) => {
-      if (!Number.isFinite(v)) return;
-      const x = P.l + (i + 0.5) * slotW;
-      if (!started) { ctx.moveTo(x, rsiY(v)); started = true; }
-      else ctx.lineTo(x, rsiY(v));
-    });
-    ctx.stroke();
-
-    const idx = Number.isInteger(hoverIndex) && hoverIndex >= 0 && hoverIndex < n ? hoverIndex : n - 1;
-    const cur = rsiVisible[idx];
-    ctx.fillStyle = "#ef4444";
-    ctx.textAlign = "left";
-    ctx.fillText("RSI(" + CHART_RSI_PERIOD + ") " + (Number.isFinite(cur) ? cur.toFixed(1) : "NA"), P.l + 4, rsiTop + 10);
-  }
 
   function fmt(v, d) {
     return Number.isFinite(+v) ? (+v).toFixed(d) : "NA";
@@ -807,8 +710,6 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
       drawStopLossLine(chartMeta.wSlv, "#f97316", "W_SLV");
       drawStopLossLine(chartMeta.mSlv, "#0ea5e9", "M_SLV");
     }
-
-    if (showRsi) drawRsiPanel(hoverIndex);
 
     // X-axis date labels (every ~4 candles)
     ctx.fillStyle = labelC;
