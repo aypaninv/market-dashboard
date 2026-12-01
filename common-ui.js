@@ -692,20 +692,32 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
     ctx.fillText(tag, tx + 4, ty);
   }
 
-  // Tiny trade marker (triangle + IC label) above a candle: buy = green, sell = red.
+  // Trade marker above a candle: rounded filled pill with the IC (1 decimal); buy = green, sell = red.
   function drawTradeMarker(cx, yBase, color, ic) {
-    const y = Math.max(yBase, 18);
+    const label = ic.toFixed(1);
+    ctx.font = "bold 11px Courier New";
+    const h = 16;
+    const w = Math.max(h, ctx.measureText(label).width + 10);
+    const yBottom = Math.max(yBase, 6 + h);
+    const x = cx - w / 2;
+    const y = yBottom - h;
+    const r = h / 2;
+
     ctx.fillStyle = color;
     ctx.beginPath();
-    ctx.moveTo(cx, y);
-    ctx.lineTo(cx - 3.5, y - 6);
-    ctx.lineTo(cx + 3.5, y - 6);
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.arc(x + w - r, y + r, r, -Math.PI / 2, Math.PI / 2);
+    ctx.lineTo(x + r, y + h);
+    ctx.arc(x + r, y + r, r, Math.PI / 2, Math.PI * 1.5);
     ctx.closePath();
     ctx.fill();
 
-    ctx.font = "bold 9px Courier New";
+    ctx.fillStyle = "#ffffff";
     ctx.textAlign = "center";
-    ctx.fillText(String(+ic.toFixed(2)), cx, y - 8);
+    ctx.textBaseline = "middle";
+    ctx.fillText(label, cx, y + r + 0.5);
+    ctx.textBaseline = "alphabetic";
   }
 
   // Thin dotted horizontal line with its label/value on top of the line (left aligned).
@@ -765,7 +777,7 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
         [["buy", "#16a34a"], ["sell", "#dc2626"]].forEach(([kind, color]) => {
           if (tm[kind] == null) return;
           drawTradeMarker(cx, yBase, color, tm[kind]);
-          yBase -= 20;
+          yBase -= 19;
         });
       }
 
