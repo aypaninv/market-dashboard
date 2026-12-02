@@ -114,7 +114,8 @@ window.registerTabs(addTab => {
 
 function renderTFC(data) {
   const filtered = (data || []).filter(r =>
-    toNumberTFC(r.W_HA) >= 0
+    toNumberTFC(r.W_HA) >= 0 &&
+    toNumberTFC(r.M_RS) >= 0
   );
   tfcRows = window.sortRowsByColumn(filtered, "W_HA", true);
   tfcColWidths = computeSharedColWidthsTFC(tfcRows);
