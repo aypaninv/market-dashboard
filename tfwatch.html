@@ -118,7 +118,7 @@ function renderTF(data) {
     toNumberTFW(r.W_HA) >= 0 &&
     toNumberTFW(r["D_HA"]) >= 0
   );
-  tfRows = window.sortRowsByColumn(filtered, "D_RS", true);
+  tfRows = window.sortRowsByColumn(filtered, "W_HA", true);
   tfColWidths = computeSharedColWidthsTFW(tfRows);
   tfSortState = null;
   drawTFTable();

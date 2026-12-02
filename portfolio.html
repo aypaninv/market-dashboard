@@ -133,7 +133,7 @@ const addConditionsByFolio = {
     const wHA = toNumber(d["W_HA"]);
     const ic = toNumber(d["IC"]);
     const pnl = toNumber(d["PnL"]);    
-    return ( ic < 4 && lbPert >= 8 && dHA >= 0 && wHA >= 0 && meetsPnLThreshold(ic, pnl))
+    return ( ic < 4 && dHA >= 0 && dHA <= 5  && meetsPnLThreshold(ic, pnl))
   },
   Core: d => {
     const lbPert = toNumber(d["LB_P"]);
@@ -142,7 +142,7 @@ const addConditionsByFolio = {
     const wHA = toNumber(d["W_HA"]);
     const ic = toNumber(d["IC"]);
     const pnl = toNumber(d["PnL"]);
-    return ( ic < 6 && lbPert >= 8 && dHA >= 0 && wHA >= 0 && meetsPnLThreshold(ic, pnl))
+    return ( ic < 6 && wHA >= 0 && wHA <= 2 && meetsPnLThreshold(ic, pnl))
   },
 };
 
@@ -204,8 +204,8 @@ window.registerTabs(addTab => {
 
 function getDefaultSortColumnForFolio(folio) {
   const folioBase = (folio || "").replace(/_Low$/, "");
-  if (folioBase === "Core") return "W_BO";
-  if (folioBase === "Sate" || folioBase === "Trade") return "D_BO";
+  if (folioBase === "Core") return "D_HA";
+  if (folioBase === "Sate" || folioBase === "Trade") return "D_HA";
   return "W_BO";
 }
 
