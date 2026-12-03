@@ -31,11 +31,11 @@ const NSEBO_FILTER = {
   TD: r => parseFloat(r.Trend) >= 5,
   DD_ATH: r => parseFloat(r.DD_ATH) <= 15,
   W_HA_GT: r => parseFloat(r.W_HA) >= 0,
-  W_HA_LT: r => parseFloat(r.W_HA) <= 3,
+  W_HA_LT: r => parseFloat(r.W_HA) <= 4,
 };
 
 let rawNseBo = [];
-let nseboSortState = { col: "F_BO", asc: false };
+let nseboSortState = { col: "D_HA", asc: true };
 let nseboColWidths = {};
 
 function toNumberNseBo(value) {
