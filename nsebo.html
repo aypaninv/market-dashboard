@@ -13,7 +13,7 @@ const CSV_NSEBO = "nsebo_report.csv";
 const COLS_NSEBO = [
   "Symbol","Chart","Folio",
   "DD_52W","DD_ATH",
-  "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","W_SL","M_SL",
+  "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","AW_RS","W_SL","M_SL",
   "Trend",
   "CurPrice",
   "MarketCap","Sector","SW_RS","SM_RS",
@@ -30,8 +30,9 @@ const HEADER_LABELS_NSEBO = {
 const NSEBO_FILTER = {
   TD: r => parseFloat(r.Trend) >= 5,
   DD_ATH: r => parseFloat(r.DD_ATH) <= 15,
-  W_HA_GT: r => parseFloat(r.W_HA) >= 0,
-  W_HA_LT: r => parseFloat(r.W_HA) <= 3,
+  W_RS: r => parseFloat(r.W_RS) >= 0,
+  D_HA_GT: r => parseFloat(r.D_HA) >= 0,
+  D_HA_LT: r => parseFloat(r.D_HA) <= 6,
 };
 
 let rawNseBo = [];
