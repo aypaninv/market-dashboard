@@ -26,10 +26,12 @@ const HEADER_LABELS_NSERC = {
 };
 
 const NSERC_FILTER = {
-  TD: r => parseFloat(r.Trend) >= 5,
-  DD_ATH: r => parseFloat(r.DD_ATH) > 15,
-  W_HA_GT: r => parseFloat(r.W_HA) >= 0,
-  W_HA_LT: r => parseFloat(r.W_HA) <= 4,
+  // TD: r => parseFloat(r.Trend) >= 5,
+  // DD_ATH: r => parseFloat(r.DD_ATH) > 15,
+  // W_HA_GT: r => parseFloat(r.W_HA) >= 0,
+  // W_HA_LT: r => parseFloat(r.W_HA) <= 4,
+  AW_RS: r => parseFloat(r.AW_RS) < 52,
+  W_RS: r => parseFloat(r.W_RS) >= 0,
 };
 
 let rawNseRcr = [];
