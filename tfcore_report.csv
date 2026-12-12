@@ -36,7 +36,7 @@ CAPLIPOINT,TFCore,30.8,30.8,-19,1,-4,-3,-21,-10,-2,46.7,-45,-4,-3,-12.1,-15.5,4,
 BAJAJFINSV,TFCore,11.8,14.9,-12,4,-2,2,1,-14,-4,44.1,-12,-2,-4,1.8,2.2,5,1868.6,Financials - Holding Comp,Large Cap,,1836.15,1828.65
 BLUESTARCO,TFCore,13.2,27.1,-12,-2,7,3,19,4,2,50.2,-12,-3,0,7.8,15.2,5,1762.0,Cons Disc - AC,Small Cap,,1633.93,1530.0
 BIKAJI,TFCore,34.1,50.7,-9,-9,-1,-6,-8,-64,-5,31.1,-9,-2,-5,-1.4,,4,497.0,Cons Staples - Food Products,Small Cap,,504.0,
-CARYSIL,TFCore,32.1,32.1,-19,-7,-13,-4,-61,-12,25,38.4,-49,-3,-5,,-19.7,3,869.8,Cons Disc - Elec Durables,Small Cap,,,1083.1
+CARYSIL,TFCore,32.1,32.1,-19,-7,-13,-4,-62,-12,25,38.4,-49,-3,-5,,-19.7,3,869.8,Cons Disc - Elec Durables,Small Cap,,,1083.1
 NEWGEN,TFCore,51.0,76.9,-4,-2,-8,-4,-2,-79,-12,39.5,-37,-5,-4,,-10.0,3,415.1,IT - Software & SaaS,Small Cap,,,461.25
 TRENT,TFCore,6.8,61.3,-7,-6,7,2,-2,5,-12,52.5,-7,-1,-1,0.9,7.3,7,3228.8,Cons Disc - Retail Apparel,Mid Cap,,3198.49,3008.44
 ACE,TFCore,2.8,21.5,-8,-2,6,9,24,6,2,58.8,-8,-1,-1,10.8,16.6,5,1330.0,Cap Goods - Mining Equip,Small Cap,,1200.48,1140.35
@@ -66,10 +66,10 @@ KPITTECH,TFCore,55.0,71.0,-20,-1,1,1,5,-112,-11,35.9,-20,2,-5,9.5,10.6,5,559.7,I
 LTM,TFCore,31.0,41.6,-3,-1,3,2,5,-15,-11,46.9,-3,3,-3,3.9,10.3,5,4435.4,IT - Services Lrg,Large Cap,,4268.0,4021.37
 MOLDTKPAC,TFCore,17.2,44.4,-17,-7,-3,1,-8,-3,-25,48.1,-17,-3,-5,-5.4,-3.8,3,308.55,Paper & Pkg - Rigid,Small Cap,,326.0,320.67
 PAGEIND,TFCore,28.1,42.0,-8,-2,-5,-5,-21,-18,-17,40.6,-45,-5,-5,-9.2,-17.3,5,31515.0,Textiles - Apparel,Mid Cap,,34715.0,38127.53
-PIIND,TFCore,59.8,71.6,-8,-3,-11,-8,-84,-71,-13,26.8,-48,-5,-4,,,6,1366.7,Chem - Agrochemicals,Mid Cap,,,
+PIIND,TFCore,59.8,71.6,-8,-3,-11,-8,-85,-71,-13,26.8,-48,-5,-4,,,6,1366.7,Chem - Agrochemicals,Mid Cap,,,
 PIDILITIND,TFCore,4.5,4.5,13,2,6,2,2,1,2,48.3,13,1,-4,6.3,5.5,9,1630.3,Chem - Adhesives,Large Cap,,1533.0,1545.83
 RAINBOW,TFCore,18.6,23.3,-6,-1,6,1,7,-12,-5,40.1,-6,-1,-4,1.9,-6.9,4,1311.2,Healthcare - Hospitals,Small Cap,,1287.04,1408.34
-RAJRATAN,TFCore,31.4,72.5,-15,-8,-4,-4,-61,-13,-25,43.5,-45,-4,-4,-5.4,-14.9,3,387.05,Cap Goods - Cables & Wires,Small Cap,,409.0,454.7
+RAJRATAN,TFCore,31.4,72.5,-15,-8,-4,-4,-62,-13,-25,43.5,-45,-4,-4,-5.4,-14.9,3,387.05,Cap Goods - Cables & Wires,Small Cap,,409.0,454.7
 RHIM,TFCore,30.4,61.1,-8,-6,-4,-5,-49,-71,-11,42.1,-49,-4,-4,-2.1,-1.5,5,347.6,Cap Goods - Refractories,Small Cap,,355.2,353.0
 SAKSOFT,TFCore,24.7,49.1,-2,6,2,1,6,1,-25,39.6,-2,0,-5,28.1,2.6,4,163.68,IT - Services Mid & Sml,Small Cap,,127.75,159.55
 SRF,TFCore,13.7,19.5,-3,-1,6,1,16,1,-6,42.7,-3,0,-5,5.2,3.2,6,2678.1,Chem - Perf & Indl,Large Cap,,2546.6,2595.7
@@ -110,7 +110,7 @@ VIPIND,TFCore,43.8,70.6,-17,-8,-2,-4,-64,-64,-25,31.0,-46,-5,-4,-4.8,-22.6,4,227
 ELGIEQUIP,TFCore,13.8,29.5,-18,-1,2,1,-1,-11,-3,46.7,-48,-4,-4,1.5,-3.8,5,563.0,Cap Goods - Pumps & Valves,Small Cap,,554.41,585.0
 CARBORUNIV,TFCore,20.9,41.2,-8,3,2,-3,1,-9,1,49.5,-46,2,-3,7.3,6.4,5,1083.1,Engineering,Small Cap,,1009.1,1018.1
 BLS,TFCore,26.6,54.6,1,10,2,1,7,-99,-19,40.4,1,0,-5,9.4,7.7,4,237.03,Biz Svcs - Diversified,Small Cap,,216.68,220.18
-TRITURBINE,TFCore,41.5,48.0,-20,-1,-4,-6,-21,-18,-4,36.4,-45,-3,-5,-4.5,,5,460.45,Cap Goods - Power T&D,Small Cap,,482.31,
+TRITURBINE,TFCore,41.5,48.0,-20,-1,-4,-6,-24,-18,-4,36.4,-45,-3,-5,-4.5,,5,460.45,Cap Goods - Power T&D,Small Cap,,482.31,
 ANUP,TFCore,29.5,56.2,-18,-2,5,1,-1,-23,-17,38.0,-18,-2,-5,0.7,-14.6,5,1690.3,Cap Goods - Process Equip,Small Cap,,1678.6,1980.07
 CDSL,TFCore,8.1,30.2,-9,-1,-1,2,-1,-1,9,49.7,-9,-1,-1,-0.4,11.9,4,1388.0,Financials - Exchanges,Small Cap,,1393.0,1240.8
 CAMS,TFCore,13.0,32.3,-11,-1,-1,1,-1,-19,2,44.3,-11,-1,-4,3.5,-1.6,3,727.25,Financials - Exchanges,Small Cap,,702.97,739.0
