@@ -387,7 +387,7 @@ function computeTradeMarks(symbol, rows, tradeData) {
 function getColumnForSymbolFromTable(symbol, table, columnName) {
   if (!symbol || !table) return "";
 
-  const headerCells = [...table.querySelectorAll("tr:first-child th")];
+  const headerCells = [...table.querySelectorAll("tr:first-of-type th")];
   if (!headerCells.length) return "";
 
   const colNames = headerCells.map(th => String(th.textContent || "").trim().toUpperCase());
@@ -425,7 +425,7 @@ function buildChartSubtitle(symbol) {
 function getChartRowMetaFromTable(symbol, table) {
   if (!symbol || !table) return {};
 
-  const headerCells = [...table.querySelectorAll("tr:first-child th")];
+  const headerCells = [...table.querySelectorAll("tr:first-of-type th")];
   if (!headerCells.length) return {};
 
   const headerNames = headerCells.map(th => String(th.textContent || "").trim().toUpperCase());
