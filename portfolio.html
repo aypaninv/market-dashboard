@@ -15,7 +15,8 @@ const DEFAULT_COLUMN_ORDER = [
   "IC","CC","PnL",
   "DD_52W","DD_ATH",
   "LB_D","LB_P",
-  "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","AW_RS","D9x21","W_SL","M_SL",
+  "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
+  "SL_D","SL_P","SL_VAL",
   "AvgPrice","Trend",
   "CurPrice",
   "MarketCap","Sector","SW_RS","SM_RS",
@@ -31,7 +32,8 @@ const COLUMN_ORDER_BY_FOLIO = {
     "IC","CC","PnL",
     "DD_52W","DD_ATH",
     "LB_D","LB_P",
-    "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","AW_RS","D9x21","W_SL","M_SL",
+    "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
+    "SL_D","SL_P","SL_VAL",
     "AvgPrice","Trend",
     "CurPrice",
     "MarketCap","Sector","SW_RS","SM_RS",
@@ -42,7 +44,8 @@ const COLUMN_ORDER_BY_FOLIO = {
     "IC","CC","PnL",
     "DD_52W","DD_ATH",
     "LB_D","LB_P",
-    "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","AW_RS","D9x21","W_SL","M_SL",
+    "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
+    "SL_D","SL_P","SL_VAL",
     "AvgPrice","Trend",
     "CurPrice",
     "MarketCap","Sector","SW_RS","SM_RS",
@@ -149,17 +152,13 @@ const addConditionsByFolio = {
 const trimOrExitConditionsByFolio = {
   Sate: d => {
     const pnl = toNumber(d["PnL"]);
-    const wRS = toNumber(d["W_RS"]);
-    const wSL = toNumber(d["W_SL"]);
-    const mSL = toNumber(d["M_SL"]);
-    return (pnl <= -8 || wRS < 0 || wSL < 0 || mSL < 0 );
+    const slP = toNumber(d["SL_P"]);
+    return (pnl <= -8 || slP < 0);
   },
   Core: d => {
     const pnl = toNumber(d["PnL"]);
-    const mRS = toNumber(d["M_RS"]);
-    const wSL = toNumber(d["W_SL"]);
-    const mSL = toNumber(d["M_SL"]);
-    return (pnl <= -8 || mRS < 0 || mSL < 0 || (wSL < 0 && pnl < 0));
+    const slP = toNumber(d["SL_P"]);
+    return (pnl <= -8 || slP < 0);
   },
 };
   
@@ -432,8 +431,6 @@ function renderTable(table, baseRows, sectionKey, colWidths, columnOrder) {
             openCandleChart(r.Symbol, "Y");
           };
           td.appendChild(a);
-        } else if (["W_SL", "M_SL"].includes(h) && v !== "") {
-          td.innerText = Number.parseFloat(v).toFixed(1);
         } else if (["F_BO", "D_BO", "W_BO", "M_BO", "D_HA", "W_HA", "M_HA"].includes(h) && v !== "") {
           // BO columns are discrete levels; display as integer.
           td.innerText = Math.round(parseFloat(v));
@@ -447,7 +444,7 @@ function renderTable(table, baseRows, sectionKey, colWidths, columnOrder) {
 
       if (h !== "Chart") {
         window.applyCommonCellClasses(td, h, v, {
-          profitColumns: ["PnL", "LB_P"],
+          profitColumns: ["PnL", "LB_P", "SL_P"],
         });
       }
 

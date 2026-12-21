@@ -202,9 +202,7 @@ const CHART_CANDLE_COUNTS = {
   Y: 15,
 };
 
-const W_LOOKBACK_WEEKS = 10;
-const M_LOOKBACK_MONTHS = 6;
-const TF_LOOKBACK = { D: 14, W: W_LOOKBACK_WEEKS, M: M_LOOKBACK_MONTHS, Y: 10 };
+const TF_LOOKBACK = { D: 14, W: 10, M: 6, Y: 10 };
 
 const OHLC_LABELS = { D: "Daily", W: "Weekly", M: "Monthly", Y: "Yearly" };
 const ohlcCache = {};
@@ -217,27 +215,6 @@ const chartState = {
   sourceType: "symbol",
   chartMode: "STD",
 };
-
-// HA stoploss value (SLV): within the last `lookback` HA candles (current included), take the GREEN HA candle
-// (HA close >= HA open) with the highest HA high (latest wins a tie); its HA low is the stoploss. Null when no
-// green HA candle exists in the window. Mirrors prepare_heikin_ashi_stoploss_map_df in technical_symbol.py
-// (W_LOOKBACK_CANDLE / M_LOOKBACK_CANDLE must stay in sync with W_LOOKBACK_WEEKS / M_LOOKBACK_MONTHS).
-function computeHaStopLoss(rows, lookback) {
-  if (!Array.isArray(rows) || !rows.length) return null;
-  const valid = rows.filter(r =>
-    [r.Open, r.High, r.Low, r.Close].every(v => v !== "" && v != null && Number.isFinite(Number(v)))
-  );
-  if (!valid.length) return null;
-
-  const ha = toHeikinAshiSeries(valid);
-  const recent = ha.slice(-Math.max(lookback, 1));
-  let best = null;
-  recent.forEach(c => {
-    if (c.Close < c.Open) return;
-    if (best === null || c.High >= best.High) best = c;
-  });
-  return best && Number.isFinite(best.Low) ? best.Low : null;
-}
 
 function toHeikinAshiSeries(rows) {
   if (!Array.isArray(rows) || !rows.length) return [];
@@ -455,7 +432,7 @@ function getChartRowMetaFromTable(symbol, table) {
   const symbolIdx = headerNames.indexOf("SYMBOL");
   if (symbolIdx < 0) return {};
 
-  const metaFields = ["F_BO", "D_BO", "W_BO", "M_BO"];
+  const metaFields = ["F_BO", "D_BO", "W_BO", "M_BO", "SL_VAL"];
   const rows = [...table.querySelectorAll("tr")].slice(1);
   for (const row of rows) {
     const cells = [...row.querySelectorAll("td")];
@@ -522,14 +499,12 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
   chartState.symbols = getActiveTableSymbols();
   chartState.index = chartState.symbols.indexOf(symbol);
 
-  Promise.all([loadOHLC(tf, sourceType), loadOHLC("W", sourceType), loadOHLC("M", sourceType), loadTradeData()])
-    .then(([data, weeklyData, monthlyData, tradeData]) => {
+  Promise.all([loadOHLC(tf, sourceType), loadTradeData()])
+    .then(([data, tradeData]) => {
       const rows = data[symbol];
       if (!rows || !rows.length) { alert("No " + (OHLC_LABELS[tf] || tf) + " data for " + symbol); return; }
 
       const rowMeta = getChartRowMetaFromTable(symbol, chartState.sourceTable || getActiveTable());
-      const weeklyRows = weeklyData[symbol] || [];
-      const monthlyRows = monthlyData[symbol] || [];
 
       // Reference candle for current TF: newest highest-close standard candle in the recent lookback window
       let refDate = null;
@@ -544,9 +519,8 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
       const candleCount = CHART_CANDLE_COUNTS[tf] || 30;
       const displayRows = rows.slice(-candleCount);
       const chartMeta = {
-        wSlv: sourceType === "symbol" ? computeHaStopLoss(weeklyRows, W_LOOKBACK_WEEKS) : null,
-        mSlv: sourceType === "symbol" ? computeHaStopLoss(monthlyRows, M_LOOKBACK_MONTHS) : null,
         trades: sourceType === "symbol" ? computeTradeMarks(symbol, rows, tradeData) : {},
+        slVal: sourceType === "symbol" ? parseFloat(rowMeta.SL_VAL) : NaN,
       };
       window.showChart(symbol, tf, displayRows, rows, refDate, chartMeta);
       setActiveChartTfButton(tf);
@@ -615,6 +589,8 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
   const W = canvas.width, H = canvas.height;
   const trades = chartMeta.trades || {};
   const hasTrades = Object.keys(trades).length > 0;
+  const slVal = +chartMeta.slVal;
+  const hasSL = Number.isFinite(slVal) && slVal > 0;
   const P = { t: hasTrades ? 44 : 22, r: 16, b: 28, l: 62 };
   const cW = W - P.l - P.r, cH = H - P.t - P.b;
   const priceBottom = P.t + cH;
@@ -634,6 +610,12 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
   });
 
   if (!isFinite(minP)) return;
+
+  // Keep the stop-loss line inside the visible price range
+  if (hasSL) {
+    minP = Math.min(minP, slVal);
+    maxP = Math.max(maxP, slVal);
+  }
 
   const pad = (maxP - minP) * 0.05 || 1;
   const lo = minP - pad, hi = maxP + pad, rng = hi - lo;
@@ -720,27 +702,6 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
     ctx.textBaseline = "alphabetic";
   }
 
-  // Thin dotted horizontal line with its label/value on top of the line (left aligned).
-  function drawStopLossLine(value, color, name) {
-    if (!Number.isFinite(value)) return;
-    const y = Math.min(Math.max(py(value), P.t + 12), priceBottom - 10);
-    const tag = name + " " + value.toFixed(1);
-
-    ctx.font = "10px Courier New";
-    ctx.fillStyle = color;
-    ctx.textAlign = "left";
-    ctx.fillText(tag, P.l + 6, y - 3);
-
-    ctx.strokeStyle = color;
-    ctx.lineWidth = 0.8;
-    ctx.setLineDash([2, 3]);
-    ctx.beginPath();
-    ctx.moveTo(P.l, y);
-    ctx.lineTo(W - P.r, y);
-    ctx.stroke();
-    ctx.setLineDash([]);
-  }
-
   // Horizontal grid + price labels
   function drawChart(hoverIndex) {
     ctx.fillStyle = bgC;
@@ -798,9 +759,28 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
       }
     });
 
-    if (tf === "D" || tf === "W" || tf === "M") {
-      drawStopLossLine(chartMeta.wSlv, "#f97316", "W_SLV");
-      drawStopLossLine(chartMeta.mSlv, "#0ea5e9", "M_SLV");
+    // Stop-loss: dashed line at SL_VAL with the label at the left end of the line
+    if (hasSL) {
+      const ySL = py(slVal);
+      const slColor = "#dc2626";
+      ctx.strokeStyle = slColor;
+      ctx.lineWidth = 1.2;
+      ctx.setLineDash([6, 4]);
+      ctx.beginPath();
+      ctx.moveTo(P.l, ySL);
+      ctx.lineTo(W - P.r, ySL);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      const slTag = "SL_VAL " + slVal.toFixed(1);
+      ctx.font = "bold 10px Courier New";
+      const slW = ctx.measureText(slTag).width + 8;
+      const slY = Math.max(P.t + 12, Math.min(priceBottom, ySL - 3));
+      ctx.fillStyle = dark ? "rgba(22,27,34,0.88)" : "rgba(255,255,255,0.9)";
+      ctx.fillRect(P.l + 2, slY - 11, slW, 13);
+      ctx.fillStyle = slColor;
+      ctx.textAlign = "left";
+      ctx.fillText(slTag, P.l + 6, slY - 1);
     }
 
     // X-axis date labels (every ~4 candles)
