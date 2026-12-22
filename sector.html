@@ -130,6 +130,7 @@ function renderSectorSummary() {
 function drawSectorTable(table, rows) {
   table.innerHTML = "";
   const deltaCols = new Set(["DD_RSI", "WD_RSI", "MD_RSI"]);
+  const streakCols = new Set(["SD_RS", "SW_RS", "SM_RS"]);
   const breakoutCountCols = new Set(["F_BO", "D_HA", "W_HA", "M_HA", ...HA_WEEK_COLS, "Trend"]);
   const breakoutCountsBySector = buildSectorBreakoutCounts(symbolRows);
 
@@ -213,6 +214,9 @@ function drawSectorTable(table, rows) {
         if (!isNaN(num)) {
           if (deltaCols.has(h)) {
             if (num >= 0) td.classList.add("green");
+            else if (num < 0) td.classList.add("red");
+          } else if (streakCols.has(h)) {
+            if (num > 0) td.classList.add("green");
             else if (num < 0) td.classList.add("red");
           } else {
             if (num >= 50) td.classList.add("green");
