@@ -100,7 +100,11 @@ function defaultAddCondition(d) {
   );
 }
 
-function defaultTrimOrExitCondition() {
+function defaultTrimCondition() {
+  return false;
+}
+
+function defaultExitCondition() {
   return false;
 }
 
@@ -149,16 +153,31 @@ const addConditionsByFolio = {
   },
 };
 
-const trimOrExitConditionsByFolio = {
+const trimConditionsByFolio = {
+  Sate: d => {
+    const wsl = toNumber(d["WSL"]);
+    const wHA = toNumber(d["W_HA"]);
+    return (wsl > 30 && wHA < 0);
+  },
+  Core: d => {
+    const wsl = toNumber(d["WSL"]);
+    const mHA = toNumber(d["M_HA"]);
+    return (wsl > 30 && mHA < 0);
+  },
+};
+
+const exitConditionsByFolio = {
   Sate: d => {
     const pnl = toNumber(d["PnL"]);
     const wsl = toNumber(d["WSL"]);
-    return (pnl <= -8 || wsl < 0);
+    const wHA = toNumber(d["W_HA"]);
+    return (pnl <= -8 || wsl < 0 || (pnl < 0 && wHA < 0));
   },
   Core: d => {
     const pnl = toNumber(d["PnL"]);
     const wsl = toNumber(d["WSL"]);
-    return (pnl <= -8 || wsl < 0);
+    const wHA = toNumber(d["W_HA"]);
+    return (pnl <= -8 || wsl < 0 || (pnl < 0 && wHA < 0));
   },
 };
   
@@ -166,8 +185,12 @@ function getAddCondition(folio) {
   return addConditionsByFolio[folio] || defaultAddCondition;
 }
 
-function getTrimOrExitCondition(folio) {
-  return trimOrExitConditionsByFolio[folio] || defaultTrimOrExitCondition;
+function getTrimCondition(folio) {
+  return trimConditionsByFolio[folio] || defaultTrimCondition;
+}
+
+function getExitCondition(folio) {
+  return exitConditionsByFolio[folio] || defaultExitCondition;
 }
 
 const CHART_TIMEFRAMES_PORTFOLIO = { Trade: ["D", "W", "M"], Sate: ["D", "W", "M"], Core: ["D", "W", "M"] };
@@ -272,50 +295,32 @@ function renderFolioSections(folio, folioRows) {
   const container = document.getElementById("folioSections");
   container.innerHTML = "";
 
-  // Trade folio has custom 2-section layout
-  if (folio === "Trade") {
-    const addCondition = getAddCondition(folio);
-    const trimOrExitCondition = getTrimOrExitCondition(folio);
-    const addRows = [];
-    const trimOrExitRows = [];
-    const holdRows = [];
+  const addCondition = getAddCondition(folio);
+  const trimCondition = getTrimCondition(folio);
+  const exitCondition = getExitCondition(folio);
 
-    folioRows.forEach(d => {
-      if (addCondition(d)) {
-        addRows.push(d);
-      } else if (trimOrExitCondition(d)) {
-        trimOrExitRows.push(d);
-      } else {
-        holdRows.push(d);
-      }
-    });
+  const addRows = [];
+  const trimRows = [];
+  const exitRows = [];
+  const holdRows = [];
 
-    container.appendChild(createSection("Add", sortByDefault(addRows, folio), `${folio}__Add`, true, colWidths, columnOrder));
-    container.appendChild(createSection("Trim/Exit", sortByDefault(trimOrExitRows, folio), `${folio}__Trim`, true, colWidths, columnOrder));
-    container.appendChild(createSection("Hold", sortByDefault(holdRows, folio), `${folio}__Hold`, false, colWidths, columnOrder));
-  } else {
-    // Standard section layout for other folios
-    const addCondition = getAddCondition(folio);
-    const trimOrExitCondition = getTrimOrExitCondition(folio);
+  // Precedence: Add, then Exit, then Trim, otherwise Hold.
+  folioRows.forEach(d => {
+    if (addCondition(d)) {
+      addRows.push(d);
+    } else if (exitCondition(d)) {
+      exitRows.push(d);
+    } else if (trimCondition(d)) {
+      trimRows.push(d);
+    } else {
+      holdRows.push(d);
+    }
+  });
 
-    const addRows = [];
-    const trimOrExitRows = [];
-    const holdRows = [];
-
-    folioRows.forEach(d => {
-      if (addCondition(d)) {
-        addRows.push(d);
-      } else if (trimOrExitCondition(d)) {
-        trimOrExitRows.push(d);
-      } else {
-        holdRows.push(d);
-      }
-    });
-
-    container.appendChild(createSection("Add", sortByDefault(addRows, folio), `${folio}__Add`, true, colWidths, columnOrder));
-    container.appendChild(createSection("Trim/Exit", sortByDefault(trimOrExitRows, folio), `${folio}__Trim`, true, colWidths, columnOrder));
-    container.appendChild(createSection("Hold", sortByDefault(holdRows, folio), `${folio}__Hold`, false, colWidths, columnOrder));
-  }
+  container.appendChild(createSection("Add", sortByDefault(addRows, folio), `${folio}__Add`, true, colWidths, columnOrder));
+  container.appendChild(createSection("Trim", sortByDefault(trimRows, folio), `${folio}__Trim`, true, colWidths, columnOrder));
+  container.appendChild(createSection("Exit", sortByDefault(exitRows, folio), `${folio}__Exit`, true, colWidths, columnOrder));
+  container.appendChild(createSection("Hold", sortByDefault(holdRows, folio), `${folio}__Hold`, false, colWidths, columnOrder));
 }
 
 function createSection(title, rows, sectionKey, isOpenByDefault, colWidths, columnOrder) {
