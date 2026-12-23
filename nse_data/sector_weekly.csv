@@ -140,7 +140,7 @@ Agri - Animal Feed,2026-11-27,4,32
 Agri - Animal Feed,2026-12-04,5,41
 Agri - Animal Feed,2026-12-11,6,36
 Agri - Animal Feed,2026-12-18,-1,31
-Agri - Animal Feed,2026-12-25,-2,29
+Agri - Animal Feed,2026-12-25,-2,27
 Agri - Misc,2024-04-05,1,31
 Agri - Misc,2024-04-12,2,38
 Agri - Misc,2024-04-19,3,36
@@ -426,7 +426,7 @@ Agri - Seeds & Inputs,2026-11-27,3,45
 Agri - Seeds & Inputs,2026-12-04,4,45
 Agri - Seeds & Inputs,2026-12-11,5,45
 Agri - Seeds & Inputs,2026-12-18,-1,42
-Agri - Seeds & Inputs,2026-12-25,-2,39
+Agri - Seeds & Inputs,2026-12-25,-2,40
 Agri - Sugar,2024-04-05,1,39
 Agri - Sugar,2024-04-12,2,45
 Agri - Sugar,2024-04-19,3,41
@@ -695,7 +695,7 @@ Agrichem - Fertilizers,2026-11-27,-2,38
 Agrichem - Fertilizers,2026-12-04,-3,35
 Agrichem - Fertilizers,2026-12-11,-4,34
 Agrichem - Fertilizers,2026-12-18,-5,33
-Agrichem - Fertilizers,2026-12-25,-6,31
+Agrichem - Fertilizers,2026-12-25,-6,30
 Agrichem - Protection,2024-04-05,1,43
 Agrichem - Protection,2024-04-12,2,45
 Agrichem - Protection,2024-04-19,-1,41
@@ -1124,7 +1124,7 @@ Auto - Ancs Components,2026-11-27,-1,48
 Auto - Ancs Components,2026-12-04,1,49
 Auto - Ancs Components,2026-12-11,2,50
 Auto - Ancs Components,2026-12-18,3,49
-Auto - Ancs Components,2026-12-25,-1,45
+Auto - Ancs Components,2026-12-25,-1,46
 Auto - Ancs Electricals,2024-04-05,1,51
 Auto - Ancs Electricals,2024-04-12,2,52
 Auto - Ancs Electricals,2024-04-19,3,49
@@ -1267,7 +1267,7 @@ Auto - Ancs Electricals,2026-11-27,3,58
 Auto - Ancs Electricals,2026-12-04,4,58
 Auto - Ancs Electricals,2026-12-11,5,58
 Auto - Ancs Electricals,2026-12-18,6,59
-Auto - Ancs Electricals,2026-12-25,7,58
+Auto - Ancs Electricals,2026-12-25,7,59
 Auto - Ancs Forgings,2024-04-05,1,40
 Auto - Ancs Forgings,2024-04-12,2,44
 Auto - Ancs Forgings,2024-04-19,3,44
@@ -1546,14 +1546,14 @@ Auto - Ancs Powertrain,2026-10-09,-5,53
 Auto - Ancs Powertrain,2026-10-16,-6,52
 Auto - Ancs Powertrain,2026-10-23,-7,48
 Auto - Ancs Powertrain,2026-10-30,-8,48
-Auto - Ancs Powertrain,2026-11-06,-9,52
-Auto - Ancs Powertrain,2026-11-13,-10,55
-Auto - Ancs Powertrain,2026-11-20,-11,52
-Auto - Ancs Powertrain,2026-11-27,-12,51
-Auto - Ancs Powertrain,2026-12-04,1,55
-Auto - Ancs Powertrain,2026-12-11,2,58
-Auto - Ancs Powertrain,2026-12-18,3,59
-Auto - Ancs Powertrain,2026-12-25,4,57
+Auto - Ancs Powertrain,2026-11-06,-9,46
+Auto - Ancs Powertrain,2026-11-13,-10,49
+Auto - Ancs Powertrain,2026-11-20,-11,46
+Auto - Ancs Powertrain,2026-11-27,-12,46
+Auto - Ancs Powertrain,2026-12-04,-13,49
+Auto - Ancs Powertrain,2026-12-11,1,51
+Auto - Ancs Powertrain,2026-12-18,2,52
+Auto - Ancs Powertrain,2026-12-25,3,50
 Auto - Batteries,2024-04-05,-1,42
 Auto - Batteries,2024-04-12,1,53
 Auto - Batteries,2024-04-19,2,56
@@ -1696,7 +1696,7 @@ Auto - Batteries,2026-11-27,2,45
 Auto - Batteries,2026-12-04,3,44
 Auto - Batteries,2026-12-11,4,42
 Auto - Batteries,2026-12-18,5,43
-Auto - Batteries,2026-12-25,-1,41
+Auto - Batteries,2026-12-25,6,42
 Auto - Dealerships,2024-04-05,-1,45
 Auto - Dealerships,2024-04-12,1,51
 Auto - Dealerships,2024-04-19,-1,47
@@ -1839,7 +1839,7 @@ Auto - Dealerships,2026-11-27,3,49
 Auto - Dealerships,2026-12-04,4,50
 Auto - Dealerships,2026-12-11,5,50
 Auto - Dealerships,2026-12-18,6,50
-Auto - Dealerships,2026-12-25,7,48
+Auto - Dealerships,2026-12-25,7,47
 Auto - Misc,2024-04-05,1,51
 Auto - Misc,2024-04-12,2,53
 Auto - Misc,2024-04-19,3,53
@@ -1982,7 +1982,7 @@ Auto - Misc,2026-11-27,-2,32
 Auto - Misc,2026-12-04,-3,27
 Auto - Misc,2026-12-11,-4,24
 Auto - Misc,2026-12-18,-5,23
-Auto - Misc,2026-12-25,-6,24
+Auto - Misc,2026-12-25,-6,23
 Auto - OEM 2W/3W/EV,2024-04-05,-1,68
 Auto - OEM 2W/3W/EV,2024-04-12,-2,66
 Auto - OEM 2W/3W/EV,2024-04-19,-3,61
@@ -2746,101 +2746,101 @@ Auto - Tyres,2025-02-07,-5,37
 Auto - Tyres,2025-02-14,-6,34
 Auto - Tyres,2025-02-21,-7,33
 Auto - Tyres,2025-02-28,-8,31
-Auto - Tyres,2025-03-07,-9,30
-Auto - Tyres,2025-03-14,-10,33
-Auto - Tyres,2025-03-21,1,36
-Auto - Tyres,2025-03-28,2,40
-Auto - Tyres,2025-04-04,3,38
-Auto - Tyres,2025-04-11,-1,34
-Auto - Tyres,2025-04-18,1,47
-Auto - Tyres,2025-04-25,2,51
-Auto - Tyres,2025-05-02,3,53
-Auto - Tyres,2025-05-09,4,58
-Auto - Tyres,2025-05-16,5,62
-Auto - Tyres,2025-05-23,6,63
-Auto - Tyres,2025-05-30,7,60
-Auto - Tyres,2025-06-06,8,57
-Auto - Tyres,2025-06-13,9,58
-Auto - Tyres,2025-06-20,-1,53
-Auto - Tyres,2025-06-27,-2,54
-Auto - Tyres,2025-07-04,1,59
-Auto - Tyres,2025-07-11,2,60
-Auto - Tyres,2025-07-18,3,59
-Auto - Tyres,2025-07-25,-1,56
-Auto - Tyres,2025-08-01,-2,51
+Auto - Tyres,2025-03-07,-9,28
+Auto - Tyres,2025-03-14,-10,31
+Auto - Tyres,2025-03-21,-11,33
+Auto - Tyres,2025-03-28,1,37
+Auto - Tyres,2025-04-04,2,36
+Auto - Tyres,2025-04-11,-1,32
+Auto - Tyres,2025-04-18,1,44
+Auto - Tyres,2025-04-25,2,48
+Auto - Tyres,2025-05-02,3,49
+Auto - Tyres,2025-05-09,4,53
+Auto - Tyres,2025-05-16,5,57
+Auto - Tyres,2025-05-23,6,59
+Auto - Tyres,2025-05-30,7,56
+Auto - Tyres,2025-06-06,8,54
+Auto - Tyres,2025-06-13,9,57
+Auto - Tyres,2025-06-20,10,53
+Auto - Tyres,2025-06-27,11,53
+Auto - Tyres,2025-07-04,12,58
+Auto - Tyres,2025-07-11,13,59
+Auto - Tyres,2025-07-18,14,58
+Auto - Tyres,2025-07-25,-1,55
+Auto - Tyres,2025-08-01,-2,50
 Auto - Tyres,2025-08-08,-3,47
 Auto - Tyres,2025-08-15,-4,45
 Auto - Tyres,2025-08-22,-5,47
 Auto - Tyres,2025-08-29,-6,48
 Auto - Tyres,2025-09-05,-7,50
-Auto - Tyres,2025-09-12,1,53
-Auto - Tyres,2025-09-19,2,55
-Auto - Tyres,2025-09-26,3,56
-Auto - Tyres,2025-10-03,4,53
-Auto - Tyres,2025-10-10,5,56
-Auto - Tyres,2025-10-17,6,57
-Auto - Tyres,2025-10-24,7,61
+Auto - Tyres,2025-09-12,1,54
+Auto - Tyres,2025-09-19,2,57
+Auto - Tyres,2025-09-26,3,57
+Auto - Tyres,2025-10-03,4,54
+Auto - Tyres,2025-10-10,5,55
+Auto - Tyres,2025-10-17,6,56
+Auto - Tyres,2025-10-24,7,60
 Auto - Tyres,2025-10-31,8,62
 Auto - Tyres,2025-11-07,9,62
-Auto - Tyres,2025-11-14,10,63
-Auto - Tyres,2025-11-21,11,61
-Auto - Tyres,2025-11-28,-1,58
-Auto - Tyres,2025-12-05,1,60
-Auto - Tyres,2025-12-12,-1,58
-Auto - Tyres,2025-12-19,-2,57
-Auto - Tyres,2025-12-26,-3,58
-Auto - Tyres,2026-01-02,-4,56
-Auto - Tyres,2026-01-09,-5,56
-Auto - Tyres,2026-01-16,-6,53
-Auto - Tyres,2026-01-23,-7,52
-Auto - Tyres,2026-01-30,-8,50
-Auto - Tyres,2026-02-06,1,58
-Auto - Tyres,2026-02-13,2,62
-Auto - Tyres,2026-02-20,-1,55
-Auto - Tyres,2026-02-27,-2,48
-Auto - Tyres,2026-03-06,-3,39
-Auto - Tyres,2026-03-13,-4,38
-Auto - Tyres,2026-03-20,-5,36
-Auto - Tyres,2026-03-27,-6,36
-Auto - Tyres,2026-04-03,-7,34
-Auto - Tyres,2026-04-10,-8,40
-Auto - Tyres,2026-04-17,1,48
+Auto - Tyres,2025-11-14,10,62
+Auto - Tyres,2025-11-21,11,59
+Auto - Tyres,2025-11-28,-1,56
+Auto - Tyres,2025-12-05,-2,57
+Auto - Tyres,2025-12-12,-3,55
+Auto - Tyres,2025-12-19,-4,54
+Auto - Tyres,2025-12-26,-5,55
+Auto - Tyres,2026-01-02,-6,53
+Auto - Tyres,2026-01-09,-7,53
+Auto - Tyres,2026-01-16,-8,50
+Auto - Tyres,2026-01-23,-9,49
+Auto - Tyres,2026-01-30,-10,47
+Auto - Tyres,2026-02-06,1,55
+Auto - Tyres,2026-02-13,2,59
+Auto - Tyres,2026-02-20,-1,52
+Auto - Tyres,2026-02-27,-2,46
+Auto - Tyres,2026-03-06,-3,38
+Auto - Tyres,2026-03-13,-4,37
+Auto - Tyres,2026-03-20,-5,35
+Auto - Tyres,2026-03-27,-6,34
+Auto - Tyres,2026-04-03,-7,33
+Auto - Tyres,2026-04-10,-8,39
+Auto - Tyres,2026-04-17,1,47
 Auto - Tyres,2026-04-24,2,45
 Auto - Tyres,2026-05-01,3,43
 Auto - Tyres,2026-05-08,4,43
-Auto - Tyres,2026-05-15,-1,40
-Auto - Tyres,2026-05-22,-2,38
+Auto - Tyres,2026-05-15,5,40
+Auto - Tyres,2026-05-22,-1,38
 Auto - Tyres,2026-05-29,1,43
-Auto - Tyres,2026-06-05,2,42
-Auto - Tyres,2026-06-12,-1,41
-Auto - Tyres,2026-06-19,1,50
-Auto - Tyres,2026-06-26,2,51
-Auto - Tyres,2026-07-03,3,52
-Auto - Tyres,2026-07-10,4,54
-Auto - Tyres,2026-07-17,5,49
-Auto - Tyres,2026-07-24,-1,46
-Auto - Tyres,2026-07-31,1,48
-Auto - Tyres,2026-08-07,2,52
-Auto - Tyres,2026-08-14,3,51
-Auto - Tyres,2026-08-21,-1,49
-Auto - Tyres,2026-08-28,-2,49
-Auto - Tyres,2026-09-04,-3,46
-Auto - Tyres,2026-09-11,-4,43
-Auto - Tyres,2026-09-18,-5,42
-Auto - Tyres,2026-09-25,-6,37
-Auto - Tyres,2026-10-02,-7,35
+Auto - Tyres,2026-06-05,2,41
+Auto - Tyres,2026-06-12,-1,40
+Auto - Tyres,2026-06-19,1,49
+Auto - Tyres,2026-06-26,2,50
+Auto - Tyres,2026-07-03,3,51
+Auto - Tyres,2026-07-10,4,52
+Auto - Tyres,2026-07-17,5,48
+Auto - Tyres,2026-07-24,-1,45
+Auto - Tyres,2026-07-31,1,47
+Auto - Tyres,2026-08-07,2,50
+Auto - Tyres,2026-08-14,3,49
+Auto - Tyres,2026-08-21,-1,47
+Auto - Tyres,2026-08-28,-2,47
+Auto - Tyres,2026-09-04,-3,45
+Auto - Tyres,2026-09-11,-4,41
+Auto - Tyres,2026-09-18,-5,40
+Auto - Tyres,2026-09-25,-6,36
+Auto - Tyres,2026-10-02,-7,34
 Auto - Tyres,2026-10-09,-8,34
 Auto - Tyres,2026-10-16,-9,35
 Auto - Tyres,2026-10-23,-10,33
 Auto - Tyres,2026-10-30,-11,31
-Auto - Tyres,2026-11-06,1,41
-Auto - Tyres,2026-11-13,2,48
-Auto - Tyres,2026-11-20,3,48
-Auto - Tyres,2026-11-27,4,49
-Auto - Tyres,2026-12-04,5,48
-Auto - Tyres,2026-12-11,6,48
-Auto - Tyres,2026-12-18,7,50
-Auto - Tyres,2026-12-25,8,46
+Auto - Tyres,2026-11-06,1,40
+Auto - Tyres,2026-11-13,2,46
+Auto - Tyres,2026-11-20,3,47
+Auto - Tyres,2026-11-27,4,47
+Auto - Tyres,2026-12-04,5,46
+Auto - Tyres,2026-12-11,6,46
+Auto - Tyres,2026-12-18,7,47
+Auto - Tyres,2026-12-25,8,44
 Batteries,2024-04-05,-1,46
 Batteries,2024-04-12,1,57
 Batteries,2024-04-19,2,66
@@ -3411,7 +3411,7 @@ Biz Svcs - Diversified,2026-11-27,-1,51
 Biz Svcs - Diversified,2026-12-04,-2,52
 Biz Svcs - Diversified,2026-12-11,1,53
 Biz Svcs - Diversified,2026-12-18,2,54
-Biz Svcs - Diversified,2026-12-25,3,55
+Biz Svcs - Diversified,2026-12-25,3,54
 Biz Svcs - Staffing,2024-04-05,-1,48
 Biz Svcs - Staffing,2024-04-12,1,54
 Biz Svcs - Staffing,2024-04-19,2,57
@@ -4555,7 +4555,7 @@ Build Mat - Tiles & Sanit,2026-11-27,-2,42
 Build Mat - Tiles & Sanit,2026-12-04,-3,42
 Build Mat - Tiles & Sanit,2026-12-11,-4,41
 Build Mat - Tiles & Sanit,2026-12-18,-5,38
-Build Mat - Tiles & Sanit,2026-12-25,-6,36
+Build Mat - Tiles & Sanit,2026-12-25,-6,35
 Cap Goods - Automation,2024-04-05,1,41
 Cap Goods - Automation,2024-04-12,2,48
 Cap Goods - Automation,2024-04-19,3,48
@@ -5842,7 +5842,7 @@ Cap Goods - Mining Equip,2026-11-27,-8,48
 Cap Goods - Mining Equip,2026-12-04,1,49
 Cap Goods - Mining Equip,2026-12-11,2,48
 Cap Goods - Mining Equip,2026-12-18,3,47
-Cap Goods - Mining Equip,2026-12-25,-1,46
+Cap Goods - Mining Equip,2026-12-25,4,47
 Cap Goods - Power T&D,2024-04-05,1,60
 Cap Goods - Power T&D,2024-04-12,2,61
 Cap Goods - Power T&D,2024-04-19,3,56
@@ -6399,22 +6399,22 @@ Cap Goods - Railways,2026-08-14,-5,47
 Cap Goods - Railways,2026-08-21,-6,44
 Cap Goods - Railways,2026-08-28,-7,45
 Cap Goods - Railways,2026-09-04,-8,45
-Cap Goods - Railways,2026-09-11,-9,47
-Cap Goods - Railways,2026-09-18,-10,45
-Cap Goods - Railways,2026-09-25,1,47
-Cap Goods - Railways,2026-10-02,2,47
-Cap Goods - Railways,2026-10-09,-1,44
-Cap Goods - Railways,2026-10-16,-2,42
-Cap Goods - Railways,2026-10-23,-3,38
-Cap Goods - Railways,2026-10-30,-4,35
-Cap Goods - Railways,2026-11-06,-5,39
-Cap Goods - Railways,2026-11-13,1,45
-Cap Goods - Railways,2026-11-20,2,44
+Cap Goods - Railways,2026-09-11,-9,49
+Cap Goods - Railways,2026-09-18,-10,47
+Cap Goods - Railways,2026-09-25,-11,49
+Cap Goods - Railways,2026-10-02,1,49
+Cap Goods - Railways,2026-10-09,-1,45
+Cap Goods - Railways,2026-10-16,-2,43
+Cap Goods - Railways,2026-10-23,-3,39
+Cap Goods - Railways,2026-10-30,-4,37
+Cap Goods - Railways,2026-11-06,-5,41
+Cap Goods - Railways,2026-11-13,1,46
+Cap Goods - Railways,2026-11-20,2,45
 Cap Goods - Railways,2026-11-27,3,45
-Cap Goods - Railways,2026-12-04,4,45
+Cap Goods - Railways,2026-12-04,4,46
 Cap Goods - Railways,2026-12-11,5,44
-Cap Goods - Railways,2026-12-18,6,43
-Cap Goods - Railways,2026-12-25,-1,41
+Cap Goods - Railways,2026-12-18,-1,43
+Cap Goods - Railways,2026-12-25,-2,42
 Cap Goods - Refractories,2024-04-05,1,44
 Cap Goods - Refractories,2024-04-12,2,48
 Cap Goods - Refractories,2024-04-19,3,47
@@ -6557,7 +6557,7 @@ Cap Goods - Refractories,2026-11-27,-18,44
 Cap Goods - Refractories,2026-12-04,-19,44
 Cap Goods - Refractories,2026-12-11,-20,44
 Cap Goods - Refractories,2026-12-18,-21,41
-Cap Goods - Refractories,2026-12-25,-22,37
+Cap Goods - Refractories,2026-12-25,-22,38
 Chem - Adhesives,2024-04-05,1,52
 Chem - Adhesives,2024-04-12,2,53
 Chem - Adhesives,2024-04-19,-1,46
@@ -7415,7 +7415,7 @@ Chem - F&F,2026-11-27,-6,49
 Chem - F&F,2026-12-04,-7,51
 Chem - F&F,2026-12-11,-8,52
 Chem - F&F,2026-12-18,-9,49
-Chem - F&F,2026-12-25,-10,46
+Chem - F&F,2026-12-25,-10,47
 Chem - Fertilizers,2024-04-05,-1,40
 Chem - Fertilizers,2024-04-12,1,44
 Chem - Fertilizers,2024-04-19,2,41
@@ -8130,7 +8130,7 @@ Chem - Plastics & Rubber,2026-11-27,-15,48
 Chem - Plastics & Rubber,2026-12-04,-16,49
 Chem - Plastics & Rubber,2026-12-11,-17,48
 Chem - Plastics & Rubber,2026-12-18,-18,49
-Chem - Plastics & Rubber,2026-12-25,-19,48
+Chem - Plastics & Rubber,2026-12-25,-19,49
 Chem - Surfactants,2024-04-05,1,37
 Chem - Surfactants,2024-04-12,2,44
 Chem - Surfactants,2024-04-19,3,44
@@ -8416,7 +8416,7 @@ Chemicals - Bulk,2026-11-27,-9,34
 Chemicals - Bulk,2026-12-04,-10,33
 Chemicals - Bulk,2026-12-11,-11,36
 Chemicals - Bulk,2026-12-18,-12,33
-Chemicals - Bulk,2026-12-25,-13,28
+Chemicals - Bulk,2026-12-25,-13,29
 Chemicals - Misc,2024-04-05,1,41
 Chemicals - Misc,2024-04-12,2,42
 Chemicals - Misc,2024-04-19,3,40
@@ -9030,7 +9030,7 @@ Cons Disc - AC,2026-11-27,4,50
 Cons Disc - AC,2026-12-04,5,48
 Cons Disc - AC,2026-12-11,6,49
 Cons Disc - AC,2026-12-18,7,47
-Cons Disc - AC,2026-12-25,8,45
+Cons Disc - AC,2026-12-25,8,44
 Cons Disc - EMS,2024-04-05,1,40
 Cons Disc - EMS,2024-04-12,2,42
 Cons Disc - EMS,2024-04-19,3,41
@@ -9316,7 +9316,7 @@ Cons Disc - Education & Edtech,2026-11-27,-18,41
 Cons Disc - Education & Edtech,2026-12-04,-19,41
 Cons Disc - Education & Edtech,2026-12-11,1,42
 Cons Disc - Education & Edtech,2026-12-18,2,41
-Cons Disc - Education & Edtech,2026-12-25,-1,39
+Cons Disc - Education & Edtech,2026-12-25,-1,40
 Cons Disc - Elec Durables,2024-04-05,1,38
 Cons Disc - Elec Durables,2024-04-12,2,42
 Cons Disc - Elec Durables,2024-04-19,3,40
@@ -9899,14 +9899,14 @@ Cons Disc - Hotels,2024-05-17,-2,50
 Cons Disc - Hotels,2024-05-24,-3,51
 Cons Disc - Hotels,2024-05-31,-4,47
 Cons Disc - Hotels,2024-06-07,-5,45
-Cons Disc - Hotels,2024-06-14,-6,50
+Cons Disc - Hotels,2024-06-14,-6,51
 Cons Disc - Hotels,2024-06-21,1,53
 Cons Disc - Hotels,2024-06-28,2,53
 Cons Disc - Hotels,2024-07-05,3,52
 Cons Disc - Hotels,2024-07-12,4,51
-Cons Disc - Hotels,2024-07-19,-1,47
+Cons Disc - Hotels,2024-07-19,-1,48
 Cons Disc - Hotels,2024-07-26,-2,49
-Cons Disc - Hotels,2024-08-02,1,55
+Cons Disc - Hotels,2024-08-02,1,54
 Cons Disc - Hotels,2024-08-09,-1,49
 Cons Disc - Hotels,2024-08-16,-2,48
 Cons Disc - Hotels,2024-08-23,-3,49
@@ -9914,49 +9914,49 @@ Cons Disc - Hotels,2024-08-30,-4,51
 Cons Disc - Hotels,2024-09-06,1,53
 Cons Disc - Hotels,2024-09-13,2,53
 Cons Disc - Hotels,2024-09-20,-1,51
-Cons Disc - Hotels,2024-09-27,1,49
-Cons Disc - Hotels,2024-10-04,-1,49
-Cons Disc - Hotels,2024-10-11,-2,49
-Cons Disc - Hotels,2024-10-18,1,50
+Cons Disc - Hotels,2024-09-27,-2,49
+Cons Disc - Hotels,2024-10-04,-3,49
+Cons Disc - Hotels,2024-10-11,-4,49
+Cons Disc - Hotels,2024-10-18,1,49
 Cons Disc - Hotels,2024-10-25,-1,44
 Cons Disc - Hotels,2024-11-01,-2,45
-Cons Disc - Hotels,2024-11-08,-3,48
+Cons Disc - Hotels,2024-11-08,-3,49
 Cons Disc - Hotels,2024-11-15,-4,47
 Cons Disc - Hotels,2024-11-22,-5,45
-Cons Disc - Hotels,2024-11-29,1,50
+Cons Disc - Hotels,2024-11-29,1,51
 Cons Disc - Hotels,2024-12-06,2,56
 Cons Disc - Hotels,2024-12-13,3,60
-Cons Disc - Hotels,2024-12-20,4,59
+Cons Disc - Hotels,2024-12-20,4,60
 Cons Disc - Hotels,2024-12-27,5,60
-Cons Disc - Hotels,2025-01-03,6,62
-Cons Disc - Hotels,2025-01-10,7,58
+Cons Disc - Hotels,2025-01-03,6,63
+Cons Disc - Hotels,2025-01-10,7,59
 Cons Disc - Hotels,2025-01-17,-1,51
-Cons Disc - Hotels,2025-01-24,-2,50
+Cons Disc - Hotels,2025-01-24,-2,51
 Cons Disc - Hotels,2025-01-31,-3,46
 Cons Disc - Hotels,2025-02-07,-4,49
 Cons Disc - Hotels,2025-02-14,-5,46
-Cons Disc - Hotels,2025-02-21,-6,43
-Cons Disc - Hotels,2025-02-28,-7,43
-Cons Disc - Hotels,2025-03-07,-8,43
-Cons Disc - Hotels,2025-03-14,-9,47
-Cons Disc - Hotels,2025-03-21,1,48
-Cons Disc - Hotels,2025-03-28,2,49
-Cons Disc - Hotels,2025-04-04,3,46
-Cons Disc - Hotels,2025-04-11,-1,42
+Cons Disc - Hotels,2025-02-21,-6,44
+Cons Disc - Hotels,2025-02-28,-7,44
+Cons Disc - Hotels,2025-03-07,-8,45
+Cons Disc - Hotels,2025-03-14,-9,48
+Cons Disc - Hotels,2025-03-21,1,50
+Cons Disc - Hotels,2025-03-28,2,50
+Cons Disc - Hotels,2025-04-04,-1,47
+Cons Disc - Hotels,2025-04-11,-2,43
 Cons Disc - Hotels,2025-04-18,1,50
 Cons Disc - Hotels,2025-04-25,2,52
 Cons Disc - Hotels,2025-05-02,3,49
 Cons Disc - Hotels,2025-05-09,-1,47
 Cons Disc - Hotels,2025-05-16,1,51
 Cons Disc - Hotels,2025-05-23,2,54
-Cons Disc - Hotels,2025-05-30,3,54
+Cons Disc - Hotels,2025-05-30,3,55
 Cons Disc - Hotels,2025-06-06,4,54
 Cons Disc - Hotels,2025-06-13,5,53
 Cons Disc - Hotels,2025-06-20,6,51
 Cons Disc - Hotels,2025-06-27,-1,51
-Cons Disc - Hotels,2025-07-04,1,53
+Cons Disc - Hotels,2025-07-04,1,52
 Cons Disc - Hotels,2025-07-11,2,54
-Cons Disc - Hotels,2025-07-18,3,58
+Cons Disc - Hotels,2025-07-18,3,57
 Cons Disc - Hotels,2025-07-25,4,58
 Cons Disc - Hotels,2025-08-01,-1,54
 Cons Disc - Hotels,2025-08-08,-2,52
@@ -9967,12 +9967,12 @@ Cons Disc - Hotels,2025-09-05,3,56
 Cons Disc - Hotels,2025-09-12,4,58
 Cons Disc - Hotels,2025-09-19,5,56
 Cons Disc - Hotels,2025-09-26,-1,53
-Cons Disc - Hotels,2025-10-03,-2,51
+Cons Disc - Hotels,2025-10-03,-2,50
 Cons Disc - Hotels,2025-10-10,-3,51
 Cons Disc - Hotels,2025-10-17,-4,49
 Cons Disc - Hotels,2025-10-24,-5,49
 Cons Disc - Hotels,2025-10-31,-6,49
-Cons Disc - Hotels,2025-11-07,-7,46
+Cons Disc - Hotels,2025-11-07,-7,47
 Cons Disc - Hotels,2025-11-14,-8,43
 Cons Disc - Hotels,2025-11-21,-9,42
 Cons Disc - Hotels,2025-11-28,-10,41
@@ -9980,7 +9980,7 @@ Cons Disc - Hotels,2025-12-05,-11,41
 Cons Disc - Hotels,2025-12-12,-12,38
 Cons Disc - Hotels,2025-12-19,-13,38
 Cons Disc - Hotels,2025-12-26,-14,41
-Cons Disc - Hotels,2026-01-02,-15,42
+Cons Disc - Hotels,2026-01-02,-15,43
 Cons Disc - Hotels,2026-01-09,1,43
 Cons Disc - Hotels,2026-01-16,-1,40
 Cons Disc - Hotels,2026-01-23,-2,36
@@ -9990,48 +9990,48 @@ Cons Disc - Hotels,2026-02-13,1,39
 Cons Disc - Hotels,2026-02-20,-1,38
 Cons Disc - Hotels,2026-02-27,-2,37
 Cons Disc - Hotels,2026-03-06,-3,34
-Cons Disc - Hotels,2026-03-13,-4,32
-Cons Disc - Hotels,2026-03-20,-5,30
+Cons Disc - Hotels,2026-03-13,-4,31
+Cons Disc - Hotels,2026-03-20,-5,29
 Cons Disc - Hotels,2026-03-27,-6,27
 Cons Disc - Hotels,2026-04-03,-7,27
 Cons Disc - Hotels,2026-04-10,1,37
 Cons Disc - Hotels,2026-04-17,2,44
 Cons Disc - Hotels,2026-04-24,3,44
-Cons Disc - Hotels,2026-05-01,4,43
+Cons Disc - Hotels,2026-05-01,4,42
 Cons Disc - Hotels,2026-05-08,5,45
 Cons Disc - Hotels,2026-05-15,6,41
 Cons Disc - Hotels,2026-05-22,7,41
 Cons Disc - Hotels,2026-05-29,8,43
 Cons Disc - Hotels,2026-06-05,9,43
-Cons Disc - Hotels,2026-06-12,10,41
+Cons Disc - Hotels,2026-06-12,10,42
 Cons Disc - Hotels,2026-06-19,11,48
 Cons Disc - Hotels,2026-06-26,12,49
 Cons Disc - Hotels,2026-07-03,13,48
 Cons Disc - Hotels,2026-07-10,14,49
-Cons Disc - Hotels,2026-07-17,15,48
+Cons Disc - Hotels,2026-07-17,15,49
 Cons Disc - Hotels,2026-07-24,16,46
 Cons Disc - Hotels,2026-07-31,17,46
-Cons Disc - Hotels,2026-08-07,18,46
+Cons Disc - Hotels,2026-08-07,18,47
 Cons Disc - Hotels,2026-08-14,-1,45
 Cons Disc - Hotels,2026-08-21,-2,44
 Cons Disc - Hotels,2026-08-28,-3,45
 Cons Disc - Hotels,2026-09-04,-4,45
 Cons Disc - Hotels,2026-09-11,-5,45
 Cons Disc - Hotels,2026-09-18,-6,44
-Cons Disc - Hotels,2026-09-25,1,46
-Cons Disc - Hotels,2026-10-02,-1,44
-Cons Disc - Hotels,2026-10-09,-2,43
-Cons Disc - Hotels,2026-10-16,-3,44
-Cons Disc - Hotels,2026-10-23,-4,44
-Cons Disc - Hotels,2026-10-30,-5,42
-Cons Disc - Hotels,2026-11-06,1,47
+Cons Disc - Hotels,2026-09-25,-7,45
+Cons Disc - Hotels,2026-10-02,-8,43
+Cons Disc - Hotels,2026-10-09,-9,43
+Cons Disc - Hotels,2026-10-16,-10,44
+Cons Disc - Hotels,2026-10-23,-11,43
+Cons Disc - Hotels,2026-10-30,-12,41
+Cons Disc - Hotels,2026-11-06,1,46
 Cons Disc - Hotels,2026-11-13,2,50
 Cons Disc - Hotels,2026-11-20,3,50
-Cons Disc - Hotels,2026-11-27,4,51
-Cons Disc - Hotels,2026-12-04,5,52
-Cons Disc - Hotels,2026-12-11,6,52
-Cons Disc - Hotels,2026-12-18,7,52
-Cons Disc - Hotels,2026-12-25,8,49
+Cons Disc - Hotels,2026-11-27,4,50
+Cons Disc - Hotels,2026-12-04,5,51
+Cons Disc - Hotels,2026-12-11,6,51
+Cons Disc - Hotels,2026-12-18,7,51
+Cons Disc - Hotels,2026-12-25,8,48
 Cons Disc - Lifestyle,2024-04-05,1,31
 Cons Disc - Lifestyle,2024-04-12,2,37
 Cons Disc - Lifestyle,2024-04-19,3,40
@@ -10101,79 +10101,79 @@ Cons Disc - Lifestyle,2025-07-04,12,49
 Cons Disc - Lifestyle,2025-07-11,13,51
 Cons Disc - Lifestyle,2025-07-18,14,51
 Cons Disc - Lifestyle,2025-07-25,15,50
-Cons Disc - Lifestyle,2025-08-01,-1,47
-Cons Disc - Lifestyle,2025-08-08,-2,46
-Cons Disc - Lifestyle,2025-08-15,-3,41
-Cons Disc - Lifestyle,2025-08-22,-4,41
-Cons Disc - Lifestyle,2025-08-29,-5,42
-Cons Disc - Lifestyle,2025-09-05,-6,43
-Cons Disc - Lifestyle,2025-09-12,-7,45
-Cons Disc - Lifestyle,2025-09-19,1,51
-Cons Disc - Lifestyle,2025-09-26,2,54
-Cons Disc - Lifestyle,2025-10-03,3,52
-Cons Disc - Lifestyle,2025-10-10,4,53
-Cons Disc - Lifestyle,2025-10-17,5,52
-Cons Disc - Lifestyle,2025-10-24,6,50
-Cons Disc - Lifestyle,2025-10-31,7,50
-Cons Disc - Lifestyle,2025-11-07,-1,48
-Cons Disc - Lifestyle,2025-11-14,-2,49
-Cons Disc - Lifestyle,2025-11-21,-3,49
-Cons Disc - Lifestyle,2025-11-28,-4,49
-Cons Disc - Lifestyle,2025-12-05,-5,47
-Cons Disc - Lifestyle,2025-12-12,-6,43
-Cons Disc - Lifestyle,2025-12-19,-7,44
-Cons Disc - Lifestyle,2025-12-26,-8,48
-Cons Disc - Lifestyle,2026-01-02,1,49
-Cons Disc - Lifestyle,2026-01-09,-1,47
-Cons Disc - Lifestyle,2026-01-16,-2,44
-Cons Disc - Lifestyle,2026-01-23,-3,39
-Cons Disc - Lifestyle,2026-01-30,-4,38
-Cons Disc - Lifestyle,2026-02-06,-5,42
-Cons Disc - Lifestyle,2026-02-13,-6,43
-Cons Disc - Lifestyle,2026-02-20,-7,38
-Cons Disc - Lifestyle,2026-02-27,-8,37
-Cons Disc - Lifestyle,2026-03-06,-9,33
-Cons Disc - Lifestyle,2026-03-13,-10,32
-Cons Disc - Lifestyle,2026-03-20,-11,30
-Cons Disc - Lifestyle,2026-03-27,-12,28
-Cons Disc - Lifestyle,2026-04-03,-13,27
-Cons Disc - Lifestyle,2026-04-10,-14,32
-Cons Disc - Lifestyle,2026-04-17,1,37
-Cons Disc - Lifestyle,2026-04-24,-1,34
-Cons Disc - Lifestyle,2026-05-01,-2,31
-Cons Disc - Lifestyle,2026-05-08,1,35
-Cons Disc - Lifestyle,2026-05-15,2,33
-Cons Disc - Lifestyle,2026-05-22,3,33
-Cons Disc - Lifestyle,2026-05-29,4,33
-Cons Disc - Lifestyle,2026-06-05,5,40
-Cons Disc - Lifestyle,2026-06-12,6,36
-Cons Disc - Lifestyle,2026-06-19,7,40
-Cons Disc - Lifestyle,2026-06-26,8,38
-Cons Disc - Lifestyle,2026-07-03,9,39
-Cons Disc - Lifestyle,2026-07-10,10,42
-Cons Disc - Lifestyle,2026-07-17,11,42
-Cons Disc - Lifestyle,2026-07-24,12,40
-Cons Disc - Lifestyle,2026-07-31,13,39
-Cons Disc - Lifestyle,2026-08-07,14,39
-Cons Disc - Lifestyle,2026-08-14,-1,38
-Cons Disc - Lifestyle,2026-08-21,-2,37
-Cons Disc - Lifestyle,2026-08-28,-3,38
-Cons Disc - Lifestyle,2026-09-04,1,39
-Cons Disc - Lifestyle,2026-09-11,2,39
-Cons Disc - Lifestyle,2026-09-18,-1,37
-Cons Disc - Lifestyle,2026-09-25,-2,36
-Cons Disc - Lifestyle,2026-10-02,-3,33
-Cons Disc - Lifestyle,2026-10-09,-4,30
-Cons Disc - Lifestyle,2026-10-16,-5,29
-Cons Disc - Lifestyle,2026-10-23,-6,28
-Cons Disc - Lifestyle,2026-10-30,-7,26
-Cons Disc - Lifestyle,2026-11-06,-8,25
-Cons Disc - Lifestyle,2026-11-13,-9,28
-Cons Disc - Lifestyle,2026-11-20,-10,30
-Cons Disc - Lifestyle,2026-11-27,1,34
-Cons Disc - Lifestyle,2026-12-04,2,35
-Cons Disc - Lifestyle,2026-12-11,3,33
-Cons Disc - Lifestyle,2026-12-18,4,34
+Cons Disc - Lifestyle,2025-08-01,-1,58
+Cons Disc - Lifestyle,2025-08-08,-2,56
+Cons Disc - Lifestyle,2025-08-15,-3,52
+Cons Disc - Lifestyle,2025-08-22,-4,52
+Cons Disc - Lifestyle,2025-08-29,-5,53
+Cons Disc - Lifestyle,2025-09-05,-6,54
+Cons Disc - Lifestyle,2025-09-12,-7,54
+Cons Disc - Lifestyle,2025-09-19,1,58
+Cons Disc - Lifestyle,2025-09-26,2,61
+Cons Disc - Lifestyle,2025-10-03,3,59
+Cons Disc - Lifestyle,2025-10-10,4,59
+Cons Disc - Lifestyle,2025-10-17,5,58
+Cons Disc - Lifestyle,2025-10-24,6,57
+Cons Disc - Lifestyle,2025-10-31,7,57
+Cons Disc - Lifestyle,2025-11-07,-1,55
+Cons Disc - Lifestyle,2025-11-14,-2,55
+Cons Disc - Lifestyle,2025-11-21,-3,55
+Cons Disc - Lifestyle,2025-11-28,-4,54
+Cons Disc - Lifestyle,2025-12-05,-5,53
+Cons Disc - Lifestyle,2025-12-12,-6,49
+Cons Disc - Lifestyle,2025-12-19,-7,49
+Cons Disc - Lifestyle,2025-12-26,-8,53
+Cons Disc - Lifestyle,2026-01-02,1,54
+Cons Disc - Lifestyle,2026-01-09,-1,52
+Cons Disc - Lifestyle,2026-01-16,-2,50
+Cons Disc - Lifestyle,2026-01-23,-3,45
+Cons Disc - Lifestyle,2026-01-30,-4,44
+Cons Disc - Lifestyle,2026-02-06,-5,47
+Cons Disc - Lifestyle,2026-02-13,-6,48
+Cons Disc - Lifestyle,2026-02-20,-7,43
+Cons Disc - Lifestyle,2026-02-27,-8,42
+Cons Disc - Lifestyle,2026-03-06,-9,40
+Cons Disc - Lifestyle,2026-03-13,-10,38
+Cons Disc - Lifestyle,2026-03-20,-11,36
+Cons Disc - Lifestyle,2026-03-27,-12,34
+Cons Disc - Lifestyle,2026-04-03,-13,33
+Cons Disc - Lifestyle,2026-04-10,-14,39
+Cons Disc - Lifestyle,2026-04-17,1,45
+Cons Disc - Lifestyle,2026-04-24,2,41
+Cons Disc - Lifestyle,2026-05-01,-1,39
+Cons Disc - Lifestyle,2026-05-08,1,41
+Cons Disc - Lifestyle,2026-05-15,2,40
+Cons Disc - Lifestyle,2026-05-22,3,39
+Cons Disc - Lifestyle,2026-05-29,4,39
+Cons Disc - Lifestyle,2026-06-05,5,45
+Cons Disc - Lifestyle,2026-06-12,6,42
+Cons Disc - Lifestyle,2026-06-19,7,45
+Cons Disc - Lifestyle,2026-06-26,8,43
+Cons Disc - Lifestyle,2026-07-03,9,44
+Cons Disc - Lifestyle,2026-07-10,10,46
+Cons Disc - Lifestyle,2026-07-17,11,46
+Cons Disc - Lifestyle,2026-07-24,12,44
+Cons Disc - Lifestyle,2026-07-31,-1,43
+Cons Disc - Lifestyle,2026-08-07,1,44
+Cons Disc - Lifestyle,2026-08-14,-1,42
+Cons Disc - Lifestyle,2026-08-21,-2,41
+Cons Disc - Lifestyle,2026-08-28,-3,42
+Cons Disc - Lifestyle,2026-09-04,-4,43
+Cons Disc - Lifestyle,2026-09-11,1,44
+Cons Disc - Lifestyle,2026-09-18,-1,39
+Cons Disc - Lifestyle,2026-09-25,-2,39
+Cons Disc - Lifestyle,2026-10-02,-3,37
+Cons Disc - Lifestyle,2026-10-09,-4,34
+Cons Disc - Lifestyle,2026-10-16,-5,33
+Cons Disc - Lifestyle,2026-10-23,-6,31
+Cons Disc - Lifestyle,2026-10-30,-7,30
+Cons Disc - Lifestyle,2026-11-06,-8,30
+Cons Disc - Lifestyle,2026-11-13,-9,32
+Cons Disc - Lifestyle,2026-11-20,-10,34
+Cons Disc - Lifestyle,2026-11-27,1,36
+Cons Disc - Lifestyle,2026-12-04,2,37
+Cons Disc - Lifestyle,2026-12-11,3,35
+Cons Disc - Lifestyle,2026-12-18,4,35
 Cons Disc - Lifestyle,2026-12-25,5,34
 Cons Disc - QSR,2024-04-05,1,33
 Cons Disc - QSR,2024-04-12,2,36
@@ -10317,7 +10317,7 @@ Cons Disc - QSR,2026-11-27,-9,51
 Cons Disc - QSR,2026-12-04,-10,51
 Cons Disc - QSR,2026-12-11,-11,52
 Cons Disc - QSR,2026-12-18,-12,51
-Cons Disc - QSR,2026-12-25,-13,47
+Cons Disc - QSR,2026-12-25,-13,48
 Cons Disc - Retail Apparel,2024-04-05,1,47
 Cons Disc - Retail Apparel,2024-04-12,2,47
 Cons Disc - Retail Apparel,2024-04-19,3,45
@@ -10460,7 +10460,7 @@ Cons Disc - Retail Apparel,2026-11-27,4,41
 Cons Disc - Retail Apparel,2026-12-04,5,42
 Cons Disc - Retail Apparel,2026-12-11,6,42
 Cons Disc - Retail Apparel,2026-12-18,7,41
-Cons Disc - Retail Apparel,2026-12-25,8,40
+Cons Disc - Retail Apparel,2026-12-25,8,39
 Cons Disc - Retail Grocery,2024-04-05,1,50
 Cons Disc - Retail Grocery,2024-04-12,2,61
 Cons Disc - Retail Grocery,2024-04-19,3,59
@@ -10497,113 +10497,113 @@ Cons Disc - Retail Grocery,2024-11-15,-7,47
 Cons Disc - Retail Grocery,2024-11-22,-8,46
 Cons Disc - Retail Grocery,2024-11-29,-9,49
 Cons Disc - Retail Grocery,2024-12-06,-10,52
-Cons Disc - Retail Grocery,2024-12-13,-11,54
-Cons Disc - Retail Grocery,2024-12-20,-12,52
-Cons Disc - Retail Grocery,2024-12-27,-13,51
+Cons Disc - Retail Grocery,2024-12-13,-11,55
+Cons Disc - Retail Grocery,2024-12-20,-12,54
+Cons Disc - Retail Grocery,2024-12-27,-13,53
 Cons Disc - Retail Grocery,2025-01-03,1,56
 Cons Disc - Retail Grocery,2025-01-10,2,55
-Cons Disc - Retail Grocery,2025-01-17,-1,50
+Cons Disc - Retail Grocery,2025-01-17,-1,51
 Cons Disc - Retail Grocery,2025-01-24,-2,49
 Cons Disc - Retail Grocery,2025-01-31,-3,48
 Cons Disc - Retail Grocery,2025-02-07,1,55
 Cons Disc - Retail Grocery,2025-02-14,-1,52
 Cons Disc - Retail Grocery,2025-02-21,-2,41
-Cons Disc - Retail Grocery,2025-02-28,-3,40
-Cons Disc - Retail Grocery,2025-03-07,-4,41
-Cons Disc - Retail Grocery,2025-03-14,-5,42
-Cons Disc - Retail Grocery,2025-03-21,-6,44
+Cons Disc - Retail Grocery,2025-02-28,-3,41
+Cons Disc - Retail Grocery,2025-03-07,-4,42
+Cons Disc - Retail Grocery,2025-03-14,-5,43
+Cons Disc - Retail Grocery,2025-03-21,-6,45
 Cons Disc - Retail Grocery,2025-03-28,1,47
 Cons Disc - Retail Grocery,2025-04-04,2,51
 Cons Disc - Retail Grocery,2025-04-11,3,49
 Cons Disc - Retail Grocery,2025-04-18,4,52
 Cons Disc - Retail Grocery,2025-04-25,5,54
 Cons Disc - Retail Grocery,2025-05-02,6,51
-Cons Disc - Retail Grocery,2025-05-09,7,48
-Cons Disc - Retail Grocery,2025-05-16,8,52
+Cons Disc - Retail Grocery,2025-05-09,7,49
+Cons Disc - Retail Grocery,2025-05-16,8,53
 Cons Disc - Retail Grocery,2025-05-23,9,53
 Cons Disc - Retail Grocery,2025-05-30,10,53
 Cons Disc - Retail Grocery,2025-06-06,11,53
 Cons Disc - Retail Grocery,2025-06-13,12,54
-Cons Disc - Retail Grocery,2025-06-20,13,54
-Cons Disc - Retail Grocery,2025-06-27,14,56
-Cons Disc - Retail Grocery,2025-07-04,15,56
-Cons Disc - Retail Grocery,2025-07-11,16,55
-Cons Disc - Retail Grocery,2025-07-18,17,55
-Cons Disc - Retail Grocery,2025-07-25,-1,54
-Cons Disc - Retail Grocery,2025-08-01,-2,53
-Cons Disc - Retail Grocery,2025-08-08,-3,51
-Cons Disc - Retail Grocery,2025-08-15,-4,52
-Cons Disc - Retail Grocery,2025-08-22,1,56
+Cons Disc - Retail Grocery,2025-06-20,13,53
+Cons Disc - Retail Grocery,2025-06-27,14,55
+Cons Disc - Retail Grocery,2025-07-04,15,55
+Cons Disc - Retail Grocery,2025-07-11,-1,54
+Cons Disc - Retail Grocery,2025-07-18,-2,54
+Cons Disc - Retail Grocery,2025-07-25,-3,53
+Cons Disc - Retail Grocery,2025-08-01,-4,52
+Cons Disc - Retail Grocery,2025-08-08,-5,52
+Cons Disc - Retail Grocery,2025-08-15,-6,52
+Cons Disc - Retail Grocery,2025-08-22,1,57
 Cons Disc - Retail Grocery,2025-08-29,2,57
 Cons Disc - Retail Grocery,2025-09-05,3,56
 Cons Disc - Retail Grocery,2025-09-12,4,55
-Cons Disc - Retail Grocery,2025-09-19,5,57
-Cons Disc - Retail Grocery,2025-09-26,6,56
-Cons Disc - Retail Grocery,2025-10-03,7,57
-Cons Disc - Retail Grocery,2025-10-10,8,58
-Cons Disc - Retail Grocery,2025-10-17,-1,55
-Cons Disc - Retail Grocery,2025-10-24,-2,54
-Cons Disc - Retail Grocery,2025-10-31,-3,54
-Cons Disc - Retail Grocery,2025-11-07,-4,52
-Cons Disc - Retail Grocery,2025-11-14,-5,49
-Cons Disc - Retail Grocery,2025-11-21,-6,48
-Cons Disc - Retail Grocery,2025-11-28,-7,46
-Cons Disc - Retail Grocery,2025-12-05,-8,46
-Cons Disc - Retail Grocery,2025-12-12,-9,44
-Cons Disc - Retail Grocery,2025-12-19,-10,44
-Cons Disc - Retail Grocery,2025-12-26,-11,45
-Cons Disc - Retail Grocery,2026-01-02,-12,46
-Cons Disc - Retail Grocery,2026-01-09,-13,44
-Cons Disc - Retail Grocery,2026-01-16,-14,41
-Cons Disc - Retail Grocery,2026-01-23,-15,40
-Cons Disc - Retail Grocery,2026-01-30,-16,40
-Cons Disc - Retail Grocery,2026-02-06,1,44
-Cons Disc - Retail Grocery,2026-02-13,2,44
-Cons Disc - Retail Grocery,2026-02-20,3,42
-Cons Disc - Retail Grocery,2026-02-27,-1,40
+Cons Disc - Retail Grocery,2025-09-19,5,56
+Cons Disc - Retail Grocery,2025-09-26,6,55
+Cons Disc - Retail Grocery,2025-10-03,7,55
+Cons Disc - Retail Grocery,2025-10-10,8,56
+Cons Disc - Retail Grocery,2025-10-17,-1,53
+Cons Disc - Retail Grocery,2025-10-24,-2,52
+Cons Disc - Retail Grocery,2025-10-31,-3,52
+Cons Disc - Retail Grocery,2025-11-07,-4,50
+Cons Disc - Retail Grocery,2025-11-14,-5,48
+Cons Disc - Retail Grocery,2025-11-21,-6,46
+Cons Disc - Retail Grocery,2025-11-28,-7,44
+Cons Disc - Retail Grocery,2025-12-05,-8,45
+Cons Disc - Retail Grocery,2025-12-12,-9,42
+Cons Disc - Retail Grocery,2025-12-19,-10,43
+Cons Disc - Retail Grocery,2025-12-26,-11,43
+Cons Disc - Retail Grocery,2026-01-02,-12,44
+Cons Disc - Retail Grocery,2026-01-09,-13,42
+Cons Disc - Retail Grocery,2026-01-16,-14,39
+Cons Disc - Retail Grocery,2026-01-23,-15,39
+Cons Disc - Retail Grocery,2026-01-30,-16,39
+Cons Disc - Retail Grocery,2026-02-06,1,43
+Cons Disc - Retail Grocery,2026-02-13,2,43
+Cons Disc - Retail Grocery,2026-02-20,3,41
+Cons Disc - Retail Grocery,2026-02-27,-1,39
 Cons Disc - Retail Grocery,2026-03-06,-2,34
-Cons Disc - Retail Grocery,2026-03-13,-3,34
-Cons Disc - Retail Grocery,2026-03-20,-4,33
-Cons Disc - Retail Grocery,2026-03-27,-5,32
-Cons Disc - Retail Grocery,2026-04-03,-6,36
-Cons Disc - Retail Grocery,2026-04-10,1,43
-Cons Disc - Retail Grocery,2026-04-17,2,49
-Cons Disc - Retail Grocery,2026-04-24,3,53
-Cons Disc - Retail Grocery,2026-05-01,4,52
-Cons Disc - Retail Grocery,2026-05-08,5,54
-Cons Disc - Retail Grocery,2026-05-15,6,50
-Cons Disc - Retail Grocery,2026-05-22,7,49
-Cons Disc - Retail Grocery,2026-05-29,8,49
-Cons Disc - Retail Grocery,2026-06-05,9,50
-Cons Disc - Retail Grocery,2026-06-12,10,49
-Cons Disc - Retail Grocery,2026-06-19,11,53
-Cons Disc - Retail Grocery,2026-06-26,12,53
-Cons Disc - Retail Grocery,2026-07-03,13,52
-Cons Disc - Retail Grocery,2026-07-10,14,53
-Cons Disc - Retail Grocery,2026-07-17,-1,49
-Cons Disc - Retail Grocery,2026-07-24,-2,48
-Cons Disc - Retail Grocery,2026-07-31,-3,46
-Cons Disc - Retail Grocery,2026-08-07,-4,47
-Cons Disc - Retail Grocery,2026-08-14,-5,47
-Cons Disc - Retail Grocery,2026-08-21,-6,49
-Cons Disc - Retail Grocery,2026-08-28,1,51
-Cons Disc - Retail Grocery,2026-09-04,-1,48
-Cons Disc - Retail Grocery,2026-09-11,-2,46
+Cons Disc - Retail Grocery,2026-03-13,-3,33
+Cons Disc - Retail Grocery,2026-03-20,-4,32
+Cons Disc - Retail Grocery,2026-03-27,-5,31
+Cons Disc - Retail Grocery,2026-04-03,-6,34
+Cons Disc - Retail Grocery,2026-04-10,1,42
+Cons Disc - Retail Grocery,2026-04-17,2,48
+Cons Disc - Retail Grocery,2026-04-24,3,51
+Cons Disc - Retail Grocery,2026-05-01,4,51
+Cons Disc - Retail Grocery,2026-05-08,5,53
+Cons Disc - Retail Grocery,2026-05-15,6,49
+Cons Disc - Retail Grocery,2026-05-22,7,48
+Cons Disc - Retail Grocery,2026-05-29,8,48
+Cons Disc - Retail Grocery,2026-06-05,9,49
+Cons Disc - Retail Grocery,2026-06-12,-1,47
+Cons Disc - Retail Grocery,2026-06-19,1,51
+Cons Disc - Retail Grocery,2026-06-26,2,51
+Cons Disc - Retail Grocery,2026-07-03,3,50
+Cons Disc - Retail Grocery,2026-07-10,4,51
+Cons Disc - Retail Grocery,2026-07-17,-1,48
+Cons Disc - Retail Grocery,2026-07-24,-2,46
+Cons Disc - Retail Grocery,2026-07-31,-3,45
+Cons Disc - Retail Grocery,2026-08-07,-4,45
+Cons Disc - Retail Grocery,2026-08-14,-5,46
+Cons Disc - Retail Grocery,2026-08-21,-6,48
+Cons Disc - Retail Grocery,2026-08-28,1,49
+Cons Disc - Retail Grocery,2026-09-04,-1,47
+Cons Disc - Retail Grocery,2026-09-11,-2,45
 Cons Disc - Retail Grocery,2026-09-18,-3,44
 Cons Disc - Retail Grocery,2026-09-25,-4,45
-Cons Disc - Retail Grocery,2026-10-02,-5,43
-Cons Disc - Retail Grocery,2026-10-09,-6,41
-Cons Disc - Retail Grocery,2026-10-16,-7,42
-Cons Disc - Retail Grocery,2026-10-23,-8,39
-Cons Disc - Retail Grocery,2026-10-30,-9,38
-Cons Disc - Retail Grocery,2026-11-06,-10,42
-Cons Disc - Retail Grocery,2026-11-13,1,48
-Cons Disc - Retail Grocery,2026-11-20,2,46
-Cons Disc - Retail Grocery,2026-11-27,3,46
-Cons Disc - Retail Grocery,2026-12-04,4,47
+Cons Disc - Retail Grocery,2026-10-02,-5,45
+Cons Disc - Retail Grocery,2026-10-09,-6,45
+Cons Disc - Retail Grocery,2026-10-16,-7,44
+Cons Disc - Retail Grocery,2026-10-23,-8,41
+Cons Disc - Retail Grocery,2026-10-30,-9,40
+Cons Disc - Retail Grocery,2026-11-06,-10,44
+Cons Disc - Retail Grocery,2026-11-13,1,49
+Cons Disc - Retail Grocery,2026-11-20,2,48
+Cons Disc - Retail Grocery,2026-11-27,3,47
+Cons Disc - Retail Grocery,2026-12-04,4,49
 Cons Disc - Retail Grocery,2026-12-11,5,47
-Cons Disc - Retail Grocery,2026-12-18,6,47
-Cons Disc - Retail Grocery,2026-12-25,7,45
+Cons Disc - Retail Grocery,2026-12-18,6,49
+Cons Disc - Retail Grocery,2026-12-25,7,48
 Cons Disc - Retail Specialty,2024-04-05,-1,58
 Cons Disc - Retail Specialty,2024-04-12,-2,56
 Cons Disc - Retail Specialty,2024-04-19,-3,53
@@ -10889,7 +10889,7 @@ Cons Disc - Travel,2026-11-27,3,45
 Cons Disc - Travel,2026-12-04,4,46
 Cons Disc - Travel,2026-12-11,5,47
 Cons Disc - Travel,2026-12-18,6,48
-Cons Disc - Travel,2026-12-25,-1,45
+Cons Disc - Travel,2026-12-25,-1,46
 Cons Disc - Watches,2024-04-05,-1,56
 Cons Disc - Watches,2024-04-12,-2,61
 Cons Disc - Watches,2024-04-19,-3,59
@@ -11032,7 +11032,7 @@ Cons Disc - Watches,2026-11-27,-8,69
 Cons Disc - Watches,2026-12-04,-9,69
 Cons Disc - Watches,2026-12-11,-10,67
 Cons Disc - Watches,2026-12-18,-11,63
-Cons Disc - Watches,2026-12-25,-12,62
+Cons Disc - Watches,2026-12-25,-12,63
 Cons Disc - White Goods,2024-04-05,1,45
 Cons Disc - White Goods,2024-04-12,2,52
 Cons Disc - White Goods,2024-04-19,3,51
@@ -11472,9 +11472,9 @@ Cons Staples - Edible Oils,2024-05-17,6,44
 Cons Staples - Edible Oils,2024-05-24,7,43
 Cons Staples - Edible Oils,2024-05-31,8,42
 Cons Staples - Edible Oils,2024-06-07,9,40
-Cons Staples - Edible Oils,2024-06-14,10,44
+Cons Staples - Edible Oils,2024-06-14,10,45
 Cons Staples - Edible Oils,2024-06-21,11,46
-Cons Staples - Edible Oils,2024-06-28,12,44
+Cons Staples - Edible Oils,2024-06-28,12,45
 Cons Staples - Edible Oils,2024-07-05,13,46
 Cons Staples - Edible Oils,2024-07-12,14,49
 Cons Staples - Edible Oils,2024-07-19,15,49
@@ -11482,129 +11482,129 @@ Cons Staples - Edible Oils,2024-07-26,16,50
 Cons Staples - Edible Oils,2024-08-02,17,55
 Cons Staples - Edible Oils,2024-08-09,18,56
 Cons Staples - Edible Oils,2024-08-16,19,56
-Cons Staples - Edible Oils,2024-08-23,20,57
-Cons Staples - Edible Oils,2024-08-30,21,59
-Cons Staples - Edible Oils,2024-09-06,22,59
+Cons Staples - Edible Oils,2024-08-23,20,56
+Cons Staples - Edible Oils,2024-08-30,21,58
+Cons Staples - Edible Oils,2024-09-06,22,58
 Cons Staples - Edible Oils,2024-09-13,23,59
 Cons Staples - Edible Oils,2024-09-20,24,58
 Cons Staples - Edible Oils,2024-09-27,-1,54
 Cons Staples - Edible Oils,2024-10-04,-2,52
 Cons Staples - Edible Oils,2024-10-11,-3,52
 Cons Staples - Edible Oils,2024-10-18,-4,53
-Cons Staples - Edible Oils,2024-10-25,-5,51
-Cons Staples - Edible Oils,2024-11-01,-6,52
-Cons Staples - Edible Oils,2024-11-08,1,56
-Cons Staples - Edible Oils,2024-11-15,-1,52
-Cons Staples - Edible Oils,2024-11-22,-2,50
+Cons Staples - Edible Oils,2024-10-25,-5,50
+Cons Staples - Edible Oils,2024-11-01,-6,51
+Cons Staples - Edible Oils,2024-11-08,1,55
+Cons Staples - Edible Oils,2024-11-15,-1,51
+Cons Staples - Edible Oils,2024-11-22,-2,49
 Cons Staples - Edible Oils,2024-11-29,-3,53
-Cons Staples - Edible Oils,2024-12-06,1,57
+Cons Staples - Edible Oils,2024-12-06,1,58
 Cons Staples - Edible Oils,2024-12-13,2,60
-Cons Staples - Edible Oils,2024-12-20,3,59
-Cons Staples - Edible Oils,2024-12-27,4,57
+Cons Staples - Edible Oils,2024-12-20,3,58
+Cons Staples - Edible Oils,2024-12-27,4,56
 Cons Staples - Edible Oils,2025-01-03,5,55
 Cons Staples - Edible Oils,2025-01-10,-1,53
 Cons Staples - Edible Oils,2025-01-17,-2,48
-Cons Staples - Edible Oils,2025-01-24,-3,47
-Cons Staples - Edible Oils,2025-01-31,-4,43
-Cons Staples - Edible Oils,2025-02-07,-5,45
+Cons Staples - Edible Oils,2025-01-24,-3,48
+Cons Staples - Edible Oils,2025-01-31,-4,44
+Cons Staples - Edible Oils,2025-02-07,-5,46
 Cons Staples - Edible Oils,2025-02-14,-6,42
 Cons Staples - Edible Oils,2025-02-21,-7,39
 Cons Staples - Edible Oils,2025-02-28,-8,39
 Cons Staples - Edible Oils,2025-03-07,-9,38
 Cons Staples - Edible Oils,2025-03-14,-10,37
-Cons Staples - Edible Oils,2025-03-21,-11,38
-Cons Staples - Edible Oils,2025-03-28,-12,40
-Cons Staples - Edible Oils,2025-04-04,1,41
-Cons Staples - Edible Oils,2025-04-11,-1,39
+Cons Staples - Edible Oils,2025-03-21,-11,37
+Cons Staples - Edible Oils,2025-03-28,-12,39
+Cons Staples - Edible Oils,2025-04-04,-13,40
+Cons Staples - Edible Oils,2025-04-11,-14,39
 Cons Staples - Edible Oils,2025-04-18,1,48
 Cons Staples - Edible Oils,2025-04-25,2,48
-Cons Staples - Edible Oils,2025-05-02,3,45
+Cons Staples - Edible Oils,2025-05-02,3,44
 Cons Staples - Edible Oils,2025-05-09,4,42
 Cons Staples - Edible Oils,2025-05-16,5,46
 Cons Staples - Edible Oils,2025-05-23,6,48
 Cons Staples - Edible Oils,2025-05-30,7,49
 Cons Staples - Edible Oils,2025-06-06,8,51
-Cons Staples - Edible Oils,2025-06-13,9,53
-Cons Staples - Edible Oils,2025-06-20,10,52
-Cons Staples - Edible Oils,2025-06-27,11,50
-Cons Staples - Edible Oils,2025-07-04,12,51
-Cons Staples - Edible Oils,2025-07-11,13,50
+Cons Staples - Edible Oils,2025-06-13,9,54
+Cons Staples - Edible Oils,2025-06-20,10,54
+Cons Staples - Edible Oils,2025-06-27,11,51
+Cons Staples - Edible Oils,2025-07-04,12,52
+Cons Staples - Edible Oils,2025-07-11,13,51
 Cons Staples - Edible Oils,2025-07-18,14,51
-Cons Staples - Edible Oils,2025-07-25,15,50
-Cons Staples - Edible Oils,2025-08-01,-1,47
-Cons Staples - Edible Oils,2025-08-08,-2,44
-Cons Staples - Edible Oils,2025-08-15,-3,43
-Cons Staples - Edible Oils,2025-08-22,-4,45
-Cons Staples - Edible Oils,2025-08-29,-5,44
-Cons Staples - Edible Oils,2025-09-05,-6,45
-Cons Staples - Edible Oils,2025-09-12,-7,46
+Cons Staples - Edible Oils,2025-07-25,-1,50
+Cons Staples - Edible Oils,2025-08-01,-2,47
+Cons Staples - Edible Oils,2025-08-08,-3,44
+Cons Staples - Edible Oils,2025-08-15,-4,43
+Cons Staples - Edible Oils,2025-08-22,-5,45
+Cons Staples - Edible Oils,2025-08-29,-6,44
+Cons Staples - Edible Oils,2025-09-05,-7,45
+Cons Staples - Edible Oils,2025-09-12,-8,46
 Cons Staples - Edible Oils,2025-09-19,1,48
 Cons Staples - Edible Oils,2025-09-26,2,47
 Cons Staples - Edible Oils,2025-10-03,3,46
-Cons Staples - Edible Oils,2025-10-10,4,47
-Cons Staples - Edible Oils,2025-10-17,-1,44
-Cons Staples - Edible Oils,2025-10-24,-2,43
-Cons Staples - Edible Oils,2025-10-31,-3,44
+Cons Staples - Edible Oils,2025-10-10,4,48
+Cons Staples - Edible Oils,2025-10-17,-1,45
+Cons Staples - Edible Oils,2025-10-24,-2,45
+Cons Staples - Edible Oils,2025-10-31,-3,45
 Cons Staples - Edible Oils,2025-11-07,-4,45
-Cons Staples - Edible Oils,2025-11-14,-5,45
-Cons Staples - Edible Oils,2025-11-21,-6,44
+Cons Staples - Edible Oils,2025-11-14,-5,46
+Cons Staples - Edible Oils,2025-11-21,-6,45
 Cons Staples - Edible Oils,2025-11-28,-7,43
-Cons Staples - Edible Oils,2025-12-05,-8,41
-Cons Staples - Edible Oils,2025-12-12,-9,39
-Cons Staples - Edible Oils,2025-12-19,-10,39
-Cons Staples - Edible Oils,2025-12-26,-11,39
-Cons Staples - Edible Oils,2026-01-02,-12,40
+Cons Staples - Edible Oils,2025-12-05,-8,42
+Cons Staples - Edible Oils,2025-12-12,-9,40
+Cons Staples - Edible Oils,2025-12-19,-10,40
+Cons Staples - Edible Oils,2025-12-26,-11,40
+Cons Staples - Edible Oils,2026-01-02,-12,41
 Cons Staples - Edible Oils,2026-01-09,-13,40
-Cons Staples - Edible Oils,2026-01-16,-14,37
+Cons Staples - Edible Oils,2026-01-16,-14,38
 Cons Staples - Edible Oils,2026-01-23,-15,35
 Cons Staples - Edible Oils,2026-01-30,-16,35
 Cons Staples - Edible Oils,2026-02-06,-17,35
 Cons Staples - Edible Oils,2026-02-13,-18,37
-Cons Staples - Edible Oils,2026-02-20,1,39
-Cons Staples - Edible Oils,2026-02-27,2,41
+Cons Staples - Edible Oils,2026-02-20,1,38
+Cons Staples - Edible Oils,2026-02-27,2,40
 Cons Staples - Edible Oils,2026-03-06,-1,36
-Cons Staples - Edible Oils,2026-03-13,-2,35
+Cons Staples - Edible Oils,2026-03-13,-2,36
 Cons Staples - Edible Oils,2026-03-20,-3,37
 Cons Staples - Edible Oils,2026-03-27,-4,36
-Cons Staples - Edible Oils,2026-04-03,-5,35
+Cons Staples - Edible Oils,2026-04-03,-5,34
 Cons Staples - Edible Oils,2026-04-10,1,44
 Cons Staples - Edible Oils,2026-04-17,2,50
-Cons Staples - Edible Oils,2026-04-24,3,54
-Cons Staples - Edible Oils,2026-05-01,4,55
-Cons Staples - Edible Oils,2026-05-08,5,57
+Cons Staples - Edible Oils,2026-04-24,3,53
+Cons Staples - Edible Oils,2026-05-01,4,54
+Cons Staples - Edible Oils,2026-05-08,5,56
 Cons Staples - Edible Oils,2026-05-15,6,55
 Cons Staples - Edible Oils,2026-05-22,7,54
 Cons Staples - Edible Oils,2026-05-29,8,55
-Cons Staples - Edible Oils,2026-06-05,9,53
-Cons Staples - Edible Oils,2026-06-12,10,53
+Cons Staples - Edible Oils,2026-06-05,9,52
+Cons Staples - Edible Oils,2026-06-12,10,52
 Cons Staples - Edible Oils,2026-06-19,-1,52
-Cons Staples - Edible Oils,2026-06-26,-2,51
+Cons Staples - Edible Oils,2026-06-26,-2,52
 Cons Staples - Edible Oils,2026-07-03,-3,51
 Cons Staples - Edible Oils,2026-07-10,-4,50
 Cons Staples - Edible Oils,2026-07-17,-5,48
 Cons Staples - Edible Oils,2026-07-24,-6,47
 Cons Staples - Edible Oils,2026-07-31,-7,49
-Cons Staples - Edible Oils,2026-08-07,1,52
-Cons Staples - Edible Oils,2026-08-14,2,52
-Cons Staples - Edible Oils,2026-08-21,3,51
-Cons Staples - Edible Oils,2026-08-28,4,52
-Cons Staples - Edible Oils,2026-09-04,-1,50
-Cons Staples - Edible Oils,2026-09-11,-2,48
+Cons Staples - Edible Oils,2026-08-07,1,51
+Cons Staples - Edible Oils,2026-08-14,2,51
+Cons Staples - Edible Oils,2026-08-21,-1,50
+Cons Staples - Edible Oils,2026-08-28,1,51
+Cons Staples - Edible Oils,2026-09-04,-1,49
+Cons Staples - Edible Oils,2026-09-11,-2,47
 Cons Staples - Edible Oils,2026-09-18,-3,44
-Cons Staples - Edible Oils,2026-09-25,-4,46
+Cons Staples - Edible Oils,2026-09-25,-4,45
 Cons Staples - Edible Oils,2026-10-02,-5,45
 Cons Staples - Edible Oils,2026-10-09,-6,43
-Cons Staples - Edible Oils,2026-10-16,-7,44
+Cons Staples - Edible Oils,2026-10-16,-7,43
 Cons Staples - Edible Oils,2026-10-23,-8,40
 Cons Staples - Edible Oils,2026-10-30,-9,37
-Cons Staples - Edible Oils,2026-11-06,-10,40
+Cons Staples - Edible Oils,2026-11-06,-10,41
 Cons Staples - Edible Oils,2026-11-13,-11,43
 Cons Staples - Edible Oils,2026-11-20,-12,40
 Cons Staples - Edible Oils,2026-11-27,-13,38
 Cons Staples - Edible Oils,2026-12-04,-14,37
 Cons Staples - Edible Oils,2026-12-11,-15,38
-Cons Staples - Edible Oils,2026-12-18,-16,37
-Cons Staples - Edible Oils,2026-12-25,-17,35
+Cons Staples - Edible Oils,2026-12-18,-16,36
+Cons Staples - Edible Oils,2026-12-25,-17,34
 Cons Staples - FMCG Foods,2024-04-05,-1,48
 Cons Staples - FMCG Foods,2024-04-12,-2,47
 Cons Staples - FMCG Foods,2024-04-19,-3,45
@@ -11890,7 +11890,7 @@ Cons Staples - FMCG HPC,2026-11-27,4,49
 Cons Staples - FMCG HPC,2026-12-04,5,51
 Cons Staples - FMCG HPC,2026-12-11,6,51
 Cons Staples - FMCG HPC,2026-12-18,7,49
-Cons Staples - FMCG HPC,2026-12-25,8,47
+Cons Staples - FMCG HPC,2026-12-25,8,48
 Cons Staples - Food Products,2024-04-05,1,34
 Cons Staples - Food Products,2024-04-12,2,40
 Cons Staples - Food Products,2024-04-19,3,38
@@ -12176,7 +12176,7 @@ Cons Staples - Poultry & Seafood,2026-11-27,-2,43
 Cons Staples - Poultry & Seafood,2026-12-04,1,45
 Cons Staples - Poultry & Seafood,2026-12-11,2,46
 Cons Staples - Poultry & Seafood,2026-12-18,3,49
-Cons Staples - Poultry & Seafood,2026-12-25,4,50
+Cons Staples - Poultry & Seafood,2026-12-25,4,49
 Cons Staples - Sugar,2024-04-05,1,32
 Cons Staples - Sugar,2024-04-12,2,40
 Cons Staples - Sugar,2024-04-19,3,38
@@ -12748,7 +12748,7 @@ Consumption - Jewelry,2026-11-27,-5,38
 Consumption - Jewelry,2026-12-04,-6,38
 Consumption - Jewelry,2026-12-11,-7,38
 Consumption - Jewelry,2026-12-18,-8,36
-Consumption - Jewelry,2026-12-25,-9,33
+Consumption - Jewelry,2026-12-25,-9,32
 Consumption - Misc,2024-04-05,-1,40
 Consumption - Misc,2024-04-12,1,54
 Consumption - Misc,2024-04-19,2,54
@@ -12889,7 +12889,7 @@ Consumption - Misc,2026-11-27,-12,21
 Consumption - Misc,2026-12-04,-13,20
 Consumption - Misc,2026-12-11,1,23
 Consumption - Misc,2026-12-18,2,22
-Consumption - Misc,2026-12-25,3,27
+Consumption - Misc,2026-12-25,3,31
 Consumption - Paints,2024-04-05,-1,37
 Consumption - Paints,2024-04-12,-2,39
 Consumption - Paints,2024-04-19,-3,38
@@ -13449,7 +13449,7 @@ Diversified - Industrials,2026-11-27,3,43
 Diversified - Industrials,2026-12-04,4,43
 Diversified - Industrials,2026-12-11,5,42
 Diversified - Industrials,2026-12-18,-1,41
-Diversified - Industrials,2026-12-25,-2,39
+Diversified - Industrials,2026-12-25,-2,38
 Electronic - Equipment,2024-04-05,1,49
 Electronic - Equipment,2024-04-12,2,53
 Electronic - Equipment,2024-04-19,3,53
@@ -13735,7 +13735,7 @@ Energy - Gas Dist,2026-11-27,3,51
 Energy - Gas Dist,2026-12-04,4,52
 Energy - Gas Dist,2026-12-11,5,53
 Energy - Gas Dist,2026-12-18,6,52
-Energy - Gas Dist,2026-12-25,7,49
+Energy - Gas Dist,2026-12-25,7,50
 Energy - Lubricants,2024-04-05,-1,54
 Energy - Lubricants,2024-04-12,-2,57
 Energy - Lubricants,2024-04-19,-3,54
@@ -14736,7 +14736,7 @@ Financials - Broking,2026-11-27,4,45
 Financials - Broking,2026-12-04,5,43
 Financials - Broking,2026-12-11,-1,42
 Financials - Broking,2026-12-18,-2,39
-Financials - Broking,2026-12-25,-3,36
+Financials - Broking,2026-12-25,1,41
 Financials - Broking & Wlth,2024-04-05,-1,51
 Financials - Broking & Wlth,2024-04-12,1,56
 Financials - Broking & Wlth,2024-04-19,2,55
@@ -15022,7 +15022,7 @@ Financials - Exchanges,2026-11-27,4,52
 Financials - Exchanges,2026-12-04,5,54
 Financials - Exchanges,2026-12-11,6,56
 Financials - Exchanges,2026-12-18,7,58
-Financials - Exchanges,2026-12-25,8,57
+Financials - Exchanges,2026-12-25,8,58
 Financials - Fintech,2024-04-05,1,50
 Financials - Fintech,2024-04-12,2,52
 Financials - Fintech,2024-04-19,-1,47
@@ -15180,31 +15180,31 @@ Financials - Holding Comp,2024-06-14,1,56
 Financials - Holding Comp,2024-06-21,2,58
 Financials - Holding Comp,2024-06-28,3,63
 Financials - Holding Comp,2024-07-05,4,66
-Financials - Holding Comp,2024-07-12,5,65
-Financials - Holding Comp,2024-07-19,6,62
+Financials - Holding Comp,2024-07-12,5,66
+Financials - Holding Comp,2024-07-19,6,63
 Financials - Holding Comp,2024-07-26,7,61
 Financials - Holding Comp,2024-08-02,8,64
 Financials - Holding Comp,2024-08-09,9,60
-Financials - Holding Comp,2024-08-16,-1,60
+Financials - Holding Comp,2024-08-16,-1,61
 Financials - Holding Comp,2024-08-23,1,63
 Financials - Holding Comp,2024-08-30,2,66
 Financials - Holding Comp,2024-09-06,3,67
 Financials - Holding Comp,2024-09-13,4,67
-Financials - Holding Comp,2024-09-20,5,66
+Financials - Holding Comp,2024-09-20,5,67
 Financials - Holding Comp,2024-09-27,6,68
-Financials - Holding Comp,2024-10-04,7,65
+Financials - Holding Comp,2024-10-04,7,66
 Financials - Holding Comp,2024-10-11,-1,61
 Financials - Holding Comp,2024-10-18,-2,63
-Financials - Holding Comp,2024-10-25,-3,62
-Financials - Holding Comp,2024-11-01,-4,58
+Financials - Holding Comp,2024-10-25,-3,63
+Financials - Holding Comp,2024-11-01,-4,57
 Financials - Holding Comp,2024-11-08,-5,60
 Financials - Holding Comp,2024-11-15,-6,59
 Financials - Holding Comp,2024-11-22,-7,57
 Financials - Holding Comp,2024-11-29,-8,57
 Financials - Holding Comp,2024-12-06,-9,58
-Financials - Holding Comp,2024-12-13,-10,60
+Financials - Holding Comp,2024-12-13,-10,59
 Financials - Holding Comp,2024-12-20,-11,57
-Financials - Holding Comp,2024-12-27,-12,53
+Financials - Holding Comp,2024-12-27,-12,52
 Financials - Holding Comp,2025-01-03,-13,52
 Financials - Holding Comp,2025-01-10,-14,49
 Financials - Holding Comp,2025-01-17,-15,44
@@ -15216,43 +15216,43 @@ Financials - Holding Comp,2025-02-21,-20,37
 Financials - Holding Comp,2025-02-28,-21,36
 Financials - Holding Comp,2025-03-07,-22,36
 Financials - Holding Comp,2025-03-14,-23,38
-Financials - Holding Comp,2025-03-21,-24,40
-Financials - Holding Comp,2025-03-28,1,44
-Financials - Holding Comp,2025-04-04,2,44
+Financials - Holding Comp,2025-03-21,-24,41
+Financials - Holding Comp,2025-03-28,1,45
+Financials - Holding Comp,2025-04-04,2,45
 Financials - Holding Comp,2025-04-11,3,41
 Financials - Holding Comp,2025-04-18,4,48
-Financials - Holding Comp,2025-04-25,5,50
+Financials - Holding Comp,2025-04-25,5,51
 Financials - Holding Comp,2025-05-02,6,49
-Financials - Holding Comp,2025-05-09,7,46
+Financials - Holding Comp,2025-05-09,7,47
 Financials - Holding Comp,2025-05-16,8,51
-Financials - Holding Comp,2025-05-23,9,54
+Financials - Holding Comp,2025-05-23,9,55
 Financials - Holding Comp,2025-05-30,10,55
 Financials - Holding Comp,2025-06-06,11,56
 Financials - Holding Comp,2025-06-13,12,58
 Financials - Holding Comp,2025-06-20,13,56
-Financials - Holding Comp,2025-06-27,14,56
+Financials - Holding Comp,2025-06-27,14,57
 Financials - Holding Comp,2025-07-04,15,58
 Financials - Holding Comp,2025-07-11,16,57
 Financials - Holding Comp,2025-07-18,17,56
 Financials - Holding Comp,2025-07-25,-1,55
-Financials - Holding Comp,2025-08-01,-2,51
-Financials - Holding Comp,2025-08-08,-3,49
+Financials - Holding Comp,2025-08-01,-2,52
+Financials - Holding Comp,2025-08-08,-3,50
 Financials - Holding Comp,2025-08-15,-4,49
-Financials - Holding Comp,2025-08-22,-5,50
-Financials - Holding Comp,2025-08-29,-6,49
+Financials - Holding Comp,2025-08-22,-5,51
+Financials - Holding Comp,2025-08-29,-6,50
 Financials - Holding Comp,2025-09-05,-7,51
-Financials - Holding Comp,2025-09-12,1,53
+Financials - Holding Comp,2025-09-12,1,54
 Financials - Holding Comp,2025-09-19,2,54
 Financials - Holding Comp,2025-09-26,3,53
 Financials - Holding Comp,2025-10-03,4,53
 Financials - Holding Comp,2025-10-10,5,54
-Financials - Holding Comp,2025-10-17,6,54
-Financials - Holding Comp,2025-10-24,7,56
+Financials - Holding Comp,2025-10-17,6,55
+Financials - Holding Comp,2025-10-24,7,57
 Financials - Holding Comp,2025-10-31,8,56
 Financials - Holding Comp,2025-11-07,-1,51
 Financials - Holding Comp,2025-11-14,-2,50
 Financials - Holding Comp,2025-11-21,-3,49
-Financials - Holding Comp,2025-11-28,-4,48
+Financials - Holding Comp,2025-11-28,-4,47
 Financials - Holding Comp,2025-12-05,-5,47
 Financials - Holding Comp,2025-12-12,-6,46
 Financials - Holding Comp,2025-12-19,-7,45
@@ -15274,8 +15274,8 @@ Financials - Holding Comp,2026-04-03,-6,29
 Financials - Holding Comp,2026-04-10,1,39
 Financials - Holding Comp,2026-04-17,2,48
 Financials - Holding Comp,2026-04-24,3,48
-Financials - Holding Comp,2026-05-01,4,48
-Financials - Holding Comp,2026-05-08,5,52
+Financials - Holding Comp,2026-05-01,4,47
+Financials - Holding Comp,2026-05-08,5,51
 Financials - Holding Comp,2026-05-15,6,48
 Financials - Holding Comp,2026-05-22,7,46
 Financials - Holding Comp,2026-05-29,8,48
@@ -15305,7 +15305,7 @@ Financials - Holding Comp,2026-11-06,-8,43
 Financials - Holding Comp,2026-11-13,1,48
 Financials - Holding Comp,2026-11-20,2,48
 Financials - Holding Comp,2026-11-27,3,47
-Financials - Holding Comp,2026-12-04,4,48
+Financials - Holding Comp,2026-12-04,4,49
 Financials - Holding Comp,2026-12-11,5,48
 Financials - Holding Comp,2026-12-18,6,47
 Financials - Holding Comp,2026-12-25,7,46
@@ -16023,7 +16023,7 @@ Financials - Misc,2026-11-27,-1,46
 Financials - Misc,2026-12-04,-2,41
 Financials - Misc,2026-12-11,-3,40
 Financials - Misc,2026-12-18,-4,40
-Financials - Misc,2026-12-25,-5,39
+Financials - Misc,2026-12-25,-5,38
 Financials - NBFC,2024-04-05,1,59
 Financials - NBFC,2024-04-12,2,65
 Financials - NBFC,2024-04-19,3,60
@@ -16166,7 +16166,7 @@ Financials - NBFC,2026-11-27,-2,40
 Financials - NBFC,2026-12-04,-3,38
 Financials - NBFC,2026-12-11,-4,37
 Financials - NBFC,2026-12-18,-5,35
-Financials - NBFC,2026-12-25,-6,33
+Financials - NBFC,2026-12-25,-6,34
 Financials - NBFC Diversified,2024-04-05,-1,46
 Financials - NBFC Diversified,2024-04-12,1,50
 Financials - NBFC Diversified,2024-04-19,-1,47
@@ -16595,7 +16595,7 @@ Financials - NBFC Infra Fin,2026-11-27,4,43
 Financials - NBFC Infra Fin,2026-12-04,5,41
 Financials - NBFC Infra Fin,2026-12-11,6,39
 Financials - NBFC Infra Fin,2026-12-18,7,36
-Financials - NBFC Infra Fin,2026-12-25,-1,34
+Financials - NBFC Infra Fin,2026-12-25,-1,35
 Financials - NBFC MFI,2024-04-05,-1,44
 Financials - NBFC MFI,2024-04-12,1,47
 Financials - NBFC MFI,2024-04-19,2,44
@@ -16700,45 +16700,45 @@ Financials - NBFC MFI,2026-03-06,-1,44
 Financials - NBFC MFI,2026-03-13,-2,39
 Financials - NBFC MFI,2026-03-20,-3,38
 Financials - NBFC MFI,2026-03-27,-4,37
-Financials - NBFC MFI,2026-04-03,-5,36
-Financials - NBFC MFI,2026-04-10,-6,45
-Financials - NBFC MFI,2026-04-17,1,53
-Financials - NBFC MFI,2026-04-24,2,54
-Financials - NBFC MFI,2026-05-01,3,57
-Financials - NBFC MFI,2026-05-08,4,68
-Financials - NBFC MFI,2026-05-15,5,63
-Financials - NBFC MFI,2026-05-22,6,57
-Financials - NBFC MFI,2026-05-29,7,58
-Financials - NBFC MFI,2026-06-05,8,56
+Financials - NBFC MFI,2026-04-03,-5,38
+Financials - NBFC MFI,2026-04-10,1,46
+Financials - NBFC MFI,2026-04-17,2,54
+Financials - NBFC MFI,2026-04-24,3,55
+Financials - NBFC MFI,2026-05-01,4,57
+Financials - NBFC MFI,2026-05-08,5,68
+Financials - NBFC MFI,2026-05-15,6,63
+Financials - NBFC MFI,2026-05-22,7,57
+Financials - NBFC MFI,2026-05-29,8,58
+Financials - NBFC MFI,2026-06-05,9,56
 Financials - NBFC MFI,2026-06-12,-1,54
 Financials - NBFC MFI,2026-06-19,1,59
-Financials - NBFC MFI,2026-06-26,2,60
-Financials - NBFC MFI,2026-07-03,3,65
-Financials - NBFC MFI,2026-07-10,4,68
-Financials - NBFC MFI,2026-07-17,5,69
-Financials - NBFC MFI,2026-07-24,6,67
-Financials - NBFC MFI,2026-07-31,7,66
-Financials - NBFC MFI,2026-08-07,-1,61
-Financials - NBFC MFI,2026-08-14,-2,58
-Financials - NBFC MFI,2026-08-21,-3,56
-Financials - NBFC MFI,2026-08-28,-4,55
-Financials - NBFC MFI,2026-09-04,-5,53
-Financials - NBFC MFI,2026-09-11,-6,52
-Financials - NBFC MFI,2026-09-18,-7,49
-Financials - NBFC MFI,2026-09-25,-8,48
-Financials - NBFC MFI,2026-10-02,-9,44
+Financials - NBFC MFI,2026-06-26,2,59
+Financials - NBFC MFI,2026-07-03,3,62
+Financials - NBFC MFI,2026-07-10,4,65
+Financials - NBFC MFI,2026-07-17,5,65
+Financials - NBFC MFI,2026-07-24,6,63
+Financials - NBFC MFI,2026-07-31,7,62
+Financials - NBFC MFI,2026-08-07,-1,58
+Financials - NBFC MFI,2026-08-14,-2,55
+Financials - NBFC MFI,2026-08-21,-3,53
+Financials - NBFC MFI,2026-08-28,-4,52
+Financials - NBFC MFI,2026-09-04,-5,51
+Financials - NBFC MFI,2026-09-11,-6,49
+Financials - NBFC MFI,2026-09-18,-7,45
+Financials - NBFC MFI,2026-09-25,-8,47
+Financials - NBFC MFI,2026-10-02,-9,43
 Financials - NBFC MFI,2026-10-09,-10,42
 Financials - NBFC MFI,2026-10-16,-11,40
-Financials - NBFC MFI,2026-10-23,-12,35
+Financials - NBFC MFI,2026-10-23,-12,36
 Financials - NBFC MFI,2026-10-30,-13,33
-Financials - NBFC MFI,2026-11-06,-14,38
-Financials - NBFC MFI,2026-11-13,1,44
-Financials - NBFC MFI,2026-11-20,-1,42
-Financials - NBFC MFI,2026-11-27,-2,41
-Financials - NBFC MFI,2026-12-04,-3,39
-Financials - NBFC MFI,2026-12-11,-4,38
-Financials - NBFC MFI,2026-12-18,-5,37
-Financials - NBFC MFI,2026-12-25,-6,35
+Financials - NBFC MFI,2026-11-06,-14,37
+Financials - NBFC MFI,2026-11-13,-15,42
+Financials - NBFC MFI,2026-11-20,-16,41
+Financials - NBFC MFI,2026-11-27,-17,39
+Financials - NBFC MFI,2026-12-04,-18,38
+Financials - NBFC MFI,2026-12-11,-19,37
+Financials - NBFC MFI,2026-12-18,-20,36
+Financials - NBFC MFI,2026-12-25,-21,34
 Financials - NBFC Vehl Fin,2024-04-05,1,50
 Financials - NBFC Vehl Fin,2024-04-12,2,54
 Financials - NBFC Vehl Fin,2024-04-19,3,49
@@ -17167,7 +17167,7 @@ Financials - Private Bank,2026-11-27,2,42
 Financials - Private Bank,2026-12-04,3,41
 Financials - Private Bank,2026-12-11,4,39
 Financials - Private Bank,2026-12-18,5,39
-Financials - Private Bank,2026-12-25,6,38
+Financials - Private Bank,2026-12-25,6,37
 Financials - Pvt Bank Lrg,2024-04-05,1,48
 Financials - Pvt Bank Lrg,2024-04-12,2,51
 Financials - Pvt Bank Lrg,2024-04-19,3,46
@@ -17453,7 +17453,7 @@ Financials - Pvt Bank Mid & Sml,2026-11-27,3,60
 Financials - Pvt Bank Mid & Sml,2026-12-04,-1,55
 Financials - Pvt Bank Mid & Sml,2026-12-11,-2,52
 Financials - Pvt Bank Mid & Sml,2026-12-18,-3,49
-Financials - Pvt Bank Mid & Sml,2026-12-25,-4,46
+Financials - Pvt Bank Mid & Sml,2026-12-25,-4,45
 Financials - Small Fin Bank,2024-04-05,1,36
 Financials - Small Fin Bank,2024-04-12,2,44
 Financials - Small Fin Bank,2024-04-19,3,43
@@ -17789,100 +17789,100 @@ Healthcare - Biotech,2025-02-14,-8,44
 Healthcare - Biotech,2025-02-21,-9,38
 Healthcare - Biotech,2025-02-28,-10,35
 Healthcare - Biotech,2025-03-07,-11,38
-Healthcare - Biotech,2025-03-14,-12,43
-Healthcare - Biotech,2025-03-21,1,45
-Healthcare - Biotech,2025-03-28,2,49
-Healthcare - Biotech,2025-04-04,3,49
-Healthcare - Biotech,2025-04-11,4,46
-Healthcare - Biotech,2025-04-18,5,50
-Healthcare - Biotech,2025-04-25,6,53
-Healthcare - Biotech,2025-05-02,7,51
-Healthcare - Biotech,2025-05-09,8,51
-Healthcare - Biotech,2025-05-16,9,57
-Healthcare - Biotech,2025-05-23,10,61
-Healthcare - Biotech,2025-05-30,11,63
-Healthcare - Biotech,2025-06-06,12,61
-Healthcare - Biotech,2025-06-13,13,59
-Healthcare - Biotech,2025-06-20,14,59
-Healthcare - Biotech,2025-06-27,15,57
-Healthcare - Biotech,2025-07-04,16,59
-Healthcare - Biotech,2025-07-11,17,60
-Healthcare - Biotech,2025-07-18,18,62
-Healthcare - Biotech,2025-07-25,19,61
-Healthcare - Biotech,2025-08-01,-1,58
-Healthcare - Biotech,2025-08-08,-2,52
-Healthcare - Biotech,2025-08-15,-3,48
-Healthcare - Biotech,2025-08-22,-4,49
-Healthcare - Biotech,2025-08-29,-5,48
-Healthcare - Biotech,2025-09-05,-6,47
-Healthcare - Biotech,2025-09-12,-7,49
-Healthcare - Biotech,2025-09-19,-8,51
-Healthcare - Biotech,2025-09-26,-9,46
-Healthcare - Biotech,2025-10-03,-10,43
-Healthcare - Biotech,2025-10-10,-11,46
-Healthcare - Biotech,2025-10-17,-12,46
-Healthcare - Biotech,2025-10-24,-13,46
-Healthcare - Biotech,2025-10-31,1,48
-Healthcare - Biotech,2025-11-07,2,48
-Healthcare - Biotech,2025-11-14,-1,46
-Healthcare - Biotech,2025-11-21,-2,46
-Healthcare - Biotech,2025-11-28,-3,43
-Healthcare - Biotech,2025-12-05,1,47
-Healthcare - Biotech,2025-12-12,-1,44
-Healthcare - Biotech,2025-12-19,-2,45
-Healthcare - Biotech,2025-12-26,1,47
-Healthcare - Biotech,2026-01-02,2,46
-Healthcare - Biotech,2026-01-09,-1,45
-Healthcare - Biotech,2026-01-16,-2,43
-Healthcare - Biotech,2026-01-23,-3,39
-Healthcare - Biotech,2026-01-30,-4,36
-Healthcare - Biotech,2026-02-06,-5,43
-Healthcare - Biotech,2026-02-13,1,44
-Healthcare - Biotech,2026-02-20,-1,42
-Healthcare - Biotech,2026-02-27,-2,42
-Healthcare - Biotech,2026-03-06,-3,39
-Healthcare - Biotech,2026-03-13,-4,39
-Healthcare - Biotech,2026-03-20,-5,38
-Healthcare - Biotech,2026-03-27,-6,37
-Healthcare - Biotech,2026-04-03,-7,37
-Healthcare - Biotech,2026-04-10,1,46
-Healthcare - Biotech,2026-04-17,2,53
-Healthcare - Biotech,2026-04-24,3,53
-Healthcare - Biotech,2026-05-01,4,55
-Healthcare - Biotech,2026-05-08,5,61
-Healthcare - Biotech,2026-05-15,6,64
-Healthcare - Biotech,2026-05-22,7,72
-Healthcare - Biotech,2026-05-29,8,73
-Healthcare - Biotech,2026-06-05,9,71
-Healthcare - Biotech,2026-06-12,10,73
-Healthcare - Biotech,2026-06-19,11,73
-Healthcare - Biotech,2026-06-26,12,73
-Healthcare - Biotech,2026-07-03,13,74
-Healthcare - Biotech,2026-07-10,14,75
-Healthcare - Biotech,2026-07-17,15,74
-Healthcare - Biotech,2026-07-24,-1,66
-Healthcare - Biotech,2026-07-31,-2,59
-Healthcare - Biotech,2026-08-07,-3,59
-Healthcare - Biotech,2026-08-14,-4,57
-Healthcare - Biotech,2026-08-21,-5,56
-Healthcare - Biotech,2026-08-28,-6,57
-Healthcare - Biotech,2026-09-04,-7,55
-Healthcare - Biotech,2026-09-11,-8,53
-Healthcare - Biotech,2026-09-18,-9,48
-Healthcare - Biotech,2026-09-25,-10,49
-Healthcare - Biotech,2026-10-02,-11,46
-Healthcare - Biotech,2026-10-09,-12,41
-Healthcare - Biotech,2026-10-16,-13,40
-Healthcare - Biotech,2026-10-23,-14,36
-Healthcare - Biotech,2026-10-30,-15,35
-Healthcare - Biotech,2026-11-06,-16,41
-Healthcare - Biotech,2026-11-13,1,47
-Healthcare - Biotech,2026-11-20,2,45
-Healthcare - Biotech,2026-11-27,3,43
-Healthcare - Biotech,2026-12-04,4,46
-Healthcare - Biotech,2026-12-11,5,49
-Healthcare - Biotech,2026-12-18,6,50
-Healthcare - Biotech,2026-12-25,7,50
+Healthcare - Biotech,2025-03-14,-12,39
+Healthcare - Biotech,2025-03-21,-13,41
+Healthcare - Biotech,2025-03-28,1,44
+Healthcare - Biotech,2025-04-04,2,43
+Healthcare - Biotech,2025-04-11,3,42
+Healthcare - Biotech,2025-04-18,4,46
+Healthcare - Biotech,2025-04-25,5,48
+Healthcare - Biotech,2025-05-02,6,47
+Healthcare - Biotech,2025-05-09,7,46
+Healthcare - Biotech,2025-05-16,8,51
+Healthcare - Biotech,2025-05-23,9,54
+Healthcare - Biotech,2025-05-30,10,57
+Healthcare - Biotech,2025-06-06,11,56
+Healthcare - Biotech,2025-06-13,12,55
+Healthcare - Biotech,2025-06-20,13,54
+Healthcare - Biotech,2025-06-27,14,52
+Healthcare - Biotech,2025-07-04,15,54
+Healthcare - Biotech,2025-07-11,16,55
+Healthcare - Biotech,2025-07-18,17,58
+Healthcare - Biotech,2025-07-25,18,59
+Healthcare - Biotech,2025-08-01,-1,55
+Healthcare - Biotech,2025-08-08,-2,50
+Healthcare - Biotech,2025-08-15,-3,47
+Healthcare - Biotech,2025-08-22,-4,47
+Healthcare - Biotech,2025-08-29,-5,46
+Healthcare - Biotech,2025-09-05,-6,45
+Healthcare - Biotech,2025-09-12,-7,47
+Healthcare - Biotech,2025-09-19,-8,48
+Healthcare - Biotech,2025-09-26,-9,44
+Healthcare - Biotech,2025-10-03,-10,41
+Healthcare - Biotech,2025-10-10,-11,43
+Healthcare - Biotech,2025-10-17,-12,42
+Healthcare - Biotech,2025-10-24,-13,43
+Healthcare - Biotech,2025-10-31,1,46
+Healthcare - Biotech,2025-11-07,2,45
+Healthcare - Biotech,2025-11-14,-1,44
+Healthcare - Biotech,2025-11-21,-2,43
+Healthcare - Biotech,2025-11-28,-3,42
+Healthcare - Biotech,2025-12-05,1,45
+Healthcare - Biotech,2025-12-12,-1,42
+Healthcare - Biotech,2025-12-19,-2,42
+Healthcare - Biotech,2025-12-26,1,44
+Healthcare - Biotech,2026-01-02,-1,44
+Healthcare - Biotech,2026-01-09,-2,42
+Healthcare - Biotech,2026-01-16,-3,41
+Healthcare - Biotech,2026-01-23,-4,37
+Healthcare - Biotech,2026-01-30,-5,37
+Healthcare - Biotech,2026-02-06,1,43
+Healthcare - Biotech,2026-02-13,2,44
+Healthcare - Biotech,2026-02-20,3,45
+Healthcare - Biotech,2026-02-27,4,45
+Healthcare - Biotech,2026-03-06,-1,40
+Healthcare - Biotech,2026-03-13,-2,38
+Healthcare - Biotech,2026-03-20,-3,37
+Healthcare - Biotech,2026-03-27,-4,36
+Healthcare - Biotech,2026-04-03,-5,36
+Healthcare - Biotech,2026-04-10,1,44
+Healthcare - Biotech,2026-04-17,2,50
+Healthcare - Biotech,2026-04-24,3,49
+Healthcare - Biotech,2026-05-01,4,51
+Healthcare - Biotech,2026-05-08,5,57
+Healthcare - Biotech,2026-05-15,6,59
+Healthcare - Biotech,2026-05-22,7,65
+Healthcare - Biotech,2026-05-29,8,66
+Healthcare - Biotech,2026-06-05,9,63
+Healthcare - Biotech,2026-06-12,10,64
+Healthcare - Biotech,2026-06-19,11,65
+Healthcare - Biotech,2026-06-26,12,64
+Healthcare - Biotech,2026-07-03,13,65
+Healthcare - Biotech,2026-07-10,14,66
+Healthcare - Biotech,2026-07-17,15,65
+Healthcare - Biotech,2026-07-24,-1,58
+Healthcare - Biotech,2026-07-31,-2,53
+Healthcare - Biotech,2026-08-07,-3,52
+Healthcare - Biotech,2026-08-14,-4,50
+Healthcare - Biotech,2026-08-21,-5,51
+Healthcare - Biotech,2026-08-28,-6,52
+Healthcare - Biotech,2026-09-04,-7,49
+Healthcare - Biotech,2026-09-11,-8,48
+Healthcare - Biotech,2026-09-18,-9,44
+Healthcare - Biotech,2026-09-25,-10,45
+Healthcare - Biotech,2026-10-02,-11,42
+Healthcare - Biotech,2026-10-09,-12,38
+Healthcare - Biotech,2026-10-16,-13,37
+Healthcare - Biotech,2026-10-23,-14,33
+Healthcare - Biotech,2026-10-30,-15,33
+Healthcare - Biotech,2026-11-06,-16,37
+Healthcare - Biotech,2026-11-13,1,42
+Healthcare - Biotech,2026-11-20,2,41
+Healthcare - Biotech,2026-11-27,-1,39
+Healthcare - Biotech,2026-12-04,1,41
+Healthcare - Biotech,2026-12-11,2,44
+Healthcare - Biotech,2026-12-18,3,44
+Healthcare - Biotech,2026-12-25,4,44
 Healthcare - Diagnostics,2024-04-05,1,41
 Healthcare - Diagnostics,2024-04-12,2,45
 Healthcare - Diagnostics,2024-04-19,3,43
@@ -18311,7 +18311,7 @@ Healthcare - Hospitals,2026-11-27,3,54
 Healthcare - Hospitals,2026-12-04,4,54
 Healthcare - Hospitals,2026-12-11,5,54
 Healthcare - Hospitals,2026-12-18,6,54
-Healthcare - Hospitals,2026-12-25,7,53
+Healthcare - Hospitals,2026-12-25,7,54
 Healthcare - Med Devices,2024-04-05,-1,50
 Healthcare - Med Devices,2024-04-12,1,53
 Healthcare - Med Devices,2024-04-19,-1,48
@@ -19169,7 +19169,7 @@ Healthcare - Pharma MNC,2026-11-27,4,43
 Healthcare - Pharma MNC,2026-12-04,5,46
 Healthcare - Pharma MNC,2026-12-11,6,46
 Healthcare - Pharma MNC,2026-12-18,7,46
-Healthcare - Pharma MNC,2026-12-25,8,44
+Healthcare - Pharma MNC,2026-12-25,8,45
 Healthcare - Pharma Pkg,2024-04-05,-1,50
 Healthcare - Pharma Pkg,2024-04-12,-2,54
 Healthcare - Pharma Pkg,2024-04-19,-3,48
@@ -19639,7 +19639,7 @@ Human Resources,2026-11-27,3,38
 Human Resources,2026-12-04,4,38
 Human Resources,2026-12-11,-1,33
 Human Resources,2026-12-18,-2,30
-Human Resources,2026-12-25,1,38
+Human Resources,2026-12-25,1,36
 IT - BPM,2024-04-05,-1,39
 IT - BPM,2024-04-12,1,43
 IT - BPM,2024-04-19,2,41
@@ -20211,7 +20211,7 @@ IT - Hardware & Data Ctr,2026-11-27,-6,50
 IT - Hardware & Data Ctr,2026-12-04,-7,44
 IT - Hardware & Data Ctr,2026-12-11,-8,53
 IT - Hardware & Data Ctr,2026-12-18,-9,49
-IT - Hardware & Data Ctr,2026-12-25,-10,49
+IT - Hardware & Data Ctr,2026-12-25,-10,50
 IT - Product/Platform,2024-04-05,-1,44
 IT - Product/Platform,2024-04-12,1,49
 IT - Product/Platform,2024-04-19,-1,45
@@ -20497,7 +20497,7 @@ IT - Services,2026-11-27,-1,33
 IT - Services,2026-12-04,-2,32
 IT - Services,2026-12-11,-3,32
 IT - Services,2026-12-18,-4,31
-IT - Services,2026-12-25,-5,31
+IT - Services,2026-12-25,-5,32
 IT - Services Lrg,2024-04-05,-1,41
 IT - Services Lrg,2024-04-12,-2,40
 IT - Services Lrg,2024-04-19,-3,36
@@ -21069,7 +21069,7 @@ IT - Software/Consulting,2026-11-27,3,47
 IT - Software/Consulting,2026-12-04,4,48
 IT - Software/Consulting,2026-12-11,5,51
 IT - Software/Consulting,2026-12-18,6,52
-IT - Software/Consulting,2026-12-25,7,50
+IT - Software/Consulting,2026-12-25,7,49
 Index,2024-04-05,1,63
 Index,2024-04-12,2,66
 Index,2024-04-19,3,61
@@ -21212,7 +21212,7 @@ Index,2026-11-27,3,47
 Index,2026-12-04,4,49
 Index,2026-12-11,5,49
 Index,2026-12-18,6,48
-Index,2026-12-25,7,45
+Index,2026-12-25,-1,45
 Industrial - Consumables,2024-04-05,-1,40
 Industrial - Consumables,2024-04-12,1,52
 Industrial - Consumables,2024-04-19,-1,41
@@ -21635,7 +21635,7 @@ Infra - Ceramics,2026-11-27,4,32
 Infra - Ceramics,2026-12-04,5,30
 Infra - Ceramics,2026-12-11,6,28
 Infra - Ceramics,2026-12-18,-1,26
-Infra - Ceramics,2026-12-25,-2,25
+Infra - Ceramics,2026-12-25,-2,23
 Infra - Civil & Roads,2024-04-05,1,51
 Infra - Civil & Roads,2024-04-12,2,55
 Infra - Civil & Roads,2024-04-19,3,52
@@ -22207,7 +22207,7 @@ Infra - EPC Power T&D,2026-11-27,-1,39
 Infra - EPC Power T&D,2026-12-04,1,41
 Infra - EPC Power T&D,2026-12-11,2,42
 Infra - EPC Power T&D,2026-12-18,3,41
-Infra - EPC Power T&D,2026-12-25,-1,39
+Infra - EPC Power T&D,2026-12-25,-1,40
 Infra - Engg Consultancy,2024-04-05,-1,56
 Infra - Engg Consultancy,2024-04-12,-2,56
 Infra - Engg Consultancy,2024-04-19,-3,51
@@ -22350,7 +22350,7 @@ Infra - Engg Consultancy,2026-11-27,-11,41
 Infra - Engg Consultancy,2026-12-04,1,42
 Infra - Engg Consultancy,2026-12-11,-1,41
 Infra - Engg Consultancy,2026-12-18,1,42
-Infra - Engg Consultancy,2026-12-25,2,45
+Infra - Engg Consultancy,2026-12-25,2,44
 Infra - Home Furnish,2024-04-05,-1,29
 Infra - Home Furnish,2024-04-12,-2,29
 Infra - Home Furnish,2024-04-19,-3,26
@@ -22962,7 +22962,7 @@ Logistics - Airlines,2026-11-27,4,56
 Logistics - Airlines,2026-12-04,5,55
 Logistics - Airlines,2026-12-11,6,54
 Logistics - Airlines,2026-12-18,7,53
-Logistics - Airlines,2026-12-25,8,49
+Logistics - Airlines,2026-12-25,-1,49
 Logistics - Express,2024-04-05,1,36
 Logistics - Express,2024-04-12,2,38
 Logistics - Express,2024-04-19,3,37
@@ -23105,7 +23105,7 @@ Logistics - Express,2026-11-27,3,49
 Logistics - Express,2026-12-04,4,49
 Logistics - Express,2026-12-11,5,50
 Logistics - Express,2026-12-18,6,50
-Logistics - Express,2026-12-25,-1,48
+Logistics - Express,2026-12-25,7,49
 Logistics - Freight & 3PL,2024-04-05,-1,41
 Logistics - Freight & 3PL,2024-04-12,1,46
 Logistics - Freight & 3PL,2024-04-19,2,43
@@ -23391,7 +23391,7 @@ Logistics - Ports,2026-11-27,3,56
 Logistics - Ports,2026-12-04,4,55
 Logistics - Ports,2026-12-11,-1,52
 Logistics - Ports,2026-12-18,-2,48
-Logistics - Ports,2026-12-25,-3,46
+Logistics - Ports,2026-12-25,-3,45
 Logistics - Rail & Whsg,2024-04-05,-1,53
 Logistics - Rail & Whsg,2024-04-12,-2,55
 Logistics - Rail & Whsg,2024-04-19,-3,50
@@ -24401,139 +24401,139 @@ Media - Films & Gaming,2024-05-17,-2,35
 Media - Films & Gaming,2024-05-24,-3,36
 Media - Films & Gaming,2024-05-31,-4,35
 Media - Films & Gaming,2024-06-07,-5,37
-Media - Films & Gaming,2024-06-14,1,44
-Media - Films & Gaming,2024-06-21,2,46
-Media - Films & Gaming,2024-06-28,3,46
+Media - Films & Gaming,2024-06-14,1,45
+Media - Films & Gaming,2024-06-21,2,47
+Media - Films & Gaming,2024-06-28,3,47
 Media - Films & Gaming,2024-07-05,4,47
-Media - Films & Gaming,2024-07-12,5,48
-Media - Films & Gaming,2024-07-19,6,47
-Media - Films & Gaming,2024-07-26,7,45
-Media - Films & Gaming,2024-08-02,8,49
-Media - Films & Gaming,2024-08-09,9,48
-Media - Films & Gaming,2024-08-16,10,51
-Media - Films & Gaming,2024-08-23,11,52
-Media - Films & Gaming,2024-08-30,12,51
-Media - Films & Gaming,2024-09-06,13,53
-Media - Films & Gaming,2024-09-13,14,55
+Media - Films & Gaming,2024-07-12,5,49
+Media - Films & Gaming,2024-07-19,6,48
+Media - Films & Gaming,2024-07-26,7,47
+Media - Films & Gaming,2024-08-02,8,51
+Media - Films & Gaming,2024-08-09,9,50
+Media - Films & Gaming,2024-08-16,10,53
+Media - Films & Gaming,2024-08-23,11,54
+Media - Films & Gaming,2024-08-30,12,54
+Media - Films & Gaming,2024-09-06,13,55
+Media - Films & Gaming,2024-09-13,14,57
 Media - Films & Gaming,2024-09-20,15,57
-Media - Films & Gaming,2024-09-27,16,59
+Media - Films & Gaming,2024-09-27,16,60
 Media - Films & Gaming,2024-10-04,17,58
 Media - Films & Gaming,2024-10-11,-1,53
-Media - Films & Gaming,2024-10-18,-2,51
-Media - Films & Gaming,2024-10-25,-3,44
-Media - Films & Gaming,2024-11-01,-4,43
-Media - Films & Gaming,2024-11-08,-5,45
-Media - Films & Gaming,2024-11-15,-6,42
-Media - Films & Gaming,2024-11-22,-7,40
-Media - Films & Gaming,2024-11-29,-8,45
+Media - Films & Gaming,2024-10-18,-2,52
+Media - Films & Gaming,2024-10-25,-3,45
+Media - Films & Gaming,2024-11-01,-4,45
+Media - Films & Gaming,2024-11-08,-5,46
+Media - Films & Gaming,2024-11-15,-6,43
+Media - Films & Gaming,2024-11-22,-7,41
+Media - Films & Gaming,2024-11-29,-8,46
 Media - Films & Gaming,2024-12-06,1,51
 Media - Films & Gaming,2024-12-13,2,53
-Media - Films & Gaming,2024-12-20,3,52
-Media - Films & Gaming,2024-12-27,4,50
-Media - Films & Gaming,2025-01-03,5,49
-Media - Films & Gaming,2025-01-10,6,47
-Media - Films & Gaming,2025-01-17,-1,43
-Media - Films & Gaming,2025-01-24,-2,42
-Media - Films & Gaming,2025-01-31,-3,38
-Media - Films & Gaming,2025-02-07,-4,39
-Media - Films & Gaming,2025-02-14,-5,36
-Media - Films & Gaming,2025-02-21,-6,33
+Media - Films & Gaming,2024-12-20,3,53
+Media - Films & Gaming,2024-12-27,4,52
+Media - Films & Gaming,2025-01-03,5,51
+Media - Films & Gaming,2025-01-10,6,49
+Media - Films & Gaming,2025-01-17,-1,44
+Media - Films & Gaming,2025-01-24,-2,43
+Media - Films & Gaming,2025-01-31,-3,39
+Media - Films & Gaming,2025-02-07,-4,40
+Media - Films & Gaming,2025-02-14,-5,37
+Media - Films & Gaming,2025-02-21,-6,34
 Media - Films & Gaming,2025-02-28,-7,32
 Media - Films & Gaming,2025-03-07,-8,31
 Media - Films & Gaming,2025-03-14,-9,30
 Media - Films & Gaming,2025-03-21,-10,30
-Media - Films & Gaming,2025-03-28,-11,30
-Media - Films & Gaming,2025-04-04,-12,32
-Media - Films & Gaming,2025-04-11,-13,31
+Media - Films & Gaming,2025-03-28,-11,29
+Media - Films & Gaming,2025-04-04,-12,31
+Media - Films & Gaming,2025-04-11,-13,32
 Media - Films & Gaming,2025-04-18,1,36
 Media - Films & Gaming,2025-04-25,2,38
-Media - Films & Gaming,2025-05-02,3,37
+Media - Films & Gaming,2025-05-02,3,38
 Media - Films & Gaming,2025-05-09,4,38
 Media - Films & Gaming,2025-05-16,5,43
-Media - Films & Gaming,2025-05-23,6,47
-Media - Films & Gaming,2025-05-30,7,47
-Media - Films & Gaming,2025-06-06,8,47
-Media - Films & Gaming,2025-06-13,9,50
-Media - Films & Gaming,2025-06-20,10,51
-Media - Films & Gaming,2025-06-27,11,52
-Media - Films & Gaming,2025-07-04,12,56
-Media - Films & Gaming,2025-07-11,13,56
+Media - Films & Gaming,2025-05-23,6,46
+Media - Films & Gaming,2025-05-30,7,46
+Media - Films & Gaming,2025-06-06,8,46
+Media - Films & Gaming,2025-06-13,9,48
+Media - Films & Gaming,2025-06-20,10,50
+Media - Films & Gaming,2025-06-27,11,51
+Media - Films & Gaming,2025-07-04,12,55
+Media - Films & Gaming,2025-07-11,13,55
 Media - Films & Gaming,2025-07-18,14,54
 Media - Films & Gaming,2025-07-25,15,53
 Media - Films & Gaming,2025-08-01,-1,50
-Media - Films & Gaming,2025-08-08,-2,50
-Media - Films & Gaming,2025-08-15,-3,51
-Media - Films & Gaming,2025-08-22,-4,49
-Media - Films & Gaming,2025-08-29,-5,46
+Media - Films & Gaming,2025-08-08,-2,49
+Media - Films & Gaming,2025-08-15,-3,50
+Media - Films & Gaming,2025-08-22,-4,48
+Media - Films & Gaming,2025-08-29,-5,45
 Media - Films & Gaming,2025-09-05,-6,45
 Media - Films & Gaming,2025-09-12,-7,44
 Media - Films & Gaming,2025-09-19,-8,45
 Media - Films & Gaming,2025-09-26,-9,45
 Media - Films & Gaming,2025-10-03,-10,44
-Media - Films & Gaming,2025-10-10,-11,43
-Media - Films & Gaming,2025-10-17,-12,41
-Media - Films & Gaming,2025-10-24,-13,43
-Media - Films & Gaming,2025-10-31,1,45
-Media - Films & Gaming,2025-11-07,2,47
-Media - Films & Gaming,2025-11-14,3,45
-Media - Films & Gaming,2025-11-21,-1,44
-Media - Films & Gaming,2025-11-28,-2,42
-Media - Films & Gaming,2025-12-05,-3,42
-Media - Films & Gaming,2025-12-12,-4,40
-Media - Films & Gaming,2025-12-19,-5,42
-Media - Films & Gaming,2025-12-26,1,44
-Media - Films & Gaming,2026-01-02,2,45
-Media - Films & Gaming,2026-01-09,3,46
-Media - Films & Gaming,2026-01-16,-1,43
-Media - Films & Gaming,2026-01-23,-2,40
-Media - Films & Gaming,2026-01-30,-3,39
-Media - Films & Gaming,2026-02-06,-4,39
-Media - Films & Gaming,2026-02-13,1,43
-Media - Films & Gaming,2026-02-20,-1,41
-Media - Films & Gaming,2026-02-27,-2,40
-Media - Films & Gaming,2026-03-06,-3,36
-Media - Films & Gaming,2026-03-13,-4,35
-Media - Films & Gaming,2026-03-20,-5,33
-Media - Films & Gaming,2026-03-27,-6,30
-Media - Films & Gaming,2026-04-03,-7,27
+Media - Films & Gaming,2025-10-10,-11,44
+Media - Films & Gaming,2025-10-17,-12,43
+Media - Films & Gaming,2025-10-24,-13,45
+Media - Films & Gaming,2025-10-31,1,47
+Media - Films & Gaming,2025-11-07,2,50
+Media - Films & Gaming,2025-11-14,3,49
+Media - Films & Gaming,2025-11-21,4,48
+Media - Films & Gaming,2025-11-28,-1,46
+Media - Films & Gaming,2025-12-05,-2,45
+Media - Films & Gaming,2025-12-12,-3,44
+Media - Films & Gaming,2025-12-19,-4,45
+Media - Films & Gaming,2025-12-26,-5,46
+Media - Films & Gaming,2026-01-02,-6,46
+Media - Films & Gaming,2026-01-09,-7,46
+Media - Films & Gaming,2026-01-16,-8,43
+Media - Films & Gaming,2026-01-23,-9,42
+Media - Films & Gaming,2026-01-30,-10,40
+Media - Films & Gaming,2026-02-06,-11,40
+Media - Films & Gaming,2026-02-13,-12,43
+Media - Films & Gaming,2026-02-20,-13,42
+Media - Films & Gaming,2026-02-27,-14,40
+Media - Films & Gaming,2026-03-06,-15,36
+Media - Films & Gaming,2026-03-13,-16,35
+Media - Films & Gaming,2026-03-20,-17,33
+Media - Films & Gaming,2026-03-27,-18,30
+Media - Films & Gaming,2026-04-03,-19,28
 Media - Films & Gaming,2026-04-10,1,38
-Media - Films & Gaming,2026-04-17,2,46
-Media - Films & Gaming,2026-04-24,3,47
+Media - Films & Gaming,2026-04-17,2,45
+Media - Films & Gaming,2026-04-24,3,46
 Media - Films & Gaming,2026-05-01,4,49
-Media - Films & Gaming,2026-05-08,5,51
+Media - Films & Gaming,2026-05-08,5,50
 Media - Films & Gaming,2026-05-15,6,48
-Media - Films & Gaming,2026-05-22,7,48
-Media - Films & Gaming,2026-05-29,8,48
-Media - Films & Gaming,2026-06-05,9,49
-Media - Films & Gaming,2026-06-12,10,47
+Media - Films & Gaming,2026-05-22,7,47
+Media - Films & Gaming,2026-05-29,8,47
+Media - Films & Gaming,2026-06-05,9,48
+Media - Films & Gaming,2026-06-12,10,48
 Media - Films & Gaming,2026-06-19,11,52
-Media - Films & Gaming,2026-06-26,12,51
-Media - Films & Gaming,2026-07-03,-1,49
-Media - Films & Gaming,2026-07-10,-2,48
-Media - Films & Gaming,2026-07-17,-3,48
-Media - Films & Gaming,2026-07-24,1,50
-Media - Films & Gaming,2026-07-31,2,53
-Media - Films & Gaming,2026-08-07,3,54
-Media - Films & Gaming,2026-08-14,4,55
-Media - Films & Gaming,2026-08-21,5,54
-Media - Films & Gaming,2026-08-28,6,55
-Media - Films & Gaming,2026-09-04,7,54
-Media - Films & Gaming,2026-09-11,8,54
-Media - Films & Gaming,2026-09-18,-1,52
-Media - Films & Gaming,2026-09-25,-2,52
-Media - Films & Gaming,2026-10-02,-3,50
-Media - Films & Gaming,2026-10-09,-4,50
-Media - Films & Gaming,2026-10-16,-5,50
-Media - Films & Gaming,2026-10-23,-6,49
-Media - Films & Gaming,2026-10-30,-7,48
-Media - Films & Gaming,2026-11-06,1,52
-Media - Films & Gaming,2026-11-13,2,55
-Media - Films & Gaming,2026-11-20,3,56
-Media - Films & Gaming,2026-11-27,4,52
-Media - Films & Gaming,2026-12-04,-1,51
-Media - Films & Gaming,2026-12-11,-2,50
-Media - Films & Gaming,2026-12-18,-3,49
-Media - Films & Gaming,2026-12-25,-4,47
+Media - Films & Gaming,2026-06-26,12,50
+Media - Films & Gaming,2026-07-03,-1,48
+Media - Films & Gaming,2026-07-10,-2,47
+Media - Films & Gaming,2026-07-17,-3,47
+Media - Films & Gaming,2026-07-24,1,49
+Media - Films & Gaming,2026-07-31,2,51
+Media - Films & Gaming,2026-08-07,3,53
+Media - Films & Gaming,2026-08-14,4,54
+Media - Films & Gaming,2026-08-21,5,52
+Media - Films & Gaming,2026-08-28,6,53
+Media - Films & Gaming,2026-09-04,7,53
+Media - Films & Gaming,2026-09-11,8,53
+Media - Films & Gaming,2026-09-18,-1,51
+Media - Films & Gaming,2026-09-25,1,54
+Media - Films & Gaming,2026-10-02,2,53
+Media - Films & Gaming,2026-10-09,-1,51
+Media - Films & Gaming,2026-10-16,-2,52
+Media - Films & Gaming,2026-10-23,-3,50
+Media - Films & Gaming,2026-10-30,-4,48
+Media - Films & Gaming,2026-11-06,-5,52
+Media - Films & Gaming,2026-11-13,1,54
+Media - Films & Gaming,2026-11-20,2,55
+Media - Films & Gaming,2026-11-27,3,52
+Media - Films & Gaming,2026-12-04,-1,52
+Media - Films & Gaming,2026-12-11,-2,51
+Media - Films & Gaming,2026-12-18,-3,50
+Media - Films & Gaming,2026-12-25,-4,49
 Media - Print & Pub,2024-04-05,-1,48
 Media - Print & Pub,2024-04-12,1,49
 Media - Print & Pub,2024-04-19,-1,46
@@ -25105,7 +25105,7 @@ Metals - Aluminium,2026-11-27,-11,46
 Metals - Aluminium,2026-12-04,1,48
 Metals - Aluminium,2026-12-11,2,48
 Metals - Aluminium,2026-12-18,3,48
-Metals - Aluminium,2026-12-25,4,48
+Metals - Aluminium,2026-12-25,4,47
 Metals - Casting/Forging,2024-04-05,-1,43
 Metals - Casting/Forging,2024-04-12,-2,47
 Metals - Casting/Forging,2024-04-19,-3,42
@@ -25534,7 +25534,7 @@ Metals - Diversified,2026-11-27,-1,50
 Metals - Diversified,2026-12-04,-2,51
 Metals - Diversified,2026-12-11,-3,52
 Metals - Diversified,2026-12-18,1,56
-Metals - Diversified,2026-12-25,2,54
+Metals - Diversified,2026-12-25,2,56
 Metals - Iron & Steel,2024-04-05,-1,58
 Metals - Iron & Steel,2024-04-12,-2,60
 Metals - Iron & Steel,2024-04-19,-3,52
@@ -25677,7 +25677,7 @@ Metals - Iron & Steel,2026-11-27,-2,44
 Metals - Iron & Steel,2026-12-04,-3,45
 Metals - Iron & Steel,2026-12-11,1,49
 Metals - Iron & Steel,2026-12-18,2,46
-Metals - Iron & Steel,2026-12-25,-1,43
+Metals - Iron & Steel,2026-12-25,-1,41
 Metals - Mining,2024-04-05,-1,40
 Metals - Mining,2024-04-12,1,47
 Metals - Mining,2024-04-19,2,46
@@ -25820,7 +25820,7 @@ Metals - Mining,2026-11-27,-2,35
 Metals - Mining,2026-12-04,-3,35
 Metals - Mining,2026-12-11,-4,34
 Metals - Mining,2026-12-18,-5,34
-Metals - Mining,2026-12-25,-6,33
+Metals - Mining,2026-12-25,-6,34
 Metals - Misc,2024-04-05,1,52
 Metals - Misc,2024-04-12,2,62
 Metals - Misc,2024-04-19,3,52
@@ -26678,7 +26678,7 @@ Metals - Steel Stainless,2026-11-27,-7,50
 Metals - Steel Stainless,2026-12-04,-8,51
 Metals - Steel Stainless,2026-12-11,-9,51
 Metals - Steel Stainless,2026-12-18,-10,49
-Metals - Steel Stainless,2026-12-25,-11,50
+Metals - Steel Stainless,2026-12-25,-11,49
 Non Banking Financial Company (NBFC),2025-10-03,1,62
 Non Banking Financial Company (NBFC),2025-10-10,2,62
 Non Banking Financial Company (NBFC),2025-10-17,-1,57
@@ -26872,7 +26872,7 @@ Oil and Gas,2026-11-27,-1,39
 Oil and Gas,2026-12-04,1,43
 Oil and Gas,2026-12-11,2,41
 Oil and Gas,2026-12-18,-1,40
-Oil and Gas,2026-12-25,-2,37
+Oil and Gas,2026-12-25,-2,36
 Other Electrical Equipment,2026-02-13,1,21
 Other Electrical Equipment,2026-02-20,2,20
 Other Electrical Equipment,2026-02-27,3,16
@@ -26918,7 +26918,7 @@ Other Electrical Equipment,2026-11-27,-13,36
 Other Electrical Equipment,2026-12-04,-14,39
 Other Electrical Equipment,2026-12-11,1,42
 Other Electrical Equipment,2026-12-18,2,42
-Other Electrical Equipment,2026-12-25,-1,37
+Other Electrical Equipment,2026-12-25,-1,38
 Others,2024-04-05,-1,49
 Others,2024-04-12,-2,48
 Others,2024-04-19,-3,47
@@ -27061,7 +27061,7 @@ Others,2026-11-27,-9,39
 Others,2026-12-04,-10,39
 Others,2026-12-11,-11,40
 Others,2026-12-18,-12,40
-Others,2026-12-25,-13,40
+Others,2026-12-25,-13,41
 Packaging,2024-04-05,-1,46
 Packaging,2024-04-12,-2,50
 Packaging,2024-04-19,-3,47
@@ -27919,7 +27919,7 @@ Paper & Pkg - Rigid,2026-11-27,3,52
 Paper & Pkg - Rigid,2026-12-04,4,54
 Paper & Pkg - Rigid,2026-12-11,5,53
 Paper & Pkg - Rigid,2026-12-18,6,50
-Paper & Pkg - Rigid,2026-12-25,-1,50
+Paper & Pkg - Rigid,2026-12-25,7,50
 Power - Equipment,2024-04-05,-1,69
 Power - Equipment,2024-04-12,-2,69
 Power - Equipment,2024-04-19,-3,69
@@ -28205,7 +28205,7 @@ Power - Generation,2026-11-27,4,43
 Power - Generation,2026-12-04,5,45
 Power - Generation,2026-12-11,6,43
 Power - Generation,2026-12-18,7,42
-Power - Generation,2026-12-25,-1,41
+Power - Generation,2026-12-25,-1,42
 Power - Green,2024-04-05,-1,56
 Power - Green,2024-04-12,-2,59
 Power - Green,2024-04-19,-3,57
@@ -28915,7 +28915,7 @@ Power - Wiring,2026-11-27,3,44
 Power - Wiring,2026-12-04,-1,40
 Power - Wiring,2026-12-11,-2,37
 Power - Wiring,2026-12-18,-3,39
-Power - Wiring,2026-12-25,-4,36
+Power - Wiring,2026-12-25,-4,37
 Real Estate,2024-04-05,-1,54
 Real Estate,2024-04-12,-2,61
 Real Estate,2024-04-19,-3,51
@@ -29216,19 +29216,19 @@ Real Estate - Developers,2024-06-14,1,61
 Real Estate - Developers,2024-06-21,2,63
 Real Estate - Developers,2024-06-28,3,62
 Real Estate - Developers,2024-07-05,4,63
-Real Estate - Developers,2024-07-12,5,64
+Real Estate - Developers,2024-07-12,5,63
 Real Estate - Developers,2024-07-19,-1,60
 Real Estate - Developers,2024-07-26,-2,58
 Real Estate - Developers,2024-08-02,1,61
-Real Estate - Developers,2024-08-09,-1,56
+Real Estate - Developers,2024-08-09,-1,57
 Real Estate - Developers,2024-08-16,-2,57
-Real Estate - Developers,2024-08-23,-3,58
-Real Estate - Developers,2024-08-30,-4,58
-Real Estate - Developers,2024-09-06,-5,57
-Real Estate - Developers,2024-09-13,-6,57
-Real Estate - Developers,2024-09-20,-7,58
-Real Estate - Developers,2024-09-27,1,60
-Real Estate - Developers,2024-10-04,-1,56
+Real Estate - Developers,2024-08-23,-3,59
+Real Estate - Developers,2024-08-30,-4,59
+Real Estate - Developers,2024-09-06,-5,58
+Real Estate - Developers,2024-09-13,-6,58
+Real Estate - Developers,2024-09-20,1,58
+Real Estate - Developers,2024-09-27,2,60
+Real Estate - Developers,2024-10-04,-1,57
 Real Estate - Developers,2024-10-11,-2,54
 Real Estate - Developers,2024-10-18,-3,55
 Real Estate - Developers,2024-10-25,-4,51
@@ -29241,7 +29241,7 @@ Real Estate - Developers,2024-12-06,1,55
 Real Estate - Developers,2024-12-13,2,57
 Real Estate - Developers,2024-12-20,3,56
 Real Estate - Developers,2024-12-27,4,54
-Real Estate - Developers,2025-01-03,5,56
+Real Estate - Developers,2025-01-03,5,55
 Real Estate - Developers,2025-01-10,6,53
 Real Estate - Developers,2025-01-17,-1,48
 Real Estate - Developers,2025-01-24,-2,47
@@ -29250,7 +29250,7 @@ Real Estate - Developers,2025-02-07,-4,45
 Real Estate - Developers,2025-02-14,-5,41
 Real Estate - Developers,2025-02-21,-6,36
 Real Estate - Developers,2025-02-28,-7,35
-Real Estate - Developers,2025-03-07,-8,35
+Real Estate - Developers,2025-03-07,-8,34
 Real Estate - Developers,2025-03-14,-9,35
 Real Estate - Developers,2025-03-21,-10,37
 Real Estate - Developers,2025-03-28,-11,39
@@ -29258,7 +29258,7 @@ Real Estate - Developers,2025-04-04,-12,38
 Real Estate - Developers,2025-04-11,-13,36
 Real Estate - Developers,2025-04-18,1,41
 Real Estate - Developers,2025-04-25,2,43
-Real Estate - Developers,2025-05-02,3,43
+Real Estate - Developers,2025-05-02,3,42
 Real Estate - Developers,2025-05-09,4,41
 Real Estate - Developers,2025-05-16,5,44
 Real Estate - Developers,2025-05-23,6,48
@@ -29272,39 +29272,39 @@ Real Estate - Developers,2025-07-11,13,55
 Real Estate - Developers,2025-07-18,14,55
 Real Estate - Developers,2025-07-25,15,53
 Real Estate - Developers,2025-08-01,-1,49
-Real Estate - Developers,2025-08-08,-2,46
-Real Estate - Developers,2025-08-15,-3,45
-Real Estate - Developers,2025-08-22,-4,47
+Real Estate - Developers,2025-08-08,-2,47
+Real Estate - Developers,2025-08-15,-3,46
+Real Estate - Developers,2025-08-22,-4,48
 Real Estate - Developers,2025-08-29,-5,47
-Real Estate - Developers,2025-09-05,-6,47
+Real Estate - Developers,2025-09-05,-6,48
 Real Estate - Developers,2025-09-12,-7,49
 Real Estate - Developers,2025-09-19,1,50
 Real Estate - Developers,2025-09-26,2,49
 Real Estate - Developers,2025-10-03,-1,48
 Real Estate - Developers,2025-10-10,1,48
-Real Estate - Developers,2025-10-17,-1,47
-Real Estate - Developers,2025-10-24,1,48
-Real Estate - Developers,2025-10-31,2,49
+Real Estate - Developers,2025-10-17,-1,48
+Real Estate - Developers,2025-10-24,1,49
+Real Estate - Developers,2025-10-31,2,50
 Real Estate - Developers,2025-11-07,3,48
 Real Estate - Developers,2025-11-14,-1,47
-Real Estate - Developers,2025-11-21,-2,45
+Real Estate - Developers,2025-11-21,-2,46
 Real Estate - Developers,2025-11-28,-3,44
 Real Estate - Developers,2025-12-05,-4,43
 Real Estate - Developers,2025-12-12,-5,41
 Real Estate - Developers,2025-12-19,-6,41
 Real Estate - Developers,2025-12-26,-7,42
-Real Estate - Developers,2026-01-02,-8,42
+Real Estate - Developers,2026-01-02,-8,43
 Real Estate - Developers,2026-01-09,-9,42
 Real Estate - Developers,2026-01-16,-10,39
 Real Estate - Developers,2026-01-23,-11,35
 Real Estate - Developers,2026-01-30,-12,34
-Real Estate - Developers,2026-02-06,-13,37
-Real Estate - Developers,2026-02-13,1,40
+Real Estate - Developers,2026-02-06,-13,38
+Real Estate - Developers,2026-02-13,1,41
 Real Estate - Developers,2026-02-20,-1,39
 Real Estate - Developers,2026-02-27,-2,37
 Real Estate - Developers,2026-03-06,-3,32
 Real Estate - Developers,2026-03-13,-4,30
-Real Estate - Developers,2026-03-20,-5,29
+Real Estate - Developers,2026-03-20,-5,30
 Real Estate - Developers,2026-03-27,-6,28
 Real Estate - Developers,2026-04-03,-7,27
 Real Estate - Developers,2026-04-10,1,37
@@ -29317,7 +29317,7 @@ Real Estate - Developers,2026-05-22,7,45
 Real Estate - Developers,2026-05-29,8,46
 Real Estate - Developers,2026-06-05,9,45
 Real Estate - Developers,2026-06-12,10,44
-Real Estate - Developers,2026-06-19,11,48
+Real Estate - Developers,2026-06-19,11,49
 Real Estate - Developers,2026-06-26,12,49
 Real Estate - Developers,2026-07-03,13,50
 Real Estate - Developers,2026-07-10,14,52
@@ -29328,7 +29328,7 @@ Real Estate - Developers,2026-08-07,18,51
 Real Estate - Developers,2026-08-14,19,51
 Real Estate - Developers,2026-08-21,20,51
 Real Estate - Developers,2026-08-28,21,51
-Real Estate - Developers,2026-09-04,-1,50
+Real Estate - Developers,2026-09-04,-1,51
 Real Estate - Developers,2026-09-11,-2,49
 Real Estate - Developers,2026-09-18,-3,46
 Real Estate - Developers,2026-09-25,-4,48
@@ -29344,7 +29344,7 @@ Real Estate - Developers,2026-11-27,3,49
 Real Estate - Developers,2026-12-04,4,50
 Real Estate - Developers,2026-12-11,5,50
 Real Estate - Developers,2026-12-18,6,49
-Real Estate - Developers,2026-12-25,7,47
+Real Estate - Developers,2026-12-25,7,48
 Telecom,2024-04-05,-1,46
 Telecom,2024-04-12,-2,46
 Telecom,2024-04-19,-3,44
@@ -30773,7 +30773,7 @@ Textiles - Home Txtl,2026-11-27,4,68
 Textiles - Home Txtl,2026-12-04,5,70
 Textiles - Home Txtl,2026-12-11,6,75
 Textiles - Home Txtl,2026-12-18,7,77
-Textiles - Home Txtl,2026-12-25,8,71
+Textiles - Home Txtl,2026-12-25,8,72
 Textiles - Leather,2024-04-05,1,37
 Textiles - Leather,2024-04-12,2,47
 Textiles - Leather,2024-04-19,3,46
@@ -30916,7 +30916,7 @@ Textiles - Leather,2026-11-27,-6,50
 Textiles - Leather,2026-12-04,-7,52
 Textiles - Leather,2026-12-11,-8,52
 Textiles - Leather,2026-12-18,1,58
-Textiles - Leather,2026-12-25,2,56
+Textiles - Leather,2026-12-25,2,55
 Textiles - Man-made Fibre,2024-04-05,-1,45
 Textiles - Man-made Fibre,2024-04-12,1,47
 Textiles - Man-made Fibre,2024-04-19,-1,44
@@ -31345,7 +31345,7 @@ Textiles - Processing,2026-11-27,-12,31
 Textiles - Processing,2026-12-04,-13,33
 Textiles - Processing,2026-12-11,-14,30
 Textiles - Processing,2026-12-18,-15,28
-Textiles - Processing,2026-12-25,-16,26
+Textiles - Processing,2026-12-25,-16,27
 Textiles - Yarn & Spinning,2024-04-05,-1,41
 Textiles - Yarn & Spinning,2024-04-12,1,47
 Textiles - Yarn & Spinning,2024-04-19,2,44
@@ -31503,8 +31503,8 @@ Trading - Diversified,2024-06-14,1,50
 Trading - Diversified,2024-06-21,2,53
 Trading - Diversified,2024-06-28,3,52
 Trading - Diversified,2024-07-05,4,54
-Trading - Diversified,2024-07-12,5,55
-Trading - Diversified,2024-07-19,6,52
+Trading - Diversified,2024-07-12,5,56
+Trading - Diversified,2024-07-19,6,53
 Trading - Diversified,2024-07-26,7,55
 Trading - Diversified,2024-08-02,8,59
 Trading - Diversified,2024-08-09,9,55
@@ -31512,40 +31512,40 @@ Trading - Diversified,2024-08-16,10,55
 Trading - Diversified,2024-08-23,11,55
 Trading - Diversified,2024-08-30,12,57
 Trading - Diversified,2024-09-06,13,56
-Trading - Diversified,2024-09-13,-1,54
+Trading - Diversified,2024-09-13,-1,55
 Trading - Diversified,2024-09-20,-2,54
 Trading - Diversified,2024-09-27,-3,53
-Trading - Diversified,2024-10-04,-4,50
+Trading - Diversified,2024-10-04,-4,51
 Trading - Diversified,2024-10-11,-5,50
-Trading - Diversified,2024-10-18,-6,51
+Trading - Diversified,2024-10-18,-6,52
 Trading - Diversified,2024-10-25,-7,49
-Trading - Diversified,2024-11-01,-8,46
+Trading - Diversified,2024-11-01,-8,47
 Trading - Diversified,2024-11-08,-9,48
 Trading - Diversified,2024-11-15,-10,47
 Trading - Diversified,2024-11-22,-11,46
-Trading - Diversified,2024-11-29,-12,48
+Trading - Diversified,2024-11-29,-12,47
 Trading - Diversified,2024-12-06,1,52
 Trading - Diversified,2024-12-13,2,54
 Trading - Diversified,2024-12-20,3,53
 Trading - Diversified,2024-12-27,4,52
-Trading - Diversified,2025-01-03,5,51
-Trading - Diversified,2025-01-10,-1,50
-Trading - Diversified,2025-01-17,-2,47
-Trading - Diversified,2025-01-24,-3,48
-Trading - Diversified,2025-01-31,-4,45
-Trading - Diversified,2025-02-07,-5,46
-Trading - Diversified,2025-02-14,-6,43
-Trading - Diversified,2025-02-21,-7,40
-Trading - Diversified,2025-02-28,-8,37
-Trading - Diversified,2025-03-07,-9,35
-Trading - Diversified,2025-03-14,-10,36
-Trading - Diversified,2025-03-21,-11,36
-Trading - Diversified,2025-03-28,-12,37
-Trading - Diversified,2025-04-04,-13,36
-Trading - Diversified,2025-04-11,-14,34
-Trading - Diversified,2025-04-18,1,39
+Trading - Diversified,2025-01-03,5,52
+Trading - Diversified,2025-01-10,6,51
+Trading - Diversified,2025-01-17,-1,48
+Trading - Diversified,2025-01-24,-2,49
+Trading - Diversified,2025-01-31,-3,46
+Trading - Diversified,2025-02-07,-4,46
+Trading - Diversified,2025-02-14,-5,44
+Trading - Diversified,2025-02-21,-6,40
+Trading - Diversified,2025-02-28,-7,38
+Trading - Diversified,2025-03-07,-8,36
+Trading - Diversified,2025-03-14,-9,37
+Trading - Diversified,2025-03-21,-10,37
+Trading - Diversified,2025-03-28,-11,38
+Trading - Diversified,2025-04-04,-12,37
+Trading - Diversified,2025-04-11,-13,35
+Trading - Diversified,2025-04-18,1,40
 Trading - Diversified,2025-04-25,2,43
-Trading - Diversified,2025-05-02,3,41
+Trading - Diversified,2025-05-02,3,42
 Trading - Diversified,2025-05-09,4,39
 Trading - Diversified,2025-05-16,5,43
 Trading - Diversified,2025-05-23,6,46
@@ -31554,21 +31554,21 @@ Trading - Diversified,2025-06-06,8,50
 Trading - Diversified,2025-06-13,9,50
 Trading - Diversified,2025-06-20,10,48
 Trading - Diversified,2025-06-27,11,49
-Trading - Diversified,2025-07-04,12,51
-Trading - Diversified,2025-07-11,13,51
-Trading - Diversified,2025-07-18,14,50
+Trading - Diversified,2025-07-04,12,52
+Trading - Diversified,2025-07-11,13,52
+Trading - Diversified,2025-07-18,14,51
 Trading - Diversified,2025-07-25,15,50
-Trading - Diversified,2025-08-01,-1,49
-Trading - Diversified,2025-08-08,-2,47
-Trading - Diversified,2025-08-15,-3,46
-Trading - Diversified,2025-08-22,-4,48
+Trading - Diversified,2025-08-01,-1,50
+Trading - Diversified,2025-08-08,-2,48
+Trading - Diversified,2025-08-15,-3,47
+Trading - Diversified,2025-08-22,-4,49
 Trading - Diversified,2025-08-29,-5,48
 Trading - Diversified,2025-09-05,1,50
 Trading - Diversified,2025-09-12,2,51
-Trading - Diversified,2025-09-19,3,50
-Trading - Diversified,2025-09-26,-1,47
-Trading - Diversified,2025-10-03,-2,46
-Trading - Diversified,2025-10-10,-3,47
+Trading - Diversified,2025-09-19,3,51
+Trading - Diversified,2025-09-26,-1,48
+Trading - Diversified,2025-10-03,-2,47
+Trading - Diversified,2025-10-10,-3,48
 Trading - Diversified,2025-10-17,-4,46
 Trading - Diversified,2025-10-24,-5,46
 Trading - Diversified,2025-10-31,-6,46
@@ -31578,60 +31578,60 @@ Trading - Diversified,2025-11-21,-9,44
 Trading - Diversified,2025-11-28,-10,42
 Trading - Diversified,2025-12-05,-11,41
 Trading - Diversified,2025-12-12,-12,40
-Trading - Diversified,2025-12-19,-13,40
+Trading - Diversified,2025-12-19,-13,41
 Trading - Diversified,2025-12-26,-14,43
 Trading - Diversified,2026-01-02,1,44
 Trading - Diversified,2026-01-09,-1,42
 Trading - Diversified,2026-01-16,-2,40
 Trading - Diversified,2026-01-23,-3,38
-Trading - Diversified,2026-01-30,-4,36
-Trading - Diversified,2026-02-06,-5,37
-Trading - Diversified,2026-02-13,1,40
-Trading - Diversified,2026-02-20,-1,40
-Trading - Diversified,2026-02-27,-2,41
-Trading - Diversified,2026-03-06,-3,37
-Trading - Diversified,2026-03-13,-4,37
-Trading - Diversified,2026-03-20,-5,34
-Trading - Diversified,2026-03-27,-6,32
-Trading - Diversified,2026-04-03,-7,33
+Trading - Diversified,2026-01-30,-4,35
+Trading - Diversified,2026-02-06,-5,36
+Trading - Diversified,2026-02-13,-6,40
+Trading - Diversified,2026-02-20,-7,40
+Trading - Diversified,2026-02-27,-8,40
+Trading - Diversified,2026-03-06,-9,37
+Trading - Diversified,2026-03-13,-10,36
+Trading - Diversified,2026-03-20,-11,34
+Trading - Diversified,2026-03-27,-12,32
+Trading - Diversified,2026-04-03,-13,33
 Trading - Diversified,2026-04-10,1,43
 Trading - Diversified,2026-04-17,2,52
 Trading - Diversified,2026-04-24,3,53
-Trading - Diversified,2026-05-01,4,51
+Trading - Diversified,2026-05-01,4,52
 Trading - Diversified,2026-05-08,5,53
 Trading - Diversified,2026-05-15,6,51
 Trading - Diversified,2026-05-22,7,50
 Trading - Diversified,2026-05-29,8,51
-Trading - Diversified,2026-06-05,9,50
-Trading - Diversified,2026-06-12,-1,49
-Trading - Diversified,2026-06-19,1,52
-Trading - Diversified,2026-06-26,2,51
-Trading - Diversified,2026-07-03,-1,50
-Trading - Diversified,2026-07-10,-2,50
-Trading - Diversified,2026-07-17,-3,49
-Trading - Diversified,2026-07-24,-4,48
+Trading - Diversified,2026-06-05,9,51
+Trading - Diversified,2026-06-12,10,49
+Trading - Diversified,2026-06-19,11,53
+Trading - Diversified,2026-06-26,12,51
+Trading - Diversified,2026-07-03,-1,51
+Trading - Diversified,2026-07-10,-2,51
+Trading - Diversified,2026-07-17,-3,50
+Trading - Diversified,2026-07-24,-4,49
 Trading - Diversified,2026-07-31,-5,49
 Trading - Diversified,2026-08-07,1,50
 Trading - Diversified,2026-08-14,2,50
 Trading - Diversified,2026-08-21,3,50
 Trading - Diversified,2026-08-28,4,50
-Trading - Diversified,2026-09-04,5,50
-Trading - Diversified,2026-09-11,-1,48
-Trading - Diversified,2026-09-18,-2,46
-Trading - Diversified,2026-09-25,-3,47
-Trading - Diversified,2026-10-02,-4,46
-Trading - Diversified,2026-10-09,-5,44
-Trading - Diversified,2026-10-16,-6,45
-Trading - Diversified,2026-10-23,-7,43
-Trading - Diversified,2026-10-30,-8,40
-Trading - Diversified,2026-11-06,-9,43
-Trading - Diversified,2026-11-13,1,47
-Trading - Diversified,2026-11-20,2,46
+Trading - Diversified,2026-09-04,-1,50
+Trading - Diversified,2026-09-11,-2,49
+Trading - Diversified,2026-09-18,-3,47
+Trading - Diversified,2026-09-25,-4,47
+Trading - Diversified,2026-10-02,-5,46
+Trading - Diversified,2026-10-09,-6,44
+Trading - Diversified,2026-10-16,-7,46
+Trading - Diversified,2026-10-23,-8,43
+Trading - Diversified,2026-10-30,-9,41
+Trading - Diversified,2026-11-06,-10,44
+Trading - Diversified,2026-11-13,1,48
+Trading - Diversified,2026-11-20,2,47
 Trading - Diversified,2026-11-27,3,46
 Trading - Diversified,2026-12-04,4,46
-Trading - Diversified,2026-12-11,5,46
-Trading - Diversified,2026-12-18,6,45
-Trading - Diversified,2026-12-25,-1,43
+Trading - Diversified,2026-12-11,5,47
+Trading - Diversified,2026-12-18,6,46
+Trading - Diversified,2026-12-25,-1,44
 Trading - IT Products,2024-04-05,1,68
 Trading - IT Products,2024-04-12,2,64
 Trading - IT Products,2024-04-19,3,60

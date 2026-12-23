@@ -450,8 +450,8 @@ window.applyCommonCellClasses = function (td, column, value, options = {}) {
     else if (num < 0) td.classList.add("red");
   }
 
-  // WSL (weekly Heikin-Ashi stop-loss %): < 0 red, 0 to < 15 green, >= 15 orange
-  if (column === "WSL" && isNum) {
+  // WSL / DSL (weekly / daily Heikin-Ashi stop-loss %): < 0 red, 0 to < 15 green, >= 15 orange
+  if ((column === "WSL" || column === "DSL") && isNum) {
     if (num < 0) td.classList.add("red");
     else if (num < 15) td.classList.add("green");
     else td.classList.add("orange");
