@@ -116,10 +116,10 @@ window.registerTabs(addTab => {
 
 function renderTF(data) {
   const filtered = (data || []).filter(r =>
-    toNumberTFW(r.W_HA) >= 0 &&
-    toNumberTFW(r.W_HA) <= 4
+    toNumberTFW(r.D_HA) >= 0 &&
+    toNumberTFW(r.D_HA) <= 4
   );
-  tfRows = window.sortRowsByColumn(filtered, "W_HA", true);
+  tfRows = window.sortRowsByColumn(filtered, "D_HA", true);
   tfColWidths = computeSharedColWidthsTFW(tfRows);
   tfSortState = null;
   drawTFTable();
@@ -131,7 +131,7 @@ function drawTFTable() {
   const table = document.createElement("table");
   container.appendChild(table);
 
-  const sortInfo = tfSortState || { col: "W_HA", asc: true };
+  const sortInfo = tfSortState || { col: "D_HA", asc: true };
   const data = sortInfo
     ? window.sortRowsByColumn(tfRows, sortInfo.col, sortInfo.asc)
     : tfRows;
