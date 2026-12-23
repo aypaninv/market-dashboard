@@ -169,8 +169,8 @@ const exitConditionsByFolio = {
   Sate: d => {
     const pnl = toNumber(d["PnL"]);
     const wsl = toNumber(d["WSL"]);
-    const wHA = toNumber(d["W_HA"]);
-    return (pnl <= -8 || wsl < 0 || (pnl < 0 && wHA < 0));
+    const dsl = toNumber(d["DSL"]);
+    return (pnl <= -8 || wsl < 0 || (pnl < 0 && dsl < 0));
   },
   Core: d => {
     const pnl = toNumber(d["PnL"]);
