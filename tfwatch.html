@@ -13,7 +13,7 @@ const CSV_TFW = "tfwatch_report.csv";
 const COLS_TFW = [
   "Symbol","Chart","Folio",
   "DD_52W","DD_ATH",
-  "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
+  "D_HA","W_HA","M_HA",
   "WSL","WSL_VAL",
   "Trend",
   "CurPrice",
@@ -116,10 +116,10 @@ window.registerTabs(addTab => {
 
 function renderTF(data) {
   const filtered = (data || []).filter(r =>
-    toNumberTFW(r.W_RS) >= 0 &&
-    toNumberTFW(r["D_HA"]) >= 0
+    toNumberTFW(r.W_HA) >= 0 &&
+    toNumberTFW(r.W_HA) <= 4
   );
-  tfRows = window.sortRowsByColumn(filtered, "D_HA", true);
+  tfRows = window.sortRowsByColumn(filtered, "W_HA", true);
   tfColWidths = computeSharedColWidthsTFW(tfRows);
   tfSortState = null;
   drawTFTable();
@@ -131,7 +131,7 @@ function drawTFTable() {
   const table = document.createElement("table");
   container.appendChild(table);
 
-  const sortInfo = tfSortState || { col: "D_HA", asc: true };
+  const sortInfo = tfSortState || { col: "W_HA", asc: true };
   const data = sortInfo
     ? window.sortRowsByColumn(tfRows, sortInfo.col, sortInfo.asc)
     : tfRows;

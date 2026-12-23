@@ -13,7 +13,7 @@ const CSV_TFS = "tfstudy_report.csv";
 const COLS_TFS = [
   "Symbol","Chart","Folio",
   "DD_52W","DD_ATH",
-  "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
+  "D_HA","W_HA","M_HA",
   "WSL","WSL_VAL",
   "Trend",
   "CurPrice",
@@ -115,8 +115,8 @@ window.registerTabs(addTab => {
 
 function renderTFS(data) {
   const filtered = (data || []).filter(r =>
-    toNumberTFS(r.W_RS) >= 0 &&
-    toNumberTFS(r["D_HA"]) >= 0
+    toNumberTFS(r.W_HA) >= 0 &&
+    toNumberTFS(r.W_HA) <= 4
   );
   tfsRows = window.sortRowsByColumn(filtered, "W_HA", true);
   tfsColWidths = computeSharedColWidthsTFS(tfsRows);

@@ -13,7 +13,7 @@ const CSV_TFC = "tfcore_report.csv";
 const COLS_TFC = [
   "Symbol","Chart","Folio",
   "DD_52W","DD_ATH",
-  "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
+  "D_HA","W_HA","M_HA",
   "WSL","WSL_VAL",
   "Trend",
   "CurPrice",
@@ -116,8 +116,8 @@ window.registerTabs(addTab => {
 function renderTFC(data) {
   const filtered = (data || []).filter(r =>
     toNumberTFC(r.W_HA) >= 0 &&
-    toNumberTFC(r.W_HA) <= 5 &&
-    toNumberTFC(r.M_RS) >= 0
+    toNumberTFC(r.W_HA) <= 4 &&
+    toNumberTFC(r.M_HA) >= 0
   );
   tfcRows = window.sortRowsByColumn(filtered, "W_HA", true);
   tfcColWidths = computeSharedColWidthsTFC(tfcRows);
