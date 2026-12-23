@@ -16,7 +16,7 @@ const DEFAULT_COLUMN_ORDER = [
   "DD_52W","DD_ATH",
   "LB_D","LB_P",
   "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
-  "SL_D","SL_P","SL_VAL",
+  "WSL","WSL_VAL",
   "AvgPrice","Trend",
   "CurPrice",
   "MarketCap","Sector","SW_RS","SM_RS",
@@ -33,7 +33,7 @@ const COLUMN_ORDER_BY_FOLIO = {
     "DD_52W","DD_ATH",
     "LB_D","LB_P",
     "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
-    "SL_D","SL_P","SL_VAL",
+    "WSL","WSL_VAL",
     "AvgPrice","Trend",
     "CurPrice",
     "MarketCap","Sector","SW_RS","SM_RS",
@@ -45,7 +45,7 @@ const COLUMN_ORDER_BY_FOLIO = {
     "DD_52W","DD_ATH",
     "LB_D","LB_P",
     "F_BO","D_HA","W_HA","M_HA","D_RS","W_RS","M_RS","D9x21",
-    "SL_D","SL_P","SL_VAL",
+    "WSL","WSL_VAL",
     "AvgPrice","Trend",
     "CurPrice",
     "MarketCap","Sector","SW_RS","SM_RS",
@@ -132,33 +132,33 @@ const addConditionsByFolio = {
   Sate: d => {
     const lbPert = toNumber(d["LB_P"]);
     const fBO = toNumber(d["F_BO"]);
-    const dHA = toNumber(d["D_HA"]);
+    // const dHA = toNumber(d["D_HA"]);
     const wHA = toNumber(d["W_HA"]);
     const ic = toNumber(d["IC"]);
     const pnl = toNumber(d["PnL"]);    
-    return ( ic < 4 && lbPert >= 6 && dHA >= 0 && dHA <= 4  && meetsPnLThreshold(ic, pnl))
+    return ( ic < 4 && lbPert >= 6 && wHA >= 0 && wHA <= 3 && meetsPnLThreshold(ic, pnl))
   },
   Core: d => {
     const lbPert = toNumber(d["LB_P"]);
     const fBO = toNumber(d["F_BO"]);
-    const dHA = toNumber(d["D_HA"]);
+    // const dHA = toNumber(d["D_HA"]);
     const wHA = toNumber(d["W_HA"]);
     const ic = toNumber(d["IC"]);
     const pnl = toNumber(d["PnL"]);
-    return ( ic < 6 && wHA >= 0 && wHA <= 2 && meetsPnLThreshold(ic, pnl))
+    return ( ic < 6 && lbPert >= 6 && wHA >= 0 && wHA <= 3 && meetsPnLThreshold(ic, pnl))
   },
 };
 
 const trimOrExitConditionsByFolio = {
   Sate: d => {
     const pnl = toNumber(d["PnL"]);
-    const slP = toNumber(d["SL_P"]);
-    return (pnl <= -8 || slP < 0);
+    const wsl = toNumber(d["WSL"]);
+    return (pnl <= -8 || wsl < 0);
   },
   Core: d => {
     const pnl = toNumber(d["PnL"]);
-    const slP = toNumber(d["SL_P"]);
-    return (pnl <= -8 || slP < 0);
+    const wsl = toNumber(d["WSL"]);
+    return (pnl <= -8 || wsl < 0);
   },
 };
   
@@ -444,7 +444,7 @@ function renderTable(table, baseRows, sectionKey, colWidths, columnOrder) {
 
       if (h !== "Chart") {
         window.applyCommonCellClasses(td, h, v, {
-          profitColumns: ["PnL", "LB_P", "SL_P"],
+          profitColumns: ["PnL", "LB_P"],
         });
       }
 

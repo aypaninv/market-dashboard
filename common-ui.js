@@ -432,7 +432,7 @@ function getChartRowMetaFromTable(symbol, table) {
   const symbolIdx = headerNames.indexOf("SYMBOL");
   if (symbolIdx < 0) return {};
 
-  const metaFields = ["F_BO", "D_BO", "W_BO", "M_BO", "SL_VAL"];
+  const metaFields = ["F_BO", "D_BO", "W_BO", "M_BO", "WSL_VAL"];
   const rows = [...table.querySelectorAll("tr")].slice(1);
   for (const row of rows) {
     const cells = [...row.querySelectorAll("td")];
@@ -520,7 +520,7 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
       const displayRows = rows.slice(-candleCount);
       const chartMeta = {
         trades: sourceType === "symbol" ? computeTradeMarks(symbol, rows, tradeData) : {},
-        slVal: sourceType === "symbol" ? parseFloat(rowMeta.SL_VAL) : NaN,
+        slVal: sourceType === "symbol" ? parseFloat(rowMeta.WSL_VAL) : NaN,
       };
       window.showChart(symbol, tf, displayRows, rows, refDate, chartMeta);
       setActiveChartTfButton(tf);
@@ -759,7 +759,7 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
       }
     });
 
-    // Stop-loss: dashed line at SL_VAL with the label at the left end of the line
+    // Stop-loss: dashed line at WSL_VAL with the label at the left end of the line
     if (hasSL) {
       const ySL = py(slVal);
       const slColor = "#dc2626";
@@ -772,7 +772,7 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
       ctx.stroke();
       ctx.setLineDash([]);
 
-      const slTag = "SL_VAL " + slVal.toFixed(1);
+      const slTag = "WSL_VAL " + slVal.toFixed(0);
       ctx.font = "bold 10px Courier New";
       const slW = ctx.measureText(slTag).width + 8;
       const slY = Math.max(P.t + 12, Math.min(priceBottom, ySL - 3));
