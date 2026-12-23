@@ -114,7 +114,7 @@ window.registerTabs(addTab => {
 
 function renderTFS(data) {
   const filtered = (data || []).filter(r =>
-    toNumberTFS(r.W_HA) >= 0 &&
+    toNumberTFS(r.W_RS) >= 0 &&
     toNumberTFS(r["D_HA"]) >= 0
   );
   tfsRows = window.sortRowsByColumn(filtered, "W_HA", true);

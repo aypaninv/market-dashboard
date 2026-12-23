@@ -114,7 +114,7 @@ window.registerTabs(addTab => {
 
 function renderMW(data) {
   const filtered = (data || []).filter(r =>
-    toNumberMW(r.W_HA) >= 0
+    toNumberMW(r.W_RS) >= 0
   );
   mwRows = window.sortRowsByColumn(filtered, "D_RS", true);
   mwColWidths = computeSharedColWidthsMW(mwRows);
