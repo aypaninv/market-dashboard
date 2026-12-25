@@ -29,8 +29,8 @@ const HEADER_LABELS_NSEBO = {
 // ── Hardcoded entry-quality filter ──────────────────────────────────────────
 // Only symbols passing ALL conditions are shown in the table.
 const NSEBO_FILTER = {
-  DD_ATH: r => parseFloat(r.DD_ATH) <= 15,
-  F_BO: r => parseFloat(r.F_BO) >= 1,
+  DD_ATH: r => parseFloat(r.DD_ATH) <= 8,
+  F_BO: r => parseFloat(r.F_BO) >= 0,
   DSL: r => parseFloat(r.DSL) < 8,
 };
 
