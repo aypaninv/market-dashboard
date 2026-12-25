@@ -114,31 +114,31 @@ Agri - Animal Feed,2026-05-29,4,75
 Agri - Animal Feed,2026-06-05,5,72
 Agri - Animal Feed,2026-06-12,6,72
 Agri - Animal Feed,2026-06-19,-1,66
-Agri - Animal Feed,2026-06-26,1,75
-Agri - Animal Feed,2026-07-03,-1,71
-Agri - Animal Feed,2026-07-10,-2,56
-Agri - Animal Feed,2026-07-17,-3,59
-Agri - Animal Feed,2026-07-24,-4,60
-Agri - Animal Feed,2026-07-31,-5,57
-Agri - Animal Feed,2026-08-07,-6,43
+Agri - Animal Feed,2026-06-26,1,77
+Agri - Animal Feed,2026-07-03,-1,67
+Agri - Animal Feed,2026-07-10,-2,55
+Agri - Animal Feed,2026-07-17,-3,58
+Agri - Animal Feed,2026-07-24,-4,59
+Agri - Animal Feed,2026-07-31,-5,56
+Agri - Animal Feed,2026-08-07,-6,44
 Agri - Animal Feed,2026-08-14,-7,39
 Agri - Animal Feed,2026-08-21,-8,39
-Agri - Animal Feed,2026-08-28,-9,37
-Agri - Animal Feed,2026-09-04,-10,37
-Agri - Animal Feed,2026-09-11,-11,37
-Agri - Animal Feed,2026-09-18,-12,37
-Agri - Animal Feed,2026-09-25,-13,35
-Agri - Animal Feed,2026-10-02,-14,32
-Agri - Animal Feed,2026-10-09,-15,28
-Agri - Animal Feed,2026-10-16,-16,27
-Agri - Animal Feed,2026-10-23,-17,24
-Agri - Animal Feed,2026-10-30,-18,26
+Agri - Animal Feed,2026-08-28,-9,38
+Agri - Animal Feed,2026-09-04,-10,38
+Agri - Animal Feed,2026-09-11,-11,38
+Agri - Animal Feed,2026-09-18,-12,38
+Agri - Animal Feed,2026-09-25,-13,36
+Agri - Animal Feed,2026-10-02,-14,33
+Agri - Animal Feed,2026-10-09,-15,30
+Agri - Animal Feed,2026-10-16,-16,28
+Agri - Animal Feed,2026-10-23,-17,26
+Agri - Animal Feed,2026-10-30,-18,28
 Agri - Animal Feed,2026-11-06,1,35
-Agri - Animal Feed,2026-11-13,2,36
+Agri - Animal Feed,2026-11-13,2,37
 Agri - Animal Feed,2026-11-20,3,35
-Agri - Animal Feed,2026-11-27,4,32
+Agri - Animal Feed,2026-11-27,4,33
 Agri - Animal Feed,2026-12-04,5,41
-Agri - Animal Feed,2026-12-11,6,36
+Agri - Animal Feed,2026-12-11,6,37
 Agri - Animal Feed,2026-12-18,-1,31
 Agri - Animal Feed,2026-12-25,-2,27
 Agri - Misc,2024-04-05,1,31
@@ -415,7 +415,7 @@ Agri - Seeds & Inputs,2026-09-11,5,46
 Agri - Seeds & Inputs,2026-09-18,-1,44
 Agri - Seeds & Inputs,2026-09-25,1,46
 Agri - Seeds & Inputs,2026-10-02,-1,44
-Agri - Seeds & Inputs,2026-10-09,-2,41
+Agri - Seeds & Inputs,2026-10-09,-2,42
 Agri - Seeds & Inputs,2026-10-16,-3,45
 Agri - Seeds & Inputs,2026-10-23,-4,43
 Agri - Seeds & Inputs,2026-10-30,-5,38
@@ -963,7 +963,7 @@ Auto - Ancs Braking,2026-07-24,15,59
 Auto - Ancs Braking,2026-07-31,16,59
 Auto - Ancs Braking,2026-08-07,17,63
 Auto - Ancs Braking,2026-08-14,18,63
-Auto - Ancs Braking,2026-08-21,19,61
+Auto - Ancs Braking,2026-08-21,19,62
 Auto - Ancs Braking,2026-08-28,-1,57
 Auto - Ancs Braking,2026-09-04,-2,54
 Auto - Ancs Braking,2026-09-11,-3,52
@@ -981,7 +981,7 @@ Auto - Ancs Braking,2026-11-27,3,49
 Auto - Ancs Braking,2026-12-04,-1,47
 Auto - Ancs Braking,2026-12-11,-2,46
 Auto - Ancs Braking,2026-12-18,1,47
-Auto - Ancs Braking,2026-12-25,-1,45
+Auto - Ancs Braking,2026-12-25,-1,44
 Auto - Ancs Components,2024-04-05,1,45
 Auto - Ancs Components,2024-04-12,2,47
 Auto - Ancs Components,2024-04-19,3,46
@@ -1098,7 +1098,7 @@ Auto - Ancs Components,2026-05-29,8,56
 Auto - Ancs Components,2026-06-05,9,55
 Auto - Ancs Components,2026-06-12,10,55
 Auto - Ancs Components,2026-06-19,11,58
-Auto - Ancs Components,2026-06-26,12,58
+Auto - Ancs Components,2026-06-26,12,59
 Auto - Ancs Components,2026-07-03,13,60
 Auto - Ancs Components,2026-07-10,14,60
 Auto - Ancs Components,2026-07-17,15,59
@@ -1241,8 +1241,8 @@ Auto - Ancs Electricals,2026-05-29,7,55
 Auto - Ancs Electricals,2026-06-05,8,54
 Auto - Ancs Electricals,2026-06-12,9,51
 Auto - Ancs Electricals,2026-06-19,10,55
-Auto - Ancs Electricals,2026-06-26,11,57
-Auto - Ancs Electricals,2026-07-03,12,57
+Auto - Ancs Electricals,2026-06-26,11,56
+Auto - Ancs Electricals,2026-07-03,12,58
 Auto - Ancs Electricals,2026-07-10,13,58
 Auto - Ancs Electricals,2026-07-17,14,58
 Auto - Ancs Electricals,2026-07-24,15,57
@@ -1396,7 +1396,7 @@ Auto - Ancs Forgings,2026-08-21,10,66
 Auto - Ancs Forgings,2026-08-28,11,67
 Auto - Ancs Forgings,2026-09-04,12,67
 Auto - Ancs Forgings,2026-09-11,13,65
-Auto - Ancs Forgings,2026-09-18,-1,63
+Auto - Ancs Forgings,2026-09-18,-1,62
 Auto - Ancs Forgings,2026-09-25,1,64
 Auto - Ancs Forgings,2026-10-02,-1,64
 Auto - Ancs Forgings,2026-10-09,-2,60
@@ -1527,7 +1527,7 @@ Auto - Ancs Powertrain,2026-05-29,8,55
 Auto - Ancs Powertrain,2026-06-05,9,54
 Auto - Ancs Powertrain,2026-06-12,10,54
 Auto - Ancs Powertrain,2026-06-19,11,58
-Auto - Ancs Powertrain,2026-06-26,12,61
+Auto - Ancs Powertrain,2026-06-26,12,62
 Auto - Ancs Powertrain,2026-07-03,13,63
 Auto - Ancs Powertrain,2026-07-10,14,63
 Auto - Ancs Powertrain,2026-07-17,15,63
@@ -1680,8 +1680,8 @@ Auto - Batteries,2026-08-07,18,59
 Auto - Batteries,2026-08-14,19,61
 Auto - Batteries,2026-08-21,-1,57
 Auto - Batteries,2026-08-28,-2,53
-Auto - Batteries,2026-09-04,-3,48
-Auto - Batteries,2026-09-11,-4,48
+Auto - Batteries,2026-09-04,-3,49
+Auto - Batteries,2026-09-11,-4,49
 Auto - Batteries,2026-09-18,-5,50
 Auto - Batteries,2026-09-25,-6,48
 Auto - Batteries,2026-10-02,-7,45
@@ -1694,7 +1694,7 @@ Auto - Batteries,2026-11-13,-13,43
 Auto - Batteries,2026-11-20,1,45
 Auto - Batteries,2026-11-27,2,45
 Auto - Batteries,2026-12-04,3,44
-Auto - Batteries,2026-12-11,4,42
+Auto - Batteries,2026-12-11,4,43
 Auto - Batteries,2026-12-18,5,43
 Auto - Batteries,2026-12-25,6,42
 Auto - Dealerships,2024-04-05,-1,45
@@ -1813,7 +1813,7 @@ Auto - Dealerships,2026-05-29,8,49
 Auto - Dealerships,2026-06-05,9,50
 Auto - Dealerships,2026-06-12,10,51
 Auto - Dealerships,2026-06-19,11,52
-Auto - Dealerships,2026-06-26,12,53
+Auto - Dealerships,2026-06-26,12,52
 Auto - Dealerships,2026-07-03,13,51
 Auto - Dealerships,2026-07-10,14,52
 Auto - Dealerships,2026-07-17,15,55
@@ -1821,7 +1821,7 @@ Auto - Dealerships,2026-07-24,16,56
 Auto - Dealerships,2026-07-31,17,58
 Auto - Dealerships,2026-08-07,18,59
 Auto - Dealerships,2026-08-14,19,59
-Auto - Dealerships,2026-08-21,20,57
+Auto - Dealerships,2026-08-21,20,58
 Auto - Dealerships,2026-08-28,21,58
 Auto - Dealerships,2026-09-04,-1,55
 Auto - Dealerships,2026-09-11,1,56
@@ -1959,17 +1959,17 @@ Auto - Misc,2026-06-19,1,40
 Auto - Misc,2026-06-26,-1,40
 Auto - Misc,2026-07-03,1,41
 Auto - Misc,2026-07-10,2,40
-Auto - Misc,2026-07-17,-1,38
+Auto - Misc,2026-07-17,-1,39
 Auto - Misc,2026-07-24,-2,38
-Auto - Misc,2026-07-31,1,41
+Auto - Misc,2026-07-31,1,42
 Auto - Misc,2026-08-07,2,45
 Auto - Misc,2026-08-14,3,45
 Auto - Misc,2026-08-21,4,45
 Auto - Misc,2026-08-28,5,45
-Auto - Misc,2026-09-04,6,42
+Auto - Misc,2026-09-04,6,43
 Auto - Misc,2026-09-11,-1,37
 Auto - Misc,2026-09-18,-2,36
-Auto - Misc,2026-09-25,-3,36
+Auto - Misc,2026-09-25,-3,37
 Auto - Misc,2026-10-02,-4,35
 Auto - Misc,2026-10-09,-5,36
 Auto - Misc,2026-10-16,-6,35
@@ -2103,8 +2103,8 @@ Auto - OEM 2W/3W/EV,2026-06-26,12,57
 Auto - OEM 2W/3W/EV,2026-07-03,13,57
 Auto - OEM 2W/3W/EV,2026-07-10,14,58
 Auto - OEM 2W/3W/EV,2026-07-17,15,58
-Auto - OEM 2W/3W/EV,2026-07-24,16,60
-Auto - OEM 2W/3W/EV,2026-07-31,17,63
+Auto - OEM 2W/3W/EV,2026-07-24,16,59
+Auto - OEM 2W/3W/EV,2026-07-31,17,62
 Auto - OEM 2W/3W/EV,2026-08-07,18,67
 Auto - OEM 2W/3W/EV,2026-08-14,19,68
 Auto - OEM 2W/3W/EV,2026-08-21,20,66
@@ -2242,7 +2242,7 @@ Auto - OEM CV,2026-05-29,-13,47
 Auto - OEM CV,2026-06-05,-14,42
 Auto - OEM CV,2026-06-12,-15,43
 Auto - OEM CV,2026-06-19,1,49
-Auto - OEM CV,2026-06-26,2,49
+Auto - OEM CV,2026-06-26,2,50
 Auto - OEM CV,2026-07-03,3,51
 Auto - OEM CV,2026-07-10,4,51
 Auto - OEM CV,2026-07-17,5,49
@@ -2257,7 +2257,7 @@ Auto - OEM CV,2026-09-11,7,56
 Auto - OEM CV,2026-09-18,-1,55
 Auto - OEM CV,2026-09-25,-2,55
 Auto - OEM CV,2026-10-02,-3,52
-Auto - OEM CV,2026-10-09,-4,48
+Auto - OEM CV,2026-10-09,-4,47
 Auto - OEM CV,2026-10-16,-5,48
 Auto - OEM CV,2026-10-23,-6,44
 Auto - OEM CV,2026-10-30,-7,40
@@ -2385,12 +2385,12 @@ Auto - OEM PV & Trac,2026-05-29,7,41
 Auto - OEM PV & Trac,2026-06-05,8,40
 Auto - OEM PV & Trac,2026-06-12,9,40
 Auto - OEM PV & Trac,2026-06-19,10,42
-Auto - OEM PV & Trac,2026-06-26,11,43
+Auto - OEM PV & Trac,2026-06-26,11,44
 Auto - OEM PV & Trac,2026-07-03,12,45
 Auto - OEM PV & Trac,2026-07-10,13,46
 Auto - OEM PV & Trac,2026-07-17,14,45
 Auto - OEM PV & Trac,2026-07-24,15,43
-Auto - OEM PV & Trac,2026-07-31,16,47
+Auto - OEM PV & Trac,2026-07-31,16,46
 Auto - OEM PV & Trac,2026-08-07,17,51
 Auto - OEM PV & Trac,2026-08-14,18,49
 Auto - OEM PV & Trac,2026-08-21,19,47
@@ -2549,12 +2549,12 @@ Auto - OEM Suppliers,2026-10-23,-4,44
 Auto - OEM Suppliers,2026-10-30,-5,41
 Auto - OEM Suppliers,2026-11-06,-6,42
 Auto - OEM Suppliers,2026-11-13,-7,45
-Auto - OEM Suppliers,2026-11-20,-8,42
+Auto - OEM Suppliers,2026-11-20,-8,41
 Auto - OEM Suppliers,2026-11-27,-9,40
 Auto - OEM Suppliers,2026-12-04,-10,41
 Auto - OEM Suppliers,2026-12-11,-11,40
-Auto - OEM Suppliers,2026-12-18,-12,39
-Auto - OEM Suppliers,2026-12-25,-13,36
+Auto - OEM Suppliers,2026-12-18,-12,38
+Auto - OEM Suppliers,2026-12-25,-13,35
 Auto - PV/Trucks,2024-04-05,1,66
 Auto - PV/Trucks,2024-04-12,2,71
 Auto - PV/Trucks,2024-04-19,3,71
@@ -2671,13 +2671,13 @@ Auto - PV/Trucks,2026-05-29,5,42
 Auto - PV/Trucks,2026-06-05,-1,39
 Auto - PV/Trucks,2026-06-12,-2,40
 Auto - PV/Trucks,2026-06-19,1,44
-Auto - PV/Trucks,2026-06-26,2,45
+Auto - PV/Trucks,2026-06-26,2,46
 Auto - PV/Trucks,2026-07-03,3,46
 Auto - PV/Trucks,2026-07-10,4,46
 Auto - PV/Trucks,2026-07-17,5,46
 Auto - PV/Trucks,2026-07-24,6,49
-Auto - PV/Trucks,2026-07-31,7,56
-Auto - PV/Trucks,2026-08-07,8,63
+Auto - PV/Trucks,2026-07-31,7,55
+Auto - PV/Trucks,2026-08-07,8,62
 Auto - PV/Trucks,2026-08-14,9,62
 Auto - PV/Trucks,2026-08-21,10,59
 Auto - PV/Trucks,2026-08-28,11,57
@@ -3099,24 +3099,24 @@ Beverages - Alcohol,2026-05-29,9,48
 Beverages - Alcohol,2026-06-05,10,41
 Beverages - Alcohol,2026-06-12,-1,33
 Beverages - Alcohol,2026-06-19,-2,36
-Beverages - Alcohol,2026-06-26,-3,37
+Beverages - Alcohol,2026-06-26,-3,41
 Beverages - Alcohol,2026-07-03,-4,39
-Beverages - Alcohol,2026-07-10,-5,38
+Beverages - Alcohol,2026-07-10,-5,39
 Beverages - Alcohol,2026-07-17,-6,38
 Beverages - Alcohol,2026-07-24,1,42
 Beverages - Alcohol,2026-07-31,2,43
 Beverages - Alcohol,2026-08-07,3,42
-Beverages - Alcohol,2026-08-14,4,40
+Beverages - Alcohol,2026-08-14,4,41
 Beverages - Alcohol,2026-08-21,-1,38
-Beverages - Alcohol,2026-08-28,-2,36
-Beverages - Alcohol,2026-09-04,-3,38
+Beverages - Alcohol,2026-08-28,-2,37
+Beverages - Alcohol,2026-09-04,-3,39
 Beverages - Alcohol,2026-09-11,-4,37
 Beverages - Alcohol,2026-09-18,-5,36
-Beverages - Alcohol,2026-09-25,1,40
-Beverages - Alcohol,2026-10-02,-1,35
+Beverages - Alcohol,2026-09-25,1,41
+Beverages - Alcohol,2026-10-02,-1,36
 Beverages - Alcohol,2026-10-09,-2,31
-Beverages - Alcohol,2026-10-16,-3,28
-Beverages - Alcohol,2026-10-23,-4,31
+Beverages - Alcohol,2026-10-16,-3,29
+Beverages - Alcohol,2026-10-23,-4,32
 Beverages - Alcohol,2026-10-30,-5,33
 Beverages - Alcohol,2026-11-06,1,43
 Beverages - Alcohol,2026-11-13,2,45
@@ -3125,7 +3125,7 @@ Beverages - Alcohol,2026-11-27,4,38
 Beverages - Alcohol,2026-12-04,5,43
 Beverages - Alcohol,2026-12-11,6,38
 Beverages - Alcohol,2026-12-18,-1,36
-Beverages - Alcohol,2026-12-25,-2,34
+Beverages - Alcohol,2026-12-25,-2,35
 Biz Svcs - BFSI & eGov,2024-04-05,1,34
 Biz Svcs - BFSI & eGov,2024-04-12,2,39
 Biz Svcs - BFSI & eGov,2024-04-19,3,37
@@ -3242,7 +3242,7 @@ Biz Svcs - BFSI & eGov,2026-05-29,9,49
 Biz Svcs - BFSI & eGov,2026-06-05,10,48
 Biz Svcs - BFSI & eGov,2026-06-12,11,48
 Biz Svcs - BFSI & eGov,2026-06-19,12,50
-Biz Svcs - BFSI & eGov,2026-06-26,13,50
+Biz Svcs - BFSI & eGov,2026-06-26,13,51
 Biz Svcs - BFSI & eGov,2026-07-03,14,51
 Biz Svcs - BFSI & eGov,2026-07-10,15,52
 Biz Svcs - BFSI & eGov,2026-07-17,16,53
@@ -3386,7 +3386,7 @@ Biz Svcs - Diversified,2026-06-05,9,53
 Biz Svcs - Diversified,2026-06-12,10,53
 Biz Svcs - Diversified,2026-06-19,11,56
 Biz Svcs - Diversified,2026-06-26,12,56
-Biz Svcs - Diversified,2026-07-03,13,56
+Biz Svcs - Diversified,2026-07-03,13,57
 Biz Svcs - Diversified,2026-07-10,14,57
 Biz Svcs - Diversified,2026-07-17,15,56
 Biz Svcs - Diversified,2026-07-24,16,55
@@ -3530,15 +3530,15 @@ Biz Svcs - Staffing,2026-06-12,9,61
 Biz Svcs - Staffing,2026-06-19,10,62
 Biz Svcs - Staffing,2026-06-26,11,64
 Biz Svcs - Staffing,2026-07-03,12,64
-Biz Svcs - Staffing,2026-07-10,13,65
+Biz Svcs - Staffing,2026-07-10,13,66
 Biz Svcs - Staffing,2026-07-17,14,66
 Biz Svcs - Staffing,2026-07-24,15,66
 Biz Svcs - Staffing,2026-07-31,16,66
 Biz Svcs - Staffing,2026-08-07,17,66
 Biz Svcs - Staffing,2026-08-14,18,65
 Biz Svcs - Staffing,2026-08-21,19,65
-Biz Svcs - Staffing,2026-08-28,20,65
-Biz Svcs - Staffing,2026-09-04,21,67
+Biz Svcs - Staffing,2026-08-28,-1,65
+Biz Svcs - Staffing,2026-09-04,1,67
 Biz Svcs - Staffing,2026-09-11,-1,57
 Biz Svcs - Staffing,2026-09-18,-2,55
 Biz Svcs - Staffing,2026-09-25,-3,54
@@ -3671,7 +3671,7 @@ Build Mat - Cement,2026-05-29,8,44
 Build Mat - Cement,2026-06-05,9,41
 Build Mat - Cement,2026-06-12,-1,40
 Build Mat - Cement,2026-06-19,1,44
-Build Mat - Cement,2026-06-26,2,44
+Build Mat - Cement,2026-06-26,2,45
 Build Mat - Cement,2026-07-03,3,45
 Build Mat - Cement,2026-07-10,4,45
 Build Mat - Cement,2026-07-17,5,46
@@ -3685,7 +3685,7 @@ Build Mat - Cement,2026-09-04,-4,41
 Build Mat - Cement,2026-09-11,-5,39
 Build Mat - Cement,2026-09-18,-6,37
 Build Mat - Cement,2026-09-25,-7,37
-Build Mat - Cement,2026-10-02,-8,35
+Build Mat - Cement,2026-10-02,-8,34
 Build Mat - Cement,2026-10-09,-9,32
 Build Mat - Cement,2026-10-16,-10,31
 Build Mat - Cement,2026-10-23,-11,31
@@ -3814,11 +3814,11 @@ Build Mat - Paints,2026-05-29,8,52
 Build Mat - Paints,2026-06-05,9,49
 Build Mat - Paints,2026-06-12,10,51
 Build Mat - Paints,2026-06-19,11,52
-Build Mat - Paints,2026-06-26,12,51
+Build Mat - Paints,2026-06-26,12,52
 Build Mat - Paints,2026-07-03,13,50
 Build Mat - Paints,2026-07-10,-1,49
 Build Mat - Paints,2026-07-17,-2,46
-Build Mat - Paints,2026-07-24,-3,48
+Build Mat - Paints,2026-07-24,-3,49
 Build Mat - Paints,2026-07-31,1,54
 Build Mat - Paints,2026-08-07,2,60
 Build Mat - Paints,2026-08-14,3,62
@@ -4100,7 +4100,7 @@ Build Mat - Plywood & Lam,2026-05-29,8,49
 Build Mat - Plywood & Lam,2026-06-05,9,49
 Build Mat - Plywood & Lam,2026-06-12,10,51
 Build Mat - Plywood & Lam,2026-06-19,11,55
-Build Mat - Plywood & Lam,2026-06-26,12,56
+Build Mat - Plywood & Lam,2026-06-26,12,57
 Build Mat - Plywood & Lam,2026-07-03,13,56
 Build Mat - Plywood & Lam,2026-07-10,14,56
 Build Mat - Plywood & Lam,2026-07-17,15,55
@@ -4117,7 +4117,7 @@ Build Mat - Plywood & Lam,2026-09-25,-6,47
 Build Mat - Plywood & Lam,2026-10-02,-7,45
 Build Mat - Plywood & Lam,2026-10-09,-8,44
 Build Mat - Plywood & Lam,2026-10-16,-9,43
-Build Mat - Plywood & Lam,2026-10-23,-10,39
+Build Mat - Plywood & Lam,2026-10-23,-10,40
 Build Mat - Plywood & Lam,2026-10-30,-11,36
 Build Mat - Plywood & Lam,2026-11-06,-12,41
 Build Mat - Plywood & Lam,2026-11-13,1,46
@@ -4255,7 +4255,7 @@ Build Mat - Roofing,2026-08-21,-1,52
 Build Mat - Roofing,2026-08-28,-2,50
 Build Mat - Roofing,2026-09-04,-3,49
 Build Mat - Roofing,2026-09-11,-4,49
-Build Mat - Roofing,2026-09-18,-5,48
+Build Mat - Roofing,2026-09-18,-5,47
 Build Mat - Roofing,2026-09-25,-6,49
 Build Mat - Roofing,2026-10-02,-7,44
 Build Mat - Roofing,2026-10-09,-8,43
@@ -4386,7 +4386,7 @@ Build Mat - Stone & Quartz,2026-05-29,8,42
 Build Mat - Stone & Quartz,2026-06-05,9,43
 Build Mat - Stone & Quartz,2026-06-12,-1,42
 Build Mat - Stone & Quartz,2026-06-19,1,46
-Build Mat - Stone & Quartz,2026-06-26,2,48
+Build Mat - Stone & Quartz,2026-06-26,2,47
 Build Mat - Stone & Quartz,2026-07-03,3,45
 Build Mat - Stone & Quartz,2026-07-10,4,45
 Build Mat - Stone & Quartz,2026-07-17,-1,43
@@ -4406,7 +4406,7 @@ Build Mat - Stone & Quartz,2026-10-16,-14,36
 Build Mat - Stone & Quartz,2026-10-23,-15,36
 Build Mat - Stone & Quartz,2026-10-30,-16,34
 Build Mat - Stone & Quartz,2026-11-06,1,36
-Build Mat - Stone & Quartz,2026-11-13,2,39
+Build Mat - Stone & Quartz,2026-11-13,2,38
 Build Mat - Stone & Quartz,2026-11-20,3,37
 Build Mat - Stone & Quartz,2026-11-27,4,37
 Build Mat - Stone & Quartz,2026-12-04,-1,36
@@ -4672,7 +4672,7 @@ Cap Goods - Automation,2026-05-29,8,54
 Cap Goods - Automation,2026-06-05,9,51
 Cap Goods - Automation,2026-06-12,10,52
 Cap Goods - Automation,2026-06-19,11,55
-Cap Goods - Automation,2026-06-26,12,56
+Cap Goods - Automation,2026-06-26,12,55
 Cap Goods - Automation,2026-07-03,13,54
 Cap Goods - Automation,2026-07-10,14,54
 Cap Goods - Automation,2026-07-17,15,55
@@ -4818,7 +4818,7 @@ Cap Goods - Bearings,2026-06-19,10,59
 Cap Goods - Bearings,2026-06-26,11,59
 Cap Goods - Bearings,2026-07-03,12,57
 Cap Goods - Bearings,2026-07-10,13,55
-Cap Goods - Bearings,2026-07-17,-1,55
+Cap Goods - Bearings,2026-07-17,-1,54
 Cap Goods - Bearings,2026-07-24,-2,54
 Cap Goods - Bearings,2026-07-31,-3,54
 Cap Goods - Bearings,2026-08-07,1,56
@@ -4961,7 +4961,7 @@ Cap Goods - Cables & Wires,2026-06-19,11,67
 Cap Goods - Cables & Wires,2026-06-26,12,66
 Cap Goods - Cables & Wires,2026-07-03,-1,64
 Cap Goods - Cables & Wires,2026-07-10,-2,61
-Cap Goods - Cables & Wires,2026-07-17,-3,60
+Cap Goods - Cables & Wires,2026-07-17,-3,59
 Cap Goods - Cables & Wires,2026-07-24,-4,59
 Cap Goods - Cables & Wires,2026-07-31,-5,60
 Cap Goods - Cables & Wires,2026-08-07,-6,63
@@ -5101,7 +5101,7 @@ Cap Goods - Defence & Aero,2026-05-29,8,64
 Cap Goods - Defence & Aero,2026-06-05,9,65
 Cap Goods - Defence & Aero,2026-06-12,10,63
 Cap Goods - Defence & Aero,2026-06-19,11,68
-Cap Goods - Defence & Aero,2026-06-26,12,64
+Cap Goods - Defence & Aero,2026-06-26,12,63
 Cap Goods - Defence & Aero,2026-07-03,-1,63
 Cap Goods - Defence & Aero,2026-07-10,1,64
 Cap Goods - Defence & Aero,2026-07-17,-1,62
@@ -5118,7 +5118,7 @@ Cap Goods - Defence & Aero,2026-09-25,-11,58
 Cap Goods - Defence & Aero,2026-10-02,-12,57
 Cap Goods - Defence & Aero,2026-10-09,-13,58
 Cap Goods - Defence & Aero,2026-10-16,-14,58
-Cap Goods - Defence & Aero,2026-10-23,-15,52
+Cap Goods - Defence & Aero,2026-10-23,-15,53
 Cap Goods - Defence & Aero,2026-10-30,-16,48
 Cap Goods - Defence & Aero,2026-11-06,-17,50
 Cap Goods - Defence & Aero,2026-11-13,-18,54
@@ -5408,7 +5408,7 @@ Cap Goods - Electrodes,2026-10-23,-7,44
 Cap Goods - Electrodes,2026-10-30,-8,42
 Cap Goods - Electrodes,2026-11-06,-9,45
 Cap Goods - Electrodes,2026-11-13,-10,49
-Cap Goods - Electrodes,2026-11-20,-11,49
+Cap Goods - Electrodes,2026-11-20,-11,48
 Cap Goods - Electrodes,2026-11-27,-12,47
 Cap Goods - Electrodes,2026-12-04,1,51
 Cap Goods - Electrodes,2026-12-11,2,52
@@ -5540,7 +5540,7 @@ Cap Goods - Industrial Mchny,2026-08-07,-4,52
 Cap Goods - Industrial Mchny,2026-08-14,-5,53
 Cap Goods - Industrial Mchny,2026-08-21,-6,54
 Cap Goods - Industrial Mchny,2026-08-28,-7,54
-Cap Goods - Industrial Mchny,2026-09-04,-8,54
+Cap Goods - Industrial Mchny,2026-09-04,-8,53
 Cap Goods - Industrial Mchny,2026-09-11,-9,52
 Cap Goods - Industrial Mchny,2026-09-18,-10,51
 Cap Goods - Industrial Mchny,2026-09-25,-11,52
@@ -5675,16 +5675,16 @@ Cap Goods - Machine Tools,2026-06-12,10,57
 Cap Goods - Machine Tools,2026-06-19,11,63
 Cap Goods - Machine Tools,2026-06-26,12,66
 Cap Goods - Machine Tools,2026-07-03,13,67
-Cap Goods - Machine Tools,2026-07-10,14,70
+Cap Goods - Machine Tools,2026-07-10,14,71
 Cap Goods - Machine Tools,2026-07-17,15,67
-Cap Goods - Machine Tools,2026-07-24,16,67
-Cap Goods - Machine Tools,2026-07-31,17,66
+Cap Goods - Machine Tools,2026-07-24,16,68
+Cap Goods - Machine Tools,2026-07-31,17,67
 Cap Goods - Machine Tools,2026-08-07,18,68
 Cap Goods - Machine Tools,2026-08-14,19,69
-Cap Goods - Machine Tools,2026-08-21,20,70
+Cap Goods - Machine Tools,2026-08-21,20,71
 Cap Goods - Machine Tools,2026-08-28,21,71
 Cap Goods - Machine Tools,2026-09-04,22,72
-Cap Goods - Machine Tools,2026-09-11,23,71
+Cap Goods - Machine Tools,2026-09-11,23,72
 Cap Goods - Machine Tools,2026-09-18,-1,69
 Cap Goods - Machine Tools,2026-09-25,1,71
 Cap Goods - Machine Tools,2026-10-02,2,71
@@ -5698,7 +5698,7 @@ Cap Goods - Machine Tools,2026-11-20,-6,58
 Cap Goods - Machine Tools,2026-11-27,-7,55
 Cap Goods - Machine Tools,2026-12-04,-8,58
 Cap Goods - Machine Tools,2026-12-11,-9,59
-Cap Goods - Machine Tools,2026-12-18,-10,56
+Cap Goods - Machine Tools,2026-12-18,-10,55
 Cap Goods - Machine Tools,2026-12-25,-11,53
 Cap Goods - Mining Equip,2024-04-05,1,62
 Cap Goods - Mining Equip,2024-04-12,2,65
@@ -5976,14 +5976,14 @@ Cap Goods - Power T&D,2026-09-25,5,60
 Cap Goods - Power T&D,2026-10-02,-1,56
 Cap Goods - Power T&D,2026-10-09,-2,54
 Cap Goods - Power T&D,2026-10-16,-3,52
-Cap Goods - Power T&D,2026-10-23,-4,45
+Cap Goods - Power T&D,2026-10-23,-4,44
 Cap Goods - Power T&D,2026-10-30,-5,41
 Cap Goods - Power T&D,2026-11-06,-6,45
 Cap Goods - Power T&D,2026-11-13,-7,50
 Cap Goods - Power T&D,2026-11-20,-8,49
 Cap Goods - Power T&D,2026-11-27,-9,46
 Cap Goods - Power T&D,2026-12-04,-10,50
-Cap Goods - Power T&D,2026-12-11,1,51
+Cap Goods - Power T&D,2026-12-11,1,50
 Cap Goods - Power T&D,2026-12-18,2,51
 Cap Goods - Power T&D,2026-12-25,3,51
 Cap Goods - Process Equip,2024-04-05,1,42
@@ -6103,29 +6103,29 @@ Cap Goods - Process Equip,2026-06-05,17,56
 Cap Goods - Process Equip,2026-06-12,18,57
 Cap Goods - Process Equip,2026-06-19,19,62
 Cap Goods - Process Equip,2026-06-26,20,63
-Cap Goods - Process Equip,2026-07-03,21,62
+Cap Goods - Process Equip,2026-07-03,21,61
 Cap Goods - Process Equip,2026-07-10,22,62
-Cap Goods - Process Equip,2026-07-17,23,62
-Cap Goods - Process Equip,2026-07-24,24,59
-Cap Goods - Process Equip,2026-07-31,-1,59
+Cap Goods - Process Equip,2026-07-17,23,61
+Cap Goods - Process Equip,2026-07-24,24,58
+Cap Goods - Process Equip,2026-07-31,-1,58
 Cap Goods - Process Equip,2026-08-07,-2,59
-Cap Goods - Process Equip,2026-08-14,-3,57
+Cap Goods - Process Equip,2026-08-14,-3,56
 Cap Goods - Process Equip,2026-08-21,-4,55
 Cap Goods - Process Equip,2026-08-28,-5,55
 Cap Goods - Process Equip,2026-09-04,-6,56
 Cap Goods - Process Equip,2026-09-11,-7,58
 Cap Goods - Process Equip,2026-09-18,-8,57
 Cap Goods - Process Equip,2026-09-25,1,58
-Cap Goods - Process Equip,2026-10-02,-1,57
-Cap Goods - Process Equip,2026-10-09,-2,54
-Cap Goods - Process Equip,2026-10-16,-3,51
-Cap Goods - Process Equip,2026-10-23,-4,45
-Cap Goods - Process Equip,2026-10-30,-5,43
-Cap Goods - Process Equip,2026-11-06,-6,46
-Cap Goods - Process Equip,2026-11-13,-7,49
-Cap Goods - Process Equip,2026-11-20,-8,48
-Cap Goods - Process Equip,2026-11-27,-9,47
-Cap Goods - Process Equip,2026-12-04,-10,48
+Cap Goods - Process Equip,2026-10-02,2,57
+Cap Goods - Process Equip,2026-10-09,-1,54
+Cap Goods - Process Equip,2026-10-16,-2,51
+Cap Goods - Process Equip,2026-10-23,-3,45
+Cap Goods - Process Equip,2026-10-30,-4,43
+Cap Goods - Process Equip,2026-11-06,-5,46
+Cap Goods - Process Equip,2026-11-13,-6,49
+Cap Goods - Process Equip,2026-11-20,-7,48
+Cap Goods - Process Equip,2026-11-27,-8,47
+Cap Goods - Process Equip,2026-12-04,-9,49
 Cap Goods - Process Equip,2026-12-11,1,50
 Cap Goods - Process Equip,2026-12-18,2,52
 Cap Goods - Process Equip,2026-12-25,3,53
@@ -6248,27 +6248,27 @@ Cap Goods - Pumps & Valves,2026-06-19,11,58
 Cap Goods - Pumps & Valves,2026-06-26,12,61
 Cap Goods - Pumps & Valves,2026-07-03,13,59
 Cap Goods - Pumps & Valves,2026-07-10,14,57
-Cap Goods - Pumps & Valves,2026-07-17,-1,55
-Cap Goods - Pumps & Valves,2026-07-24,-2,51
-Cap Goods - Pumps & Valves,2026-07-31,-3,49
-Cap Goods - Pumps & Valves,2026-08-07,-4,49
-Cap Goods - Pumps & Valves,2026-08-14,-5,49
-Cap Goods - Pumps & Valves,2026-08-21,-6,50
-Cap Goods - Pumps & Valves,2026-08-28,-7,50
-Cap Goods - Pumps & Valves,2026-09-04,-8,50
-Cap Goods - Pumps & Valves,2026-09-11,-9,49
-Cap Goods - Pumps & Valves,2026-09-18,-10,47
-Cap Goods - Pumps & Valves,2026-09-25,-11,47
-Cap Goods - Pumps & Valves,2026-10-02,-12,46
-Cap Goods - Pumps & Valves,2026-10-09,-13,44
-Cap Goods - Pumps & Valves,2026-10-16,-14,41
-Cap Goods - Pumps & Valves,2026-10-23,-15,37
-Cap Goods - Pumps & Valves,2026-10-30,-16,35
-Cap Goods - Pumps & Valves,2026-11-06,-17,38
-Cap Goods - Pumps & Valves,2026-11-13,-18,43
-Cap Goods - Pumps & Valves,2026-11-20,-19,41
-Cap Goods - Pumps & Valves,2026-11-27,-20,39
-Cap Goods - Pumps & Valves,2026-12-04,-21,40
+Cap Goods - Pumps & Valves,2026-07-17,15,55
+Cap Goods - Pumps & Valves,2026-07-24,-1,51
+Cap Goods - Pumps & Valves,2026-07-31,-2,49
+Cap Goods - Pumps & Valves,2026-08-07,-3,49
+Cap Goods - Pumps & Valves,2026-08-14,-4,49
+Cap Goods - Pumps & Valves,2026-08-21,-5,50
+Cap Goods - Pumps & Valves,2026-08-28,-6,50
+Cap Goods - Pumps & Valves,2026-09-04,-7,50
+Cap Goods - Pumps & Valves,2026-09-11,-8,49
+Cap Goods - Pumps & Valves,2026-09-18,-9,47
+Cap Goods - Pumps & Valves,2026-09-25,-10,47
+Cap Goods - Pumps & Valves,2026-10-02,-11,46
+Cap Goods - Pumps & Valves,2026-10-09,-12,44
+Cap Goods - Pumps & Valves,2026-10-16,-13,41
+Cap Goods - Pumps & Valves,2026-10-23,-14,37
+Cap Goods - Pumps & Valves,2026-10-30,-15,35
+Cap Goods - Pumps & Valves,2026-11-06,-16,38
+Cap Goods - Pumps & Valves,2026-11-13,-17,43
+Cap Goods - Pumps & Valves,2026-11-20,-18,41
+Cap Goods - Pumps & Valves,2026-11-27,-19,39
+Cap Goods - Pumps & Valves,2026-12-04,-20,40
 Cap Goods - Pumps & Valves,2026-12-11,1,41
 Cap Goods - Pumps & Valves,2026-12-18,2,43
 Cap Goods - Pumps & Valves,2026-12-25,3,43
@@ -6388,11 +6388,11 @@ Cap Goods - Railways,2026-05-29,8,50
 Cap Goods - Railways,2026-06-05,9,50
 Cap Goods - Railways,2026-06-12,10,50
 Cap Goods - Railways,2026-06-19,11,55
-Cap Goods - Railways,2026-06-26,12,54
+Cap Goods - Railways,2026-06-26,12,55
 Cap Goods - Railways,2026-07-03,13,54
 Cap Goods - Railways,2026-07-10,14,53
 Cap Goods - Railways,2026-07-17,-1,50
-Cap Goods - Railways,2026-07-24,-2,47
+Cap Goods - Railways,2026-07-24,-2,48
 Cap Goods - Railways,2026-07-31,-3,47
 Cap Goods - Railways,2026-08-07,-4,49
 Cap Goods - Railways,2026-08-14,-5,47
@@ -6531,7 +6531,7 @@ Cap Goods - Refractories,2026-05-29,7,56
 Cap Goods - Refractories,2026-06-05,8,58
 Cap Goods - Refractories,2026-06-12,9,54
 Cap Goods - Refractories,2026-06-19,10,57
-Cap Goods - Refractories,2026-06-26,11,58
+Cap Goods - Refractories,2026-06-26,11,57
 Cap Goods - Refractories,2026-07-03,12,60
 Cap Goods - Refractories,2026-07-10,13,61
 Cap Goods - Refractories,2026-07-17,14,61
@@ -6684,7 +6684,7 @@ Chem - Adhesives,2026-08-07,-3,52
 Chem - Adhesives,2026-08-14,1,60
 Chem - Adhesives,2026-08-21,2,60
 Chem - Adhesives,2026-08-28,3,56
-Chem - Adhesives,2026-09-04,4,57
+Chem - Adhesives,2026-09-04,4,56
 Chem - Adhesives,2026-09-11,-1,55
 Chem - Adhesives,2026-09-18,-2,51
 Chem - Adhesives,2026-09-25,-3,50
@@ -7250,7 +7250,7 @@ Chem - Dyes & Pigments,2026-06-26,12,48
 Chem - Dyes & Pigments,2026-07-03,-1,46
 Chem - Dyes & Pigments,2026-07-10,1,48
 Chem - Dyes & Pigments,2026-07-17,2,48
-Chem - Dyes & Pigments,2026-07-24,3,51
+Chem - Dyes & Pigments,2026-07-24,3,50
 Chem - Dyes & Pigments,2026-07-31,4,52
 Chem - Dyes & Pigments,2026-08-07,5,53
 Chem - Dyes & Pigments,2026-08-14,6,54
@@ -7539,9 +7539,9 @@ Chem - Fertilizers,2026-07-17,-1,51
 Chem - Fertilizers,2026-07-24,-2,49
 Chem - Fertilizers,2026-07-31,-3,51
 Chem - Fertilizers,2026-08-07,1,53
-Chem - Fertilizers,2026-08-14,2,52
-Chem - Fertilizers,2026-08-21,-1,51
-Chem - Fertilizers,2026-08-28,1,53
+Chem - Fertilizers,2026-08-14,-1,52
+Chem - Fertilizers,2026-08-21,-2,51
+Chem - Fertilizers,2026-08-28,1,52
 Chem - Fertilizers,2026-09-04,-1,51
 Chem - Fertilizers,2026-09-11,-2,49
 Chem - Fertilizers,2026-09-18,-3,46
@@ -7675,27 +7675,27 @@ Chem - Fluorochem,2026-05-29,7,62
 Chem - Fluorochem,2026-06-05,8,61
 Chem - Fluorochem,2026-06-12,9,61
 Chem - Fluorochem,2026-06-19,10,64
-Chem - Fluorochem,2026-06-26,11,65
-Chem - Fluorochem,2026-07-03,12,66
+Chem - Fluorochem,2026-06-26,11,66
+Chem - Fluorochem,2026-07-03,12,65
 Chem - Fluorochem,2026-07-10,13,66
 Chem - Fluorochem,2026-07-17,14,68
 Chem - Fluorochem,2026-07-24,15,72
 Chem - Fluorochem,2026-07-31,16,73
-Chem - Fluorochem,2026-08-07,17,76
+Chem - Fluorochem,2026-08-07,17,75
 Chem - Fluorochem,2026-08-14,18,75
 Chem - Fluorochem,2026-08-21,19,73
-Chem - Fluorochem,2026-08-28,20,73
+Chem - Fluorochem,2026-08-28,20,72
 Chem - Fluorochem,2026-09-04,21,71
 Chem - Fluorochem,2026-09-11,22,72
 Chem - Fluorochem,2026-09-18,-1,70
 Chem - Fluorochem,2026-09-25,-2,68
-Chem - Fluorochem,2026-10-02,-3,63
+Chem - Fluorochem,2026-10-02,-3,62
 Chem - Fluorochem,2026-10-09,-4,63
 Chem - Fluorochem,2026-10-16,-5,61
 Chem - Fluorochem,2026-10-23,-6,52
 Chem - Fluorochem,2026-10-30,-7,51
 Chem - Fluorochem,2026-11-06,-8,58
-Chem - Fluorochem,2026-11-13,1,64
+Chem - Fluorochem,2026-11-13,1,63
 Chem - Fluorochem,2026-11-20,2,63
 Chem - Fluorochem,2026-11-27,3,64
 Chem - Fluorochem,2026-12-04,4,66
@@ -7821,7 +7821,7 @@ Chem - Perf & Indl,2026-06-19,11,57
 Chem - Perf & Indl,2026-06-26,12,59
 Chem - Perf & Indl,2026-07-03,13,58
 Chem - Perf & Indl,2026-07-10,14,58
-Chem - Perf & Indl,2026-07-17,15,58
+Chem - Perf & Indl,2026-07-17,15,59
 Chem - Perf & Indl,2026-07-24,16,59
 Chem - Perf & Indl,2026-07-31,17,59
 Chem - Perf & Indl,2026-08-07,18,61
@@ -8112,25 +8112,25 @@ Chem - Plastics & Rubber,2026-07-24,16,56
 Chem - Plastics & Rubber,2026-07-31,17,55
 Chem - Plastics & Rubber,2026-08-07,18,56
 Chem - Plastics & Rubber,2026-08-14,19,56
-Chem - Plastics & Rubber,2026-08-21,20,56
-Chem - Plastics & Rubber,2026-08-28,-1,56
-Chem - Plastics & Rubber,2026-09-04,-2,56
-Chem - Plastics & Rubber,2026-09-11,-3,56
-Chem - Plastics & Rubber,2026-09-18,-4,54
-Chem - Plastics & Rubber,2026-09-25,-5,54
-Chem - Plastics & Rubber,2026-10-02,-6,52
-Chem - Plastics & Rubber,2026-10-09,-7,51
-Chem - Plastics & Rubber,2026-10-16,-8,52
-Chem - Plastics & Rubber,2026-10-23,-9,48
-Chem - Plastics & Rubber,2026-10-30,-10,45
-Chem - Plastics & Rubber,2026-11-06,-11,48
-Chem - Plastics & Rubber,2026-11-13,-12,50
-Chem - Plastics & Rubber,2026-11-20,-13,49
-Chem - Plastics & Rubber,2026-11-27,-14,48
-Chem - Plastics & Rubber,2026-12-04,-15,49
-Chem - Plastics & Rubber,2026-12-11,-16,48
-Chem - Plastics & Rubber,2026-12-18,-17,49
-Chem - Plastics & Rubber,2026-12-25,-18,49
+Chem - Plastics & Rubber,2026-08-21,-1,56
+Chem - Plastics & Rubber,2026-08-28,-2,56
+Chem - Plastics & Rubber,2026-09-04,-3,56
+Chem - Plastics & Rubber,2026-09-11,-4,56
+Chem - Plastics & Rubber,2026-09-18,-5,54
+Chem - Plastics & Rubber,2026-09-25,-6,54
+Chem - Plastics & Rubber,2026-10-02,-7,52
+Chem - Plastics & Rubber,2026-10-09,-8,51
+Chem - Plastics & Rubber,2026-10-16,-9,52
+Chem - Plastics & Rubber,2026-10-23,-10,48
+Chem - Plastics & Rubber,2026-10-30,-11,45
+Chem - Plastics & Rubber,2026-11-06,-12,48
+Chem - Plastics & Rubber,2026-11-13,-13,50
+Chem - Plastics & Rubber,2026-11-20,-14,49
+Chem - Plastics & Rubber,2026-11-27,-15,48
+Chem - Plastics & Rubber,2026-12-04,-16,49
+Chem - Plastics & Rubber,2026-12-11,-17,48
+Chem - Plastics & Rubber,2026-12-18,-18,49
+Chem - Plastics & Rubber,2026-12-25,-19,48
 Chem - Surfactants,2024-04-05,1,37
 Chem - Surfactants,2024-04-12,2,44
 Chem - Surfactants,2024-04-19,3,44
@@ -8390,7 +8390,7 @@ Chemicals - Bulk,2026-05-29,8,47
 Chemicals - Bulk,2026-06-05,9,48
 Chemicals - Bulk,2026-06-12,10,47
 Chemicals - Bulk,2026-06-19,11,55
-Chemicals - Bulk,2026-06-26,12,56
+Chemicals - Bulk,2026-06-26,12,57
 Chemicals - Bulk,2026-07-03,13,58
 Chemicals - Bulk,2026-07-10,14,55
 Chemicals - Bulk,2026-07-17,15,56
@@ -8399,8 +8399,8 @@ Chemicals - Bulk,2026-07-31,17,61
 Chemicals - Bulk,2026-08-07,18,58
 Chemicals - Bulk,2026-08-14,-1,54
 Chemicals - Bulk,2026-08-21,-2,54
-Chemicals - Bulk,2026-08-28,1,57
-Chemicals - Bulk,2026-09-04,-1,54
+Chemicals - Bulk,2026-08-28,-3,57
+Chemicals - Bulk,2026-09-04,-4,54
 Chemicals - Bulk,2026-09-11,1,58
 Chemicals - Bulk,2026-09-18,2,59
 Chemicals - Bulk,2026-09-25,3,64
@@ -8676,10 +8676,10 @@ Chemicals - Petro,2026-05-29,7,69
 Chemicals - Petro,2026-06-05,8,73
 Chemicals - Petro,2026-06-12,9,72
 Chemicals - Petro,2026-06-19,10,70
-Chemicals - Petro,2026-06-26,11,65
+Chemicals - Petro,2026-06-26,11,67
 Chemicals - Petro,2026-07-03,12,65
 Chemicals - Petro,2026-07-10,13,69
-Chemicals - Petro,2026-07-17,14,71
+Chemicals - Petro,2026-07-17,14,72
 Chemicals - Petro,2026-07-24,15,73
 Chemicals - Petro,2026-07-31,16,75
 Chemicals - Petro,2026-08-07,17,76
@@ -8695,12 +8695,12 @@ Chemicals - Petro,2026-10-09,-9,61
 Chemicals - Petro,2026-10-16,1,66
 Chemicals - Petro,2026-10-23,-1,58
 Chemicals - Petro,2026-10-30,-2,52
-Chemicals - Petro,2026-11-06,-3,47
+Chemicals - Petro,2026-11-06,-3,46
 Chemicals - Petro,2026-11-13,-4,40
 Chemicals - Petro,2026-11-20,-5,38
 Chemicals - Petro,2026-11-27,-6,38
 Chemicals - Petro,2026-12-04,-7,37
-Chemicals - Petro,2026-12-11,-8,37
+Chemicals - Petro,2026-12-11,-8,36
 Chemicals - Petro,2026-12-18,-9,34
 Chemicals - Petro,2026-12-25,-10,32
 Chemicals - Specialty,2024-04-05,-1,42
@@ -8819,14 +8819,14 @@ Chemicals - Specialty,2026-05-29,8,68
 Chemicals - Specialty,2026-06-05,9,73
 Chemicals - Specialty,2026-06-12,10,76
 Chemicals - Specialty,2026-06-19,11,76
-Chemicals - Specialty,2026-06-26,-1,69
-Chemicals - Specialty,2026-07-03,-2,70
-Chemicals - Specialty,2026-07-10,-3,69
-Chemicals - Specialty,2026-07-17,1,72
-Chemicals - Specialty,2026-07-24,2,78
-Chemicals - Specialty,2026-07-31,3,77
-Chemicals - Specialty,2026-08-07,4,73
-Chemicals - Specialty,2026-08-14,5,75
+Chemicals - Specialty,2026-06-26,-1,71
+Chemicals - Specialty,2026-07-03,-2,72
+Chemicals - Specialty,2026-07-10,-3,70
+Chemicals - Specialty,2026-07-17,1,74
+Chemicals - Specialty,2026-07-24,2,80
+Chemicals - Specialty,2026-07-31,3,78
+Chemicals - Specialty,2026-08-07,4,74
+Chemicals - Specialty,2026-08-14,5,76
 Chemicals - Specialty,2026-08-21,-1,64
 Chemicals - Specialty,2026-08-28,-2,55
 Chemicals - Specialty,2026-09-04,-3,55
@@ -8837,8 +8837,8 @@ Chemicals - Specialty,2026-10-02,-7,55
 Chemicals - Specialty,2026-10-09,-8,53
 Chemicals - Specialty,2026-10-16,-9,53
 Chemicals - Specialty,2026-10-23,-10,39
-Chemicals - Specialty,2026-10-30,-11,32
-Chemicals - Specialty,2026-11-06,-12,38
+Chemicals - Specialty,2026-10-30,-11,31
+Chemicals - Specialty,2026-11-06,-12,37
 Chemicals - Specialty,2026-11-13,-13,42
 Chemicals - Specialty,2026-11-20,-14,41
 Chemicals - Specialty,2026-11-27,-15,41
@@ -9011,8 +9011,8 @@ Cons Disc - AC,2026-07-17,1,48
 Cons Disc - AC,2026-07-24,2,46
 Cons Disc - AC,2026-07-31,3,45
 Cons Disc - AC,2026-08-07,-1,44
-Cons Disc - AC,2026-08-14,-2,40
-Cons Disc - AC,2026-08-21,-3,39
+Cons Disc - AC,2026-08-14,-2,41
+Cons Disc - AC,2026-08-21,-3,40
 Cons Disc - AC,2026-08-28,-4,38
 Cons Disc - AC,2026-09-04,-5,37
 Cons Disc - AC,2026-09-11,-6,38
@@ -9023,13 +9023,13 @@ Cons Disc - AC,2026-10-09,-10,33
 Cons Disc - AC,2026-10-16,-11,34
 Cons Disc - AC,2026-10-23,-12,31
 Cons Disc - AC,2026-10-30,-13,30
-Cons Disc - AC,2026-11-06,1,35
+Cons Disc - AC,2026-11-06,1,36
 Cons Disc - AC,2026-11-13,2,40
 Cons Disc - AC,2026-11-20,3,47
 Cons Disc - AC,2026-11-27,4,50
 Cons Disc - AC,2026-12-04,5,48
 Cons Disc - AC,2026-12-11,6,49
-Cons Disc - AC,2026-12-18,7,47
+Cons Disc - AC,2026-12-18,7,48
 Cons Disc - AC,2026-12-25,8,43
 Cons Disc - EMS,2024-04-05,1,40
 Cons Disc - EMS,2024-04-12,2,42
@@ -9148,7 +9148,7 @@ Cons Disc - EMS,2026-06-05,9,54
 Cons Disc - EMS,2026-06-12,10,53
 Cons Disc - EMS,2026-06-19,11,58
 Cons Disc - EMS,2026-06-26,12,58
-Cons Disc - EMS,2026-07-03,13,59
+Cons Disc - EMS,2026-07-03,13,58
 Cons Disc - EMS,2026-07-10,14,60
 Cons Disc - EMS,2026-07-17,15,62
 Cons Disc - EMS,2026-07-24,16,62
@@ -9296,24 +9296,24 @@ Cons Disc - Education & Edtech,2026-07-10,14,53
 Cons Disc - Education & Edtech,2026-07-17,15,51
 Cons Disc - Education & Edtech,2026-07-24,16,49
 Cons Disc - Education & Edtech,2026-07-31,-1,49
-Cons Disc - Education & Edtech,2026-08-07,-2,50
-Cons Disc - Education & Edtech,2026-08-14,-3,50
-Cons Disc - Education & Edtech,2026-08-21,-4,48
-Cons Disc - Education & Edtech,2026-08-28,-5,48
-Cons Disc - Education & Edtech,2026-09-04,-6,48
-Cons Disc - Education & Edtech,2026-09-11,-7,47
-Cons Disc - Education & Edtech,2026-09-18,-8,46
-Cons Disc - Education & Edtech,2026-09-25,-9,48
-Cons Disc - Education & Edtech,2026-10-02,-10,46
-Cons Disc - Education & Edtech,2026-10-09,-11,44
-Cons Disc - Education & Edtech,2026-10-16,-12,43
-Cons Disc - Education & Edtech,2026-10-23,-13,39
-Cons Disc - Education & Edtech,2026-10-30,-14,36
-Cons Disc - Education & Edtech,2026-11-06,-15,39
-Cons Disc - Education & Edtech,2026-11-13,-16,43
-Cons Disc - Education & Edtech,2026-11-20,-17,42
-Cons Disc - Education & Edtech,2026-11-27,-18,41
-Cons Disc - Education & Edtech,2026-12-04,-19,41
+Cons Disc - Education & Edtech,2026-08-07,1,50
+Cons Disc - Education & Edtech,2026-08-14,-1,50
+Cons Disc - Education & Edtech,2026-08-21,-2,49
+Cons Disc - Education & Edtech,2026-08-28,-3,48
+Cons Disc - Education & Edtech,2026-09-04,-4,48
+Cons Disc - Education & Edtech,2026-09-11,-5,47
+Cons Disc - Education & Edtech,2026-09-18,-6,46
+Cons Disc - Education & Edtech,2026-09-25,-7,48
+Cons Disc - Education & Edtech,2026-10-02,-8,46
+Cons Disc - Education & Edtech,2026-10-09,-9,44
+Cons Disc - Education & Edtech,2026-10-16,-10,43
+Cons Disc - Education & Edtech,2026-10-23,-11,39
+Cons Disc - Education & Edtech,2026-10-30,-12,36
+Cons Disc - Education & Edtech,2026-11-06,-13,39
+Cons Disc - Education & Edtech,2026-11-13,-14,43
+Cons Disc - Education & Edtech,2026-11-20,-15,42
+Cons Disc - Education & Edtech,2026-11-27,-16,41
+Cons Disc - Education & Edtech,2026-12-04,-17,41
 Cons Disc - Education & Edtech,2026-12-11,1,42
 Cons Disc - Education & Edtech,2026-12-18,2,41
 Cons Disc - Education & Edtech,2026-12-25,-1,40
@@ -9433,7 +9433,7 @@ Cons Disc - Elec Durables,2026-05-29,8,47
 Cons Disc - Elec Durables,2026-06-05,9,46
 Cons Disc - Elec Durables,2026-06-12,10,44
 Cons Disc - Elec Durables,2026-06-19,11,49
-Cons Disc - Elec Durables,2026-06-26,12,49
+Cons Disc - Elec Durables,2026-06-26,12,50
 Cons Disc - Elec Durables,2026-07-03,13,50
 Cons Disc - Elec Durables,2026-07-10,14,51
 Cons Disc - Elec Durables,2026-07-17,15,51
@@ -9448,7 +9448,7 @@ Cons Disc - Elec Durables,2026-09-11,-3,45
 Cons Disc - Elec Durables,2026-09-18,-4,43
 Cons Disc - Elec Durables,2026-09-25,-5,42
 Cons Disc - Elec Durables,2026-10-02,-6,39
-Cons Disc - Elec Durables,2026-10-09,-7,40
+Cons Disc - Elec Durables,2026-10-09,-7,39
 Cons Disc - Elec Durables,2026-10-16,-8,42
 Cons Disc - Elec Durables,2026-10-23,-9,39
 Cons Disc - Elec Durables,2026-10-30,-10,37
@@ -9576,7 +9576,7 @@ Cons Disc - Footwear,2026-05-29,8,44
 Cons Disc - Footwear,2026-06-05,9,43
 Cons Disc - Footwear,2026-06-12,10,41
 Cons Disc - Footwear,2026-06-19,11,47
-Cons Disc - Footwear,2026-06-26,12,49
+Cons Disc - Footwear,2026-06-26,12,50
 Cons Disc - Footwear,2026-07-03,13,49
 Cons Disc - Footwear,2026-07-10,14,49
 Cons Disc - Footwear,2026-07-17,15,49
@@ -9719,10 +9719,10 @@ Cons Disc - Gems & Jewellery,2026-05-29,8,49
 Cons Disc - Gems & Jewellery,2026-06-05,9,51
 Cons Disc - Gems & Jewellery,2026-06-12,10,49
 Cons Disc - Gems & Jewellery,2026-06-19,11,53
-Cons Disc - Gems & Jewellery,2026-06-26,12,51
+Cons Disc - Gems & Jewellery,2026-06-26,12,52
 Cons Disc - Gems & Jewellery,2026-07-03,13,53
 Cons Disc - Gems & Jewellery,2026-07-10,14,58
-Cons Disc - Gems & Jewellery,2026-07-17,15,61
+Cons Disc - Gems & Jewellery,2026-07-17,15,62
 Cons Disc - Gems & Jewellery,2026-07-24,16,62
 Cons Disc - Gems & Jewellery,2026-07-31,17,64
 Cons Disc - Gems & Jewellery,2026-08-07,18,64
@@ -10155,23 +10155,23 @@ Cons Disc - Lifestyle,2026-07-17,11,46
 Cons Disc - Lifestyle,2026-07-24,12,44
 Cons Disc - Lifestyle,2026-07-31,-1,43
 Cons Disc - Lifestyle,2026-08-07,1,44
-Cons Disc - Lifestyle,2026-08-14,-1,42
+Cons Disc - Lifestyle,2026-08-14,-1,43
 Cons Disc - Lifestyle,2026-08-21,-2,41
 Cons Disc - Lifestyle,2026-08-28,-3,42
 Cons Disc - Lifestyle,2026-09-04,-4,43
 Cons Disc - Lifestyle,2026-09-11,1,44
 Cons Disc - Lifestyle,2026-09-18,-1,39
-Cons Disc - Lifestyle,2026-09-25,-2,39
+Cons Disc - Lifestyle,2026-09-25,-2,40
 Cons Disc - Lifestyle,2026-10-02,-3,37
 Cons Disc - Lifestyle,2026-10-09,-4,34
 Cons Disc - Lifestyle,2026-10-16,-5,33
 Cons Disc - Lifestyle,2026-10-23,-6,31
-Cons Disc - Lifestyle,2026-10-30,-7,30
+Cons Disc - Lifestyle,2026-10-30,-7,31
 Cons Disc - Lifestyle,2026-11-06,-8,30
 Cons Disc - Lifestyle,2026-11-13,-9,32
 Cons Disc - Lifestyle,2026-11-20,-10,34
 Cons Disc - Lifestyle,2026-11-27,1,36
-Cons Disc - Lifestyle,2026-12-04,2,36
+Cons Disc - Lifestyle,2026-12-04,2,37
 Cons Disc - Lifestyle,2026-12-11,3,35
 Cons Disc - Lifestyle,2026-12-18,4,35
 Cons Disc - Lifestyle,2026-12-25,5,34
@@ -10292,19 +10292,19 @@ Cons Disc - QSR,2026-06-05,9,50
 Cons Disc - QSR,2026-06-12,10,48
 Cons Disc - QSR,2026-06-19,11,54
 Cons Disc - QSR,2026-06-26,12,56
-Cons Disc - QSR,2026-07-03,13,56
+Cons Disc - QSR,2026-07-03,13,55
 Cons Disc - QSR,2026-07-10,14,56
-Cons Disc - QSR,2026-07-17,15,54
+Cons Disc - QSR,2026-07-17,15,53
 Cons Disc - QSR,2026-07-24,-1,51
-Cons Disc - QSR,2026-07-31,1,54
+Cons Disc - QSR,2026-07-31,1,53
 Cons Disc - QSR,2026-08-07,2,62
 Cons Disc - QSR,2026-08-14,3,66
 Cons Disc - QSR,2026-08-21,4,65
 Cons Disc - QSR,2026-08-28,5,65
 Cons Disc - QSR,2026-09-04,6,61
-Cons Disc - QSR,2026-09-11,7,60
-Cons Disc - QSR,2026-09-18,-1,59
-Cons Disc - QSR,2026-09-25,1,60
+Cons Disc - QSR,2026-09-11,7,59
+Cons Disc - QSR,2026-09-18,8,59
+Cons Disc - QSR,2026-09-25,9,60
 Cons Disc - QSR,2026-10-02,-1,56
 Cons Disc - QSR,2026-10-09,-2,55
 Cons Disc - QSR,2026-10-16,-3,53
@@ -10452,7 +10452,7 @@ Cons Disc - Retail Apparel,2026-10-02,-7,37
 Cons Disc - Retail Apparel,2026-10-09,-8,34
 Cons Disc - Retail Apparel,2026-10-16,-9,34
 Cons Disc - Retail Apparel,2026-10-23,-10,30
-Cons Disc - Retail Apparel,2026-10-30,-11,29
+Cons Disc - Retail Apparel,2026-10-30,-11,30
 Cons Disc - Retail Apparel,2026-11-06,1,36
 Cons Disc - Retail Apparel,2026-11-13,2,41
 Cons Disc - Retail Apparel,2026-11-20,3,41
@@ -10601,7 +10601,7 @@ Cons Disc - Retail Grocery,2026-11-13,1,49
 Cons Disc - Retail Grocery,2026-11-20,2,48
 Cons Disc - Retail Grocery,2026-11-27,3,47
 Cons Disc - Retail Grocery,2026-12-04,4,49
-Cons Disc - Retail Grocery,2026-12-11,5,48
+Cons Disc - Retail Grocery,2026-12-11,5,47
 Cons Disc - Retail Grocery,2026-12-18,6,49
 Cons Disc - Retail Grocery,2026-12-25,7,47
 Cons Disc - Retail Specialty,2024-04-05,-1,58
@@ -10720,33 +10720,33 @@ Cons Disc - Retail Specialty,2026-05-29,8,57
 Cons Disc - Retail Specialty,2026-06-05,-1,56
 Cons Disc - Retail Specialty,2026-06-12,-2,55
 Cons Disc - Retail Specialty,2026-06-19,-3,58
-Cons Disc - Retail Specialty,2026-06-26,-4,58
-Cons Disc - Retail Specialty,2026-07-03,1,59
-Cons Disc - Retail Specialty,2026-07-10,2,59
-Cons Disc - Retail Specialty,2026-07-17,3,59
-Cons Disc - Retail Specialty,2026-07-24,-1,57
+Cons Disc - Retail Specialty,2026-06-26,1,59
+Cons Disc - Retail Specialty,2026-07-03,-1,58
+Cons Disc - Retail Specialty,2026-07-10,1,58
+Cons Disc - Retail Specialty,2026-07-17,2,58
+Cons Disc - Retail Specialty,2026-07-24,-1,56
 Cons Disc - Retail Specialty,2026-07-31,-2,55
 Cons Disc - Retail Specialty,2026-08-07,-3,57
-Cons Disc - Retail Specialty,2026-08-14,1,58
+Cons Disc - Retail Specialty,2026-08-14,1,57
 Cons Disc - Retail Specialty,2026-08-21,2,58
-Cons Disc - Retail Specialty,2026-08-28,-1,58
-Cons Disc - Retail Specialty,2026-09-04,-2,58
-Cons Disc - Retail Specialty,2026-09-11,-3,56
-Cons Disc - Retail Specialty,2026-09-18,-4,56
-Cons Disc - Retail Specialty,2026-09-25,-5,55
-Cons Disc - Retail Specialty,2026-10-02,-6,50
-Cons Disc - Retail Specialty,2026-10-09,-7,50
-Cons Disc - Retail Specialty,2026-10-16,-8,46
-Cons Disc - Retail Specialty,2026-10-23,-9,42
-Cons Disc - Retail Specialty,2026-10-30,-10,42
-Cons Disc - Retail Specialty,2026-11-06,-11,46
-Cons Disc - Retail Specialty,2026-11-13,1,50
+Cons Disc - Retail Specialty,2026-08-28,3,58
+Cons Disc - Retail Specialty,2026-09-04,-1,58
+Cons Disc - Retail Specialty,2026-09-11,-2,56
+Cons Disc - Retail Specialty,2026-09-18,-3,56
+Cons Disc - Retail Specialty,2026-09-25,-4,55
+Cons Disc - Retail Specialty,2026-10-02,-5,50
+Cons Disc - Retail Specialty,2026-10-09,-6,50
+Cons Disc - Retail Specialty,2026-10-16,-7,46
+Cons Disc - Retail Specialty,2026-10-23,-8,42
+Cons Disc - Retail Specialty,2026-10-30,-9,42
+Cons Disc - Retail Specialty,2026-11-06,-10,46
+Cons Disc - Retail Specialty,2026-11-13,1,51
 Cons Disc - Retail Specialty,2026-11-20,2,51
 Cons Disc - Retail Specialty,2026-11-27,-1,49
 Cons Disc - Retail Specialty,2026-12-04,1,49
 Cons Disc - Retail Specialty,2026-12-11,2,49
 Cons Disc - Retail Specialty,2026-12-18,3,49
-Cons Disc - Retail Specialty,2026-12-25,-1,45
+Cons Disc - Retail Specialty,2026-12-25,-1,46
 Cons Disc - Travel,2024-04-05,-1,53
 Cons Disc - Travel,2024-04-12,1,56
 Cons Disc - Travel,2024-04-19,-1,53
@@ -10881,7 +10881,7 @@ Cons Disc - Travel,2026-10-02,2,47
 Cons Disc - Travel,2026-10-09,-1,46
 Cons Disc - Travel,2026-10-16,-2,46
 Cons Disc - Travel,2026-10-23,-3,40
-Cons Disc - Travel,2026-10-30,-4,36
+Cons Disc - Travel,2026-10-30,-4,37
 Cons Disc - Travel,2026-11-06,-5,39
 Cons Disc - Travel,2026-11-13,1,46
 Cons Disc - Travel,2026-11-20,2,46
@@ -11017,12 +11017,12 @@ Cons Disc - Watches,2026-08-14,13,70
 Cons Disc - Watches,2026-08-21,14,76
 Cons Disc - Watches,2026-08-28,15,80
 Cons Disc - Watches,2026-09-04,16,80
-Cons Disc - Watches,2026-09-11,17,80
+Cons Disc - Watches,2026-09-11,17,79
 Cons Disc - Watches,2026-09-18,18,78
 Cons Disc - Watches,2026-09-25,19,75
 Cons Disc - Watches,2026-10-02,20,75
 Cons Disc - Watches,2026-10-09,-1,78
-Cons Disc - Watches,2026-10-16,-2,76
+Cons Disc - Watches,2026-10-16,-2,75
 Cons Disc - Watches,2026-10-23,-3,68
 Cons Disc - Watches,2026-10-30,-4,62
 Cons Disc - Watches,2026-11-06,-5,66
@@ -11298,7 +11298,7 @@ Cons Staples - Alcohol,2026-07-10,2,51
 Cons Staples - Alcohol,2026-07-17,3,50
 Cons Staples - Alcohol,2026-07-24,4,51
 Cons Staples - Alcohol,2026-07-31,5,54
-Cons Staples - Alcohol,2026-08-07,6,55
+Cons Staples - Alcohol,2026-08-07,6,54
 Cons Staples - Alcohol,2026-08-14,7,53
 Cons Staples - Alcohol,2026-08-21,8,53
 Cons Staples - Alcohol,2026-08-28,9,52
@@ -11724,7 +11724,7 @@ Cons Staples - FMCG Foods,2026-06-19,10,51
 Cons Staples - FMCG Foods,2026-06-26,11,50
 Cons Staples - FMCG Foods,2026-07-03,12,52
 Cons Staples - FMCG Foods,2026-07-10,13,52
-Cons Staples - FMCG Foods,2026-07-17,14,51
+Cons Staples - FMCG Foods,2026-07-17,14,50
 Cons Staples - FMCG Foods,2026-07-24,-1,50
 Cons Staples - FMCG Foods,2026-07-31,1,51
 Cons Staples - FMCG Foods,2026-08-07,2,51
@@ -12150,7 +12150,7 @@ Cons Staples - Poultry & Seafood,2026-05-29,8,56
 Cons Staples - Poultry & Seafood,2026-06-05,-1,52
 Cons Staples - Poultry & Seafood,2026-06-12,-2,49
 Cons Staples - Poultry & Seafood,2026-06-19,-3,53
-Cons Staples - Poultry & Seafood,2026-06-26,-4,52
+Cons Staples - Poultry & Seafood,2026-06-26,-4,53
 Cons Staples - Poultry & Seafood,2026-07-03,-5,52
 Cons Staples - Poultry & Seafood,2026-07-10,-6,49
 Cons Staples - Poultry & Seafood,2026-07-17,-7,51
@@ -12304,13 +12304,13 @@ Cons Staples - Sugar,2026-08-14,2,58
 Cons Staples - Sugar,2026-08-21,3,66
 Cons Staples - Sugar,2026-08-28,4,69
 Cons Staples - Sugar,2026-09-04,5,64
-Cons Staples - Sugar,2026-09-11,6,59
+Cons Staples - Sugar,2026-09-11,6,60
 Cons Staples - Sugar,2026-09-18,-1,54
 Cons Staples - Sugar,2026-09-25,-2,55
 Cons Staples - Sugar,2026-10-02,-3,55
 Cons Staples - Sugar,2026-10-09,-4,54
 Cons Staples - Sugar,2026-10-16,-5,56
-Cons Staples - Sugar,2026-10-23,-6,51
+Cons Staples - Sugar,2026-10-23,-6,52
 Cons Staples - Sugar,2026-10-30,-7,46
 Cons Staples - Sugar,2026-11-06,-8,48
 Cons Staples - Sugar,2026-11-13,-9,51
@@ -12864,7 +12864,7 @@ Consumption - Misc,2026-06-05,-5,40
 Consumption - Misc,2026-06-12,-6,39
 Consumption - Misc,2026-06-19,-7,36
 Consumption - Misc,2026-06-26,-8,38
-Consumption - Misc,2026-07-03,-9,36
+Consumption - Misc,2026-07-03,-9,37
 Consumption - Misc,2026-07-10,-10,35
 Consumption - Misc,2026-07-17,-11,32
 Consumption - Misc,2026-07-24,-12,30
@@ -12873,7 +12873,7 @@ Consumption - Misc,2026-08-07,-14,32
 Consumption - Misc,2026-08-14,-15,31
 Consumption - Misc,2026-08-21,-16,30
 Consumption - Misc,2026-08-28,1,33
-Consumption - Misc,2026-09-04,-1,32
+Consumption - Misc,2026-09-04,-1,33
 Consumption - Misc,2026-09-11,-2,29
 Consumption - Misc,2026-09-18,-3,26
 Consumption - Misc,2026-09-25,-4,24
@@ -13006,7 +13006,7 @@ Consumption - Paints,2026-05-29,1,50
 Consumption - Paints,2026-06-05,2,56
 Consumption - Paints,2026-06-12,3,59
 Consumption - Paints,2026-06-19,4,62
-Consumption - Paints,2026-06-26,5,59
+Consumption - Paints,2026-06-26,5,60
 Consumption - Paints,2026-07-03,6,61
 Consumption - Paints,2026-07-10,-1,50
 Consumption - Paints,2026-07-17,-2,45
@@ -13016,7 +13016,7 @@ Consumption - Paints,2026-08-07,-5,46
 Consumption - Paints,2026-08-14,-6,52
 Consumption - Paints,2026-08-21,1,54
 Consumption - Paints,2026-08-28,2,52
-Consumption - Paints,2026-09-04,-1,19
+Consumption - Paints,2026-09-04,-1,18
 Consumption - Paints,2026-09-11,-2,11
 Consumption - Paints,2026-09-18,-3,11
 Consumption - Paints,2026-09-25,-4,11
@@ -13028,9 +13028,9 @@ Consumption - Paints,2026-10-30,-9,11
 Consumption - Paints,2026-11-06,-10,11
 Consumption - Paints,2026-11-13,1,12
 Consumption - Paints,2026-11-20,2,12
-Consumption - Paints,2026-11-27,3,12
-Consumption - Paints,2026-12-04,4,12
-Consumption - Paints,2026-12-11,5,12
+Consumption - Paints,2026-11-27,3,11
+Consumption - Paints,2026-12-04,4,11
+Consumption - Paints,2026-12-11,5,11
 Consumption - Paints,2026-12-18,6,11
 Consumption - Paints,2026-12-25,7,11
 Consumption - Retail,2024-04-12,-1,34
@@ -13144,23 +13144,23 @@ Consumption - Retail,2026-06-19,1,30
 Consumption - Retail,2026-06-26,2,29
 Consumption - Retail,2026-07-03,-1,29
 Consumption - Retail,2026-07-10,-2,29
-Consumption - Retail,2026-07-17,1,29
-Consumption - Retail,2026-07-24,-1,29
-Consumption - Retail,2026-07-31,-2,29
-Consumption - Retail,2026-08-07,-3,28
-Consumption - Retail,2026-08-14,-4,27
-Consumption - Retail,2026-08-21,-5,28
-Consumption - Retail,2026-08-28,-6,28
-Consumption - Retail,2026-09-04,-7,28
-Consumption - Retail,2026-09-11,-8,27
-Consumption - Retail,2026-09-18,-9,27
-Consumption - Retail,2026-09-25,-10,27
-Consumption - Retail,2026-10-02,-11,27
-Consumption - Retail,2026-10-09,-12,25
-Consumption - Retail,2026-10-16,-13,24
-Consumption - Retail,2026-10-23,-14,24
-Consumption - Retail,2026-10-30,-15,23
-Consumption - Retail,2026-11-06,1,30
+Consumption - Retail,2026-07-17,-3,29
+Consumption - Retail,2026-07-24,-4,28
+Consumption - Retail,2026-07-31,-5,28
+Consumption - Retail,2026-08-07,-6,28
+Consumption - Retail,2026-08-14,-7,27
+Consumption - Retail,2026-08-21,-8,28
+Consumption - Retail,2026-08-28,-9,28
+Consumption - Retail,2026-09-04,-10,27
+Consumption - Retail,2026-09-11,-11,27
+Consumption - Retail,2026-09-18,-12,27
+Consumption - Retail,2026-09-25,-13,26
+Consumption - Retail,2026-10-02,-14,26
+Consumption - Retail,2026-10-09,-15,25
+Consumption - Retail,2026-10-16,-16,24
+Consumption - Retail,2026-10-23,-17,23
+Consumption - Retail,2026-10-30,-18,23
+Consumption - Retail,2026-11-06,1,29
 Consumption - Retail,2026-11-13,2,30
 Consumption - Retail,2026-12-04,3,27
 Consumption - Retail,2026-12-18,-1,26
@@ -13584,9 +13584,9 @@ Electronic - Equipment,2026-10-02,-12,41
 Electronic - Equipment,2026-10-09,-13,41
 Electronic - Equipment,2026-10-16,-14,44
 Electronic - Equipment,2026-10-23,-15,41
-Electronic - Equipment,2026-10-30,-16,37
+Electronic - Equipment,2026-10-30,-16,38
 Electronic - Equipment,2026-11-06,-17,42
-Electronic - Equipment,2026-11-13,1,44
+Electronic - Equipment,2026-11-13,1,45
 Electronic - Equipment,2026-11-20,-1,41
 Electronic - Equipment,2026-11-27,-2,38
 Electronic - Equipment,2026-12-04,-3,38
@@ -13855,7 +13855,7 @@ Energy - Lubricants,2026-06-19,11,61
 Energy - Lubricants,2026-06-26,12,60
 Energy - Lubricants,2026-07-03,13,57
 Energy - Lubricants,2026-07-10,14,57
-Energy - Lubricants,2026-07-17,15,55
+Energy - Lubricants,2026-07-17,15,56
 Energy - Lubricants,2026-07-24,16,56
 Energy - Lubricants,2026-07-31,17,59
 Energy - Lubricants,2026-08-07,18,65
@@ -14004,9 +14004,9 @@ Energy - Oilfield Svcs,2026-07-31,1,55
 Energy - Oilfield Svcs,2026-08-07,2,61
 Energy - Oilfield Svcs,2026-08-14,3,64
 Energy - Oilfield Svcs,2026-08-21,4,68
-Energy - Oilfield Svcs,2026-08-28,5,69
+Energy - Oilfield Svcs,2026-08-28,5,68
 Energy - Oilfield Svcs,2026-09-04,6,70
-Energy - Oilfield Svcs,2026-09-11,7,72
+Energy - Oilfield Svcs,2026-09-11,7,71
 Energy - Oilfield Svcs,2026-09-18,8,66
 Energy - Oilfield Svcs,2026-09-25,9,67
 Energy - Oilfield Svcs,2026-10-02,-1,63
@@ -14138,11 +14138,11 @@ Energy - Refining,2026-05-29,2,51
 Energy - Refining,2026-06-05,3,52
 Energy - Refining,2026-06-12,-1,51
 Energy - Refining,2026-06-19,1,53
-Energy - Refining,2026-06-26,2,53
+Energy - Refining,2026-06-26,2,54
 Energy - Refining,2026-07-03,3,53
 Energy - Refining,2026-07-10,4,53
 Energy - Refining,2026-07-17,5,55
-Energy - Refining,2026-07-24,6,56
+Energy - Refining,2026-07-24,6,57
 Energy - Refining,2026-07-31,7,57
 Energy - Refining,2026-08-07,8,57
 Energy - Refining,2026-08-14,9,56
@@ -14150,13 +14150,13 @@ Energy - Refining,2026-08-21,-1,54
 Energy - Refining,2026-08-28,-2,54
 Energy - Refining,2026-09-04,-3,54
 Energy - Refining,2026-09-11,-4,55
-Energy - Refining,2026-09-18,-5,52
-Energy - Refining,2026-09-25,-6,51
+Energy - Refining,2026-09-18,-5,53
+Energy - Refining,2026-09-25,-6,52
 Energy - Refining,2026-10-02,-7,49
 Energy - Refining,2026-10-09,-8,48
 Energy - Refining,2026-10-16,-9,49
 Energy - Refining,2026-10-23,-10,46
-Energy - Refining,2026-10-30,-11,43
+Energy - Refining,2026-10-30,-11,44
 Energy - Refining,2026-11-06,1,50
 Energy - Refining,2026-11-13,2,54
 Energy - Refining,2026-11-20,3,54
@@ -14304,7 +14304,7 @@ Energy - Upstream E&P,2026-11-06,-6,45
 Energy - Upstream E&P,2026-11-13,-7,46
 Energy - Upstream E&P,2026-11-20,-8,46
 Energy - Upstream E&P,2026-11-27,-9,45
-Energy - Upstream E&P,2026-12-04,-10,46
+Energy - Upstream E&P,2026-12-04,-10,47
 Energy - Upstream E&P,2026-12-11,-11,45
 Energy - Upstream E&P,2026-12-18,-12,42
 Energy - Upstream E&P,2026-12-25,-13,40
@@ -14710,7 +14710,7 @@ Financials - Broking,2026-05-29,7,46
 Financials - Broking,2026-06-05,8,53
 Financials - Broking,2026-06-12,9,49
 Financials - Broking,2026-06-19,10,49
-Financials - Broking,2026-06-26,11,45
+Financials - Broking,2026-06-26,11,44
 Financials - Broking,2026-07-03,12,45
 Financials - Broking,2026-07-10,-1,45
 Financials - Broking,2026-07-17,-2,44
@@ -14720,11 +14720,11 @@ Financials - Broking,2026-08-07,-1,45
 Financials - Broking,2026-08-14,-2,43
 Financials - Broking,2026-08-21,1,46
 Financials - Broking,2026-08-28,-1,44
-Financials - Broking,2026-09-04,1,48
+Financials - Broking,2026-09-04,1,49
 Financials - Broking,2026-09-11,2,48
 Financials - Broking,2026-09-18,3,46
 Financials - Broking,2026-09-25,4,48
-Financials - Broking,2026-10-02,5,47
+Financials - Broking,2026-10-02,5,48
 Financials - Broking,2026-10-09,-1,42
 Financials - Broking,2026-10-16,-2,38
 Financials - Broking,2026-10-23,-3,33
@@ -14736,7 +14736,7 @@ Financials - Broking,2026-11-27,4,45
 Financials - Broking,2026-12-04,5,43
 Financials - Broking,2026-12-11,-1,42
 Financials - Broking,2026-12-18,-2,39
-Financials - Broking,2026-12-25,-3,40
+Financials - Broking,2026-12-25,-3,41
 Financials - Broking & Wlth,2024-04-05,-1,51
 Financials - Broking & Wlth,2024-04-12,1,56
 Financials - Broking & Wlth,2024-04-19,2,55
@@ -14860,7 +14860,7 @@ Financials - Broking & Wlth,2026-07-17,15,57
 Financials - Broking & Wlth,2026-07-24,16,54
 Financials - Broking & Wlth,2026-07-31,-1,53
 Financials - Broking & Wlth,2026-08-07,-2,54
-Financials - Broking & Wlth,2026-08-14,-3,54
+Financials - Broking & Wlth,2026-08-14,-3,55
 Financials - Broking & Wlth,2026-08-21,-4,54
 Financials - Broking & Wlth,2026-08-28,-5,53
 Financials - Broking & Wlth,2026-09-04,-6,53
@@ -14996,7 +14996,7 @@ Financials - Exchanges,2026-05-29,8,52
 Financials - Exchanges,2026-06-05,9,49
 Financials - Exchanges,2026-06-12,-1,48
 Financials - Exchanges,2026-06-19,1,55
-Financials - Exchanges,2026-06-26,2,54
+Financials - Exchanges,2026-06-26,2,53
 Financials - Exchanges,2026-07-03,3,53
 Financials - Exchanges,2026-07-10,-1,52
 Financials - Exchanges,2026-07-17,1,52
@@ -15011,7 +15011,7 @@ Financials - Exchanges,2026-09-11,-1,52
 Financials - Exchanges,2026-09-18,-2,48
 Financials - Exchanges,2026-09-25,-3,46
 Financials - Exchanges,2026-10-02,-4,42
-Financials - Exchanges,2026-10-09,-5,41
+Financials - Exchanges,2026-10-09,-5,42
 Financials - Exchanges,2026-10-16,-6,45
 Financials - Exchanges,2026-10-23,-7,43
 Financials - Exchanges,2026-10-30,-8,43
@@ -15139,7 +15139,7 @@ Financials - Fintech,2026-05-29,8,40
 Financials - Fintech,2026-06-05,9,39
 Financials - Fintech,2026-06-12,10,40
 Financials - Fintech,2026-06-19,11,44
-Financials - Fintech,2026-06-26,12,44
+Financials - Fintech,2026-06-26,12,45
 Financials - Fintech,2026-07-03,13,45
 Financials - Fintech,2026-07-10,14,46
 Financials - Fintech,2026-07-17,15,50
@@ -15568,7 +15568,7 @@ Financials - Insurance Life,2026-05-29,4,45
 Financials - Insurance Life,2026-06-05,-1,41
 Financials - Insurance Life,2026-06-12,-2,39
 Financials - Insurance Life,2026-06-19,1,48
-Financials - Insurance Life,2026-06-26,2,46
+Financials - Insurance Life,2026-06-26,2,45
 Financials - Insurance Life,2026-07-03,3,46
 Financials - Insurance Life,2026-07-10,4,48
 Financials - Insurance Life,2026-07-17,5,50
@@ -15587,7 +15587,7 @@ Financials - Insurance Life,2026-10-09,-6,39
 Financials - Insurance Life,2026-10-16,-7,39
 Financials - Insurance Life,2026-10-23,-8,35
 Financials - Insurance Life,2026-10-30,-9,33
-Financials - Insurance Life,2026-11-06,-10,38
+Financials - Insurance Life,2026-11-06,-10,39
 Financials - Insurance Life,2026-11-13,1,46
 Financials - Insurance Life,2026-11-20,2,49
 Financials - Insurance Life,2026-11-27,3,50
@@ -15730,13 +15730,13 @@ Financials - Invst Banking,2026-10-09,2,58
 Financials - Invst Banking,2026-10-16,3,57
 Financials - Invst Banking,2026-10-23,-1,54
 Financials - Invst Banking,2026-10-30,-2,52
-Financials - Invst Banking,2026-11-06,1,54
-Financials - Invst Banking,2026-11-13,2,57
-Financials - Invst Banking,2026-11-20,3,58
-Financials - Invst Banking,2026-11-27,4,58
-Financials - Invst Banking,2026-12-04,5,60
-Financials - Invst Banking,2026-12-11,6,64
-Financials - Invst Banking,2026-12-18,7,60
+Financials - Invst Banking,2026-11-06,-3,54
+Financials - Invst Banking,2026-11-13,1,57
+Financials - Invst Banking,2026-11-20,2,58
+Financials - Invst Banking,2026-11-27,3,58
+Financials - Invst Banking,2026-12-04,4,60
+Financials - Invst Banking,2026-12-11,5,64
+Financials - Invst Banking,2026-12-18,6,60
 Financials - Invst Banking,2026-12-25,-1,55
 Financials - Life,2024-04-05,1,68
 Financials - Life,2024-04-12,2,69
@@ -16013,7 +16013,7 @@ Financials - Misc,2026-09-18,-4,47
 Financials - Misc,2026-09-25,-5,48
 Financials - Misc,2026-10-02,-6,49
 Financials - Misc,2026-10-09,-7,46
-Financials - Misc,2026-10-16,-8,45
+Financials - Misc,2026-10-16,-8,46
 Financials - Misc,2026-10-23,-9,43
 Financials - Misc,2026-10-30,-10,40
 Financials - Misc,2026-11-06,-11,47
@@ -16140,23 +16140,23 @@ Financials - NBFC,2026-05-29,6,52
 Financials - NBFC,2026-06-05,-1,47
 Financials - NBFC,2026-06-12,-2,43
 Financials - NBFC,2026-06-19,-3,48
-Financials - NBFC,2026-06-26,-4,49
-Financials - NBFC,2026-07-03,1,51
-Financials - NBFC,2026-07-10,2,55
-Financials - NBFC,2026-07-17,3,52
-Financials - NBFC,2026-07-24,4,55
-Financials - NBFC,2026-07-31,5,60
-Financials - NBFC,2026-08-07,6,59
-Financials - NBFC,2026-08-14,7,59
-Financials - NBFC,2026-08-21,8,56
-Financials - NBFC,2026-08-28,9,58
+Financials - NBFC,2026-06-26,1,50
+Financials - NBFC,2026-07-03,2,51
+Financials - NBFC,2026-07-10,3,55
+Financials - NBFC,2026-07-17,4,52
+Financials - NBFC,2026-07-24,5,55
+Financials - NBFC,2026-07-31,6,60
+Financials - NBFC,2026-08-07,7,59
+Financials - NBFC,2026-08-14,8,58
+Financials - NBFC,2026-08-21,9,56
+Financials - NBFC,2026-08-28,10,58
 Financials - NBFC,2026-09-04,-1,53
 Financials - NBFC,2026-09-11,-2,49
 Financials - NBFC,2026-09-18,-3,47
 Financials - NBFC,2026-09-25,-4,47
 Financials - NBFC,2026-10-02,-5,43
 Financials - NBFC,2026-10-09,-6,41
-Financials - NBFC,2026-10-16,-7,42
+Financials - NBFC,2026-10-16,-7,41
 Financials - NBFC,2026-10-23,-8,36
 Financials - NBFC,2026-10-30,-9,32
 Financials - NBFC,2026-11-06,-10,39
@@ -16283,7 +16283,7 @@ Financials - NBFC Diversified,2026-05-29,8,50
 Financials - NBFC Diversified,2026-06-05,9,50
 Financials - NBFC Diversified,2026-06-12,10,49
 Financials - NBFC Diversified,2026-06-19,11,54
-Financials - NBFC Diversified,2026-06-26,12,53
+Financials - NBFC Diversified,2026-06-26,12,54
 Financials - NBFC Diversified,2026-07-03,13,54
 Financials - NBFC Diversified,2026-07-10,14,55
 Financials - NBFC Diversified,2026-07-17,15,55
@@ -16305,7 +16305,7 @@ Financials - NBFC Diversified,2026-10-30,-7,42
 Financials - NBFC Diversified,2026-11-06,-8,47
 Financials - NBFC Diversified,2026-11-13,1,51
 Financials - NBFC Diversified,2026-11-20,2,50
-Financials - NBFC Diversified,2026-11-27,-1,48
+Financials - NBFC Diversified,2026-11-27,-1,47
 Financials - NBFC Diversified,2026-12-04,-2,46
 Financials - NBFC Diversified,2026-12-11,-3,45
 Financials - NBFC Diversified,2026-12-18,-4,44
@@ -16426,7 +16426,7 @@ Financials - NBFC Housing Fin,2026-05-29,8,51
 Financials - NBFC Housing Fin,2026-06-05,9,50
 Financials - NBFC Housing Fin,2026-06-12,10,51
 Financials - NBFC Housing Fin,2026-06-19,11,55
-Financials - NBFC Housing Fin,2026-06-26,12,56
+Financials - NBFC Housing Fin,2026-06-26,12,57
 Financials - NBFC Housing Fin,2026-07-03,13,58
 Financials - NBFC Housing Fin,2026-07-10,14,59
 Financials - NBFC Housing Fin,2026-07-17,15,58
@@ -16442,7 +16442,7 @@ Financials - NBFC Housing Fin,2026-09-18,-9,42
 Financials - NBFC Housing Fin,2026-09-25,-10,42
 Financials - NBFC Housing Fin,2026-10-02,-11,38
 Financials - NBFC Housing Fin,2026-10-09,-12,38
-Financials - NBFC Housing Fin,2026-10-16,-13,39
+Financials - NBFC Housing Fin,2026-10-16,-13,38
 Financials - NBFC Housing Fin,2026-10-23,-14,34
 Financials - NBFC Housing Fin,2026-10-30,-15,32
 Financials - NBFC Housing Fin,2026-11-06,-16,35
@@ -16452,7 +16452,7 @@ Financials - NBFC Housing Fin,2026-11-27,3,41
 Financials - NBFC Housing Fin,2026-12-04,4,40
 Financials - NBFC Housing Fin,2026-12-11,-1,38
 Financials - NBFC Housing Fin,2026-12-18,-2,36
-Financials - NBFC Housing Fin,2026-12-25,-3,35
+Financials - NBFC Housing Fin,2026-12-25,-3,34
 Financials - NBFC Infra Fin,2024-04-05,-1,54
 Financials - NBFC Infra Fin,2024-04-12,-2,54
 Financials - NBFC Infra Fin,2024-04-19,-3,49
@@ -16582,7 +16582,7 @@ Financials - NBFC Infra Fin,2026-08-28,-10,35
 Financials - NBFC Infra Fin,2026-09-04,-11,33
 Financials - NBFC Infra Fin,2026-09-11,-12,33
 Financials - NBFC Infra Fin,2026-09-18,-13,32
-Financials - NBFC Infra Fin,2026-09-25,-14,31
+Financials - NBFC Infra Fin,2026-09-25,-14,32
 Financials - NBFC Infra Fin,2026-10-02,-15,32
 Financials - NBFC Infra Fin,2026-10-09,-16,30
 Financials - NBFC Infra Fin,2026-10-16,-17,33
@@ -16712,7 +16712,7 @@ Financials - NBFC MFI,2026-05-29,8,58
 Financials - NBFC MFI,2026-06-05,9,56
 Financials - NBFC MFI,2026-06-12,-1,54
 Financials - NBFC MFI,2026-06-19,1,59
-Financials - NBFC MFI,2026-06-26,2,59
+Financials - NBFC MFI,2026-06-26,2,60
 Financials - NBFC MFI,2026-07-03,3,62
 Financials - NBFC MFI,2026-07-10,4,65
 Financials - NBFC MFI,2026-07-17,5,65
@@ -16728,7 +16728,7 @@ Financials - NBFC MFI,2026-09-18,-7,45
 Financials - NBFC MFI,2026-09-25,-8,47
 Financials - NBFC MFI,2026-10-02,-9,43
 Financials - NBFC MFI,2026-10-09,-10,42
-Financials - NBFC MFI,2026-10-16,-11,41
+Financials - NBFC MFI,2026-10-16,-11,40
 Financials - NBFC MFI,2026-10-23,-12,36
 Financials - NBFC MFI,2026-10-30,-13,33
 Financials - NBFC MFI,2026-11-06,-14,37
@@ -16855,9 +16855,9 @@ Financials - NBFC Vehl Fin,2026-05-29,4,42
 Financials - NBFC Vehl Fin,2026-06-05,5,42
 Financials - NBFC Vehl Fin,2026-06-12,6,44
 Financials - NBFC Vehl Fin,2026-06-19,7,52
-Financials - NBFC Vehl Fin,2026-06-26,8,53
+Financials - NBFC Vehl Fin,2026-06-26,8,55
 Financials - NBFC Vehl Fin,2026-07-03,9,56
-Financials - NBFC Vehl Fin,2026-07-10,10,57
+Financials - NBFC Vehl Fin,2026-07-10,10,58
 Financials - NBFC Vehl Fin,2026-07-17,11,56
 Financials - NBFC Vehl Fin,2026-07-24,12,55
 Financials - NBFC Vehl Fin,2026-07-31,13,57
@@ -16998,7 +16998,7 @@ Financials - PSU Bank,2026-05-29,-5,46
 Financials - PSU Bank,2026-06-05,-6,45
 Financials - PSU Bank,2026-06-12,1,47
 Financials - PSU Bank,2026-06-19,2,53
-Financials - PSU Bank,2026-06-26,3,50
+Financials - PSU Bank,2026-06-26,3,51
 Financials - PSU Bank,2026-07-03,4,49
 Financials - PSU Bank,2026-07-10,-1,47
 Financials - PSU Bank,2026-07-17,-2,47
@@ -17141,7 +17141,7 @@ Financials - Private Bank,2026-05-29,8,59
 Financials - Private Bank,2026-06-05,9,59
 Financials - Private Bank,2026-06-12,10,60
 Financials - Private Bank,2026-06-19,11,68
-Financials - Private Bank,2026-06-26,12,64
+Financials - Private Bank,2026-06-26,12,65
 Financials - Private Bank,2026-07-03,13,65
 Financials - Private Bank,2026-07-10,14,65
 Financials - Private Bank,2026-07-17,15,65
@@ -17284,12 +17284,12 @@ Financials - Pvt Bank Lrg,2026-05-29,7,46
 Financials - Pvt Bank Lrg,2026-06-05,8,43
 Financials - Pvt Bank Lrg,2026-06-12,9,50
 Financials - Pvt Bank Lrg,2026-06-19,10,53
-Financials - Pvt Bank Lrg,2026-06-26,11,53
+Financials - Pvt Bank Lrg,2026-06-26,11,55
 Financials - Pvt Bank Lrg,2026-07-03,12,55
 Financials - Pvt Bank Lrg,2026-07-10,13,55
 Financials - Pvt Bank Lrg,2026-07-17,14,55
 Financials - Pvt Bank Lrg,2026-07-24,15,52
-Financials - Pvt Bank Lrg,2026-07-31,-1,50
+Financials - Pvt Bank Lrg,2026-07-31,-1,51
 Financials - Pvt Bank Lrg,2026-08-07,1,52
 Financials - Pvt Bank Lrg,2026-08-14,-1,50
 Financials - Pvt Bank Lrg,2026-08-21,-2,50
@@ -17299,10 +17299,10 @@ Financials - Pvt Bank Lrg,2026-09-11,-1,50
 Financials - Pvt Bank Lrg,2026-09-18,-2,48
 Financials - Pvt Bank Lrg,2026-09-25,-3,46
 Financials - Pvt Bank Lrg,2026-10-02,-4,43
-Financials - Pvt Bank Lrg,2026-10-09,-5,46
-Financials - Pvt Bank Lrg,2026-10-16,-6,49
+Financials - Pvt Bank Lrg,2026-10-09,-5,45
+Financials - Pvt Bank Lrg,2026-10-16,-6,48
 Financials - Pvt Bank Lrg,2026-10-23,-7,47
-Financials - Pvt Bank Lrg,2026-10-30,-8,46
+Financials - Pvt Bank Lrg,2026-10-30,-8,45
 Financials - Pvt Bank Lrg,2026-11-06,1,55
 Financials - Pvt Bank Lrg,2026-11-13,2,63
 Financials - Pvt Bank Lrg,2026-11-20,3,67
@@ -17437,7 +17437,7 @@ Financials - Pvt Bank Mid & Sml,2026-08-07,17,63
 Financials - Pvt Bank Mid & Sml,2026-08-14,-1,62
 Financials - Pvt Bank Mid & Sml,2026-08-21,-2,62
 Financials - Pvt Bank Mid & Sml,2026-08-28,1,64
-Financials - Pvt Bank Mid & Sml,2026-09-04,2,65
+Financials - Pvt Bank Mid & Sml,2026-09-04,2,64
 Financials - Pvt Bank Mid & Sml,2026-09-11,3,64
 Financials - Pvt Bank Mid & Sml,2026-09-18,-1,60
 Financials - Pvt Bank Mid & Sml,2026-09-25,-2,60
@@ -17713,7 +17713,7 @@ Healthcare - Animal Health,2026-05-29,7,55
 Healthcare - Animal Health,2026-06-05,8,54
 Healthcare - Animal Health,2026-06-12,9,55
 Healthcare - Animal Health,2026-06-19,10,56
-Healthcare - Animal Health,2026-06-26,11,57
+Healthcare - Animal Health,2026-06-26,11,58
 Healthcare - Animal Health,2026-07-03,12,57
 Healthcare - Animal Health,2026-07-10,13,56
 Healthcare - Animal Health,2026-07-17,14,56
@@ -17721,10 +17721,10 @@ Healthcare - Animal Health,2026-07-24,15,59
 Healthcare - Animal Health,2026-07-31,16,62
 Healthcare - Animal Health,2026-08-07,17,62
 Healthcare - Animal Health,2026-08-14,18,62
-Healthcare - Animal Health,2026-08-21,19,61
+Healthcare - Animal Health,2026-08-21,19,60
 Healthcare - Animal Health,2026-08-28,-1,57
-Healthcare - Animal Health,2026-09-04,-2,55
-Healthcare - Animal Health,2026-09-11,-3,55
+Healthcare - Animal Health,2026-09-04,-2,54
+Healthcare - Animal Health,2026-09-11,-3,54
 Healthcare - Animal Health,2026-09-18,-4,50
 Healthcare - Animal Health,2026-09-25,-5,51
 Healthcare - Animal Health,2026-10-02,-6,49
@@ -17856,14 +17856,14 @@ Healthcare - Biotech,2026-05-29,8,66
 Healthcare - Biotech,2026-06-05,9,63
 Healthcare - Biotech,2026-06-12,10,64
 Healthcare - Biotech,2026-06-19,11,65
-Healthcare - Biotech,2026-06-26,12,64
+Healthcare - Biotech,2026-06-26,12,63
 Healthcare - Biotech,2026-07-03,13,65
-Healthcare - Biotech,2026-07-10,14,66
+Healthcare - Biotech,2026-07-10,14,65
 Healthcare - Biotech,2026-07-17,15,65
 Healthcare - Biotech,2026-07-24,-1,58
 Healthcare - Biotech,2026-07-31,-2,53
 Healthcare - Biotech,2026-08-07,-3,52
-Healthcare - Biotech,2026-08-14,-4,50
+Healthcare - Biotech,2026-08-14,-4,51
 Healthcare - Biotech,2026-08-21,-5,51
 Healthcare - Biotech,2026-08-28,-6,52
 Healthcare - Biotech,2026-09-04,-7,49
@@ -18004,7 +18004,7 @@ Healthcare - Diagnostics,2026-07-03,13,59
 Healthcare - Diagnostics,2026-07-10,14,59
 Healthcare - Diagnostics,2026-07-17,-1,58
 Healthcare - Diagnostics,2026-07-24,-2,57
-Healthcare - Diagnostics,2026-07-31,1,60
+Healthcare - Diagnostics,2026-07-31,1,59
 Healthcare - Diagnostics,2026-08-07,2,61
 Healthcare - Diagnostics,2026-08-14,3,64
 Healthcare - Diagnostics,2026-08-21,4,64
@@ -18438,7 +18438,7 @@ Healthcare - Med Devices,2026-08-07,18,65
 Healthcare - Med Devices,2026-08-14,19,65
 Healthcare - Med Devices,2026-08-21,20,64
 Healthcare - Med Devices,2026-08-28,21,62
-Healthcare - Med Devices,2026-09-04,22,63
+Healthcare - Med Devices,2026-09-04,22,62
 Healthcare - Med Devices,2026-09-11,-1,61
 Healthcare - Med Devices,2026-09-18,-2,58
 Healthcare - Med Devices,2026-09-25,-3,58
@@ -18593,7 +18593,7 @@ Healthcare - Pharma,2026-10-30,-9,39
 Healthcare - Pharma,2026-11-06,-10,33
 Healthcare - Pharma,2026-11-13,-11,35
 Healthcare - Pharma,2026-11-20,-12,34
-Healthcare - Pharma,2026-11-27,-13,33
+Healthcare - Pharma,2026-11-27,-13,32
 Healthcare - Pharma,2026-12-04,-14,34
 Healthcare - Pharma,2026-12-11,-15,34
 Healthcare - Pharma,2026-12-18,-16,33
@@ -19002,7 +19002,7 @@ Healthcare - Pharma Dom Fmtn,2026-06-12,10,59
 Healthcare - Pharma Dom Fmtn,2026-06-19,11,59
 Healthcare - Pharma Dom Fmtn,2026-06-26,12,62
 Healthcare - Pharma Dom Fmtn,2026-07-03,13,63
-Healthcare - Pharma Dom Fmtn,2026-07-10,14,64
+Healthcare - Pharma Dom Fmtn,2026-07-10,14,63
 Healthcare - Pharma Dom Fmtn,2026-07-17,15,63
 Healthcare - Pharma Dom Fmtn,2026-07-24,16,60
 Healthcare - Pharma Dom Fmtn,2026-07-31,-1,59
@@ -19011,7 +19011,7 @@ Healthcare - Pharma Dom Fmtn,2026-08-14,-3,59
 Healthcare - Pharma Dom Fmtn,2026-08-21,-4,58
 Healthcare - Pharma Dom Fmtn,2026-08-28,-5,59
 Healthcare - Pharma Dom Fmtn,2026-09-04,-6,60
-Healthcare - Pharma Dom Fmtn,2026-09-11,1,62
+Healthcare - Pharma Dom Fmtn,2026-09-11,1,61
 Healthcare - Pharma Dom Fmtn,2026-09-18,-1,60
 Healthcare - Pharma Dom Fmtn,2026-09-25,1,61
 Healthcare - Pharma Dom Fmtn,2026-10-02,2,60
@@ -19143,7 +19143,7 @@ Healthcare - Pharma MNC,2026-05-29,8,46
 Healthcare - Pharma MNC,2026-06-05,9,45
 Healthcare - Pharma MNC,2026-06-12,10,44
 Healthcare - Pharma MNC,2026-06-19,11,48
-Healthcare - Pharma MNC,2026-06-26,12,48
+Healthcare - Pharma MNC,2026-06-26,12,47
 Healthcare - Pharma MNC,2026-07-03,13,48
 Healthcare - Pharma MNC,2026-07-10,14,51
 Healthcare - Pharma MNC,2026-07-17,15,52
@@ -19286,8 +19286,8 @@ Healthcare - Pharma Pkg,2026-05-29,8,44
 Healthcare - Pharma Pkg,2026-06-05,9,46
 Healthcare - Pharma Pkg,2026-06-12,10,44
 Healthcare - Pharma Pkg,2026-06-19,11,51
-Healthcare - Pharma Pkg,2026-06-26,12,53
-Healthcare - Pharma Pkg,2026-07-03,13,50
+Healthcare - Pharma Pkg,2026-06-26,12,52
+Healthcare - Pharma Pkg,2026-07-03,13,49
 Healthcare - Pharma Pkg,2026-07-10,14,48
 Healthcare - Pharma Pkg,2026-07-17,15,49
 Healthcare - Pharma Pkg,2026-07-24,16,52
@@ -19430,7 +19430,7 @@ Healthcare - Pharma US Gen,2026-06-05,9,60
 Healthcare - Pharma US Gen,2026-06-12,10,64
 Healthcare - Pharma US Gen,2026-06-19,11,64
 Healthcare - Pharma US Gen,2026-06-26,12,66
-Healthcare - Pharma US Gen,2026-07-03,13,67
+Healthcare - Pharma US Gen,2026-07-03,13,68
 Healthcare - Pharma US Gen,2026-07-10,14,69
 Healthcare - Pharma US Gen,2026-07-17,15,68
 Healthcare - Pharma US Gen,2026-07-24,-1,64
@@ -19470,11 +19470,11 @@ Heavy Electrical Equipment,2026-05-29,-11,78
 Heavy Electrical Equipment,2026-06-05,-12,79
 Heavy Electrical Equipment,2026-06-12,-13,76
 Heavy Electrical Equipment,2026-06-19,-14,77
-Heavy Electrical Equipment,2026-06-26,-15,77
+Heavy Electrical Equipment,2026-06-26,-15,76
 Heavy Electrical Equipment,2026-07-03,-16,76
 Heavy Electrical Equipment,2026-07-10,-17,75
 Heavy Electrical Equipment,2026-07-17,-18,75
-Heavy Electrical Equipment,2026-07-24,-19,73
+Heavy Electrical Equipment,2026-07-24,-19,74
 Heavy Electrical Equipment,2026-07-31,-20,66
 Heavy Electrical Equipment,2026-08-07,-21,67
 Heavy Electrical Equipment,2026-08-14,-22,65
@@ -19613,7 +19613,7 @@ Human Resources,2026-05-29,8,48
 Human Resources,2026-06-05,9,52
 Human Resources,2026-06-12,10,50
 Human Resources,2026-06-19,11,58
-Human Resources,2026-06-26,12,53
+Human Resources,2026-06-26,12,52
 Human Resources,2026-07-03,13,56
 Human Resources,2026-07-10,14,55
 Human Resources,2026-07-17,-1,51
@@ -19621,24 +19621,24 @@ Human Resources,2026-07-24,-2,47
 Human Resources,2026-07-31,-3,46
 Human Resources,2026-08-07,-4,45
 Human Resources,2026-08-14,-5,42
-Human Resources,2026-08-21,-6,40
-Human Resources,2026-08-28,-7,38
-Human Resources,2026-09-04,-8,39
-Human Resources,2026-09-11,-9,39
+Human Resources,2026-08-21,-6,41
+Human Resources,2026-08-28,-7,39
+Human Resources,2026-09-04,-8,40
+Human Resources,2026-09-11,-9,40
 Human Resources,2026-09-18,-10,38
-Human Resources,2026-09-25,-11,37
+Human Resources,2026-09-25,-11,38
 Human Resources,2026-10-02,-12,36
-Human Resources,2026-10-09,-13,34
+Human Resources,2026-10-09,-13,35
 Human Resources,2026-10-16,-14,34
 Human Resources,2026-10-23,-15,32
 Human Resources,2026-10-30,-16,31
 Human Resources,2026-11-06,-17,30
 Human Resources,2026-11-13,1,43
 Human Resources,2026-11-20,2,41
-Human Resources,2026-11-27,3,38
+Human Resources,2026-11-27,3,39
 Human Resources,2026-12-04,4,38
 Human Resources,2026-12-11,-1,33
-Human Resources,2026-12-18,-2,30
+Human Resources,2026-12-18,-2,31
 Human Resources,2026-12-25,1,35
 IT - BPM,2024-04-05,-1,39
 IT - BPM,2024-04-12,1,43
@@ -19758,7 +19758,7 @@ IT - BPM,2026-06-12,10,46
 IT - BPM,2026-06-19,11,47
 IT - BPM,2026-06-26,12,47
 IT - BPM,2026-07-03,13,49
-IT - BPM,2026-07-10,14,51
+IT - BPM,2026-07-10,14,52
 IT - BPM,2026-07-17,15,54
 IT - BPM,2026-07-24,16,54
 IT - BPM,2026-07-31,17,56
@@ -19766,7 +19766,7 @@ IT - BPM,2026-08-07,18,58
 IT - BPM,2026-08-14,19,57
 IT - BPM,2026-08-21,20,56
 IT - BPM,2026-08-28,21,56
-IT - BPM,2026-09-04,22,55
+IT - BPM,2026-09-04,22,56
 IT - BPM,2026-09-11,-1,54
 IT - BPM,2026-09-18,-2,53
 IT - BPM,2026-09-25,-3,54
@@ -19908,7 +19908,7 @@ IT - ER&D,2026-07-31,1,46
 IT - ER&D,2026-08-07,2,46
 IT - ER&D,2026-08-14,3,46
 IT - ER&D,2026-08-21,4,46
-IT - ER&D,2026-08-28,5,48
+IT - ER&D,2026-08-28,5,47
 IT - ER&D,2026-09-04,6,48
 IT - ER&D,2026-09-11,7,46
 IT - ER&D,2026-09-18,-1,45
@@ -20188,14 +20188,14 @@ IT - Hardware & Data Ctr,2026-06-19,11,67
 IT - Hardware & Data Ctr,2026-06-26,12,68
 IT - Hardware & Data Ctr,2026-07-03,13,65
 IT - Hardware & Data Ctr,2026-07-10,14,64
-IT - Hardware & Data Ctr,2026-07-17,-1,60
+IT - Hardware & Data Ctr,2026-07-17,-1,61
 IT - Hardware & Data Ctr,2026-07-24,-2,59
 IT - Hardware & Data Ctr,2026-07-31,-3,60
 IT - Hardware & Data Ctr,2026-08-07,-4,62
 IT - Hardware & Data Ctr,2026-08-14,-5,62
-IT - Hardware & Data Ctr,2026-08-21,1,63
+IT - Hardware & Data Ctr,2026-08-21,1,64
 IT - Hardware & Data Ctr,2026-08-28,-1,62
-IT - Hardware & Data Ctr,2026-09-04,-2,60
+IT - Hardware & Data Ctr,2026-09-04,-2,61
 IT - Hardware & Data Ctr,2026-09-11,-3,59
 IT - Hardware & Data Ctr,2026-09-18,-4,56
 IT - Hardware & Data Ctr,2026-09-25,-5,55
@@ -20614,12 +20614,12 @@ IT - Services Lrg,2026-05-29,2,36
 IT - Services Lrg,2026-06-05,3,35
 IT - Services Lrg,2026-06-12,-1,31
 IT - Services Lrg,2026-06-19,-2,32
-IT - Services Lrg,2026-06-26,-3,30
+IT - Services Lrg,2026-06-26,-3,31
 IT - Services Lrg,2026-07-03,-4,30
 IT - Services Lrg,2026-07-10,1,33
-IT - Services Lrg,2026-07-17,2,39
+IT - Services Lrg,2026-07-17,2,38
 IT - Services Lrg,2026-07-24,3,41
-IT - Services Lrg,2026-07-31,4,48
+IT - Services Lrg,2026-07-31,4,47
 IT - Services Lrg,2026-08-07,5,52
 IT - Services Lrg,2026-08-14,6,52
 IT - Services Lrg,2026-08-21,7,49
@@ -20757,7 +20757,7 @@ IT - Services Mid & Sml,2026-05-29,8,50
 IT - Services Mid & Sml,2026-06-05,9,49
 IT - Services Mid & Sml,2026-06-12,10,47
 IT - Services Mid & Sml,2026-06-19,11,50
-IT - Services Mid & Sml,2026-06-26,12,49
+IT - Services Mid & Sml,2026-06-26,12,50
 IT - Services Mid & Sml,2026-07-03,13,50
 IT - Services Mid & Sml,2026-07-10,14,50
 IT - Services Mid & Sml,2026-07-17,15,50
@@ -20766,17 +20766,17 @@ IT - Services Mid & Sml,2026-07-31,1,50
 IT - Services Mid & Sml,2026-08-07,2,51
 IT - Services Mid & Sml,2026-08-14,3,51
 IT - Services Mid & Sml,2026-08-21,4,50
-IT - Services Mid & Sml,2026-08-28,5,50
-IT - Services Mid & Sml,2026-09-04,-1,49
-IT - Services Mid & Sml,2026-09-11,-2,46
-IT - Services Mid & Sml,2026-09-18,-3,45
-IT - Services Mid & Sml,2026-09-25,-4,45
-IT - Services Mid & Sml,2026-10-02,-5,45
-IT - Services Mid & Sml,2026-10-09,-6,45
-IT - Services Mid & Sml,2026-10-16,-7,47
-IT - Services Mid & Sml,2026-10-23,-8,46
-IT - Services Mid & Sml,2026-10-30,-9,43
-IT - Services Mid & Sml,2026-11-06,-10,46
+IT - Services Mid & Sml,2026-08-28,-1,50
+IT - Services Mid & Sml,2026-09-04,-2,49
+IT - Services Mid & Sml,2026-09-11,-3,46
+IT - Services Mid & Sml,2026-09-18,-4,45
+IT - Services Mid & Sml,2026-09-25,-5,45
+IT - Services Mid & Sml,2026-10-02,-6,45
+IT - Services Mid & Sml,2026-10-09,-7,45
+IT - Services Mid & Sml,2026-10-16,-8,47
+IT - Services Mid & Sml,2026-10-23,-9,46
+IT - Services Mid & Sml,2026-10-30,-10,43
+IT - Services Mid & Sml,2026-11-06,-11,46
 IT - Services Mid & Sml,2026-11-13,1,48
 IT - Services Mid & Sml,2026-11-20,2,46
 IT - Services Mid & Sml,2026-11-27,-1,45
@@ -21048,14 +21048,14 @@ IT - Software/Consulting,2026-07-03,13,50
 IT - Software/Consulting,2026-07-10,14,52
 IT - Software/Consulting,2026-07-17,15,53
 IT - Software/Consulting,2026-07-24,16,50
-IT - Software/Consulting,2026-07-31,-1,48
+IT - Software/Consulting,2026-07-31,-1,47
 IT - Software/Consulting,2026-08-07,-2,48
 IT - Software/Consulting,2026-08-14,-3,47
 IT - Software/Consulting,2026-08-21,-4,47
 IT - Software/Consulting,2026-08-28,1,50
 IT - Software/Consulting,2026-09-04,2,53
 IT - Software/Consulting,2026-09-11,3,52
-IT - Software/Consulting,2026-09-18,-1,49
+IT - Software/Consulting,2026-09-18,-1,48
 IT - Software/Consulting,2026-09-25,-2,48
 IT - Software/Consulting,2026-10-02,-3,47
 IT - Software/Consulting,2026-10-09,-4,47
@@ -21191,10 +21191,10 @@ Index,2026-07-03,-4,56
 Index,2026-07-10,-5,55
 Index,2026-07-17,-6,54
 Index,2026-07-24,-7,54
-Index,2026-07-31,1,51
+Index,2026-07-31,1,52
 Index,2026-08-07,2,59
 Index,2026-08-14,3,56
-Index,2026-08-21,4,60
+Index,2026-08-21,4,59
 Index,2026-08-28,5,58
 Index,2026-09-04,-1,54
 Index,2026-09-11,-2,52
@@ -21609,24 +21609,24 @@ Infra - Ceramics,2026-05-29,-10,33
 Infra - Ceramics,2026-06-05,-11,30
 Infra - Ceramics,2026-06-12,-12,28
 Infra - Ceramics,2026-06-19,-13,32
-Infra - Ceramics,2026-06-26,-14,30
-Infra - Ceramics,2026-07-03,-15,30
-Infra - Ceramics,2026-07-10,-16,30
-Infra - Ceramics,2026-07-17,-17,30
+Infra - Ceramics,2026-06-26,-14,29
+Infra - Ceramics,2026-07-03,-15,31
+Infra - Ceramics,2026-07-10,-16,31
+Infra - Ceramics,2026-07-17,-17,31
 Infra - Ceramics,2026-07-24,1,34
 Infra - Ceramics,2026-07-31,2,32
-Infra - Ceramics,2026-08-07,3,31
-Infra - Ceramics,2026-08-14,-1,30
+Infra - Ceramics,2026-08-07,3,32
+Infra - Ceramics,2026-08-14,-1,31
 Infra - Ceramics,2026-08-21,-2,30
-Infra - Ceramics,2026-08-28,-3,29
-Infra - Ceramics,2026-09-04,-4,29
-Infra - Ceramics,2026-09-11,-5,28
-Infra - Ceramics,2026-09-18,-6,28
-Infra - Ceramics,2026-09-25,-7,26
+Infra - Ceramics,2026-08-28,-3,30
+Infra - Ceramics,2026-09-04,-4,30
+Infra - Ceramics,2026-09-11,-5,29
+Infra - Ceramics,2026-09-18,-6,29
+Infra - Ceramics,2026-09-25,-7,27
 Infra - Ceramics,2026-10-02,-8,24
-Infra - Ceramics,2026-10-09,-9,21
-Infra - Ceramics,2026-10-16,-10,21
-Infra - Ceramics,2026-10-23,-11,23
+Infra - Ceramics,2026-10-09,-9,22
+Infra - Ceramics,2026-10-16,-10,22
+Infra - Ceramics,2026-10-23,-11,24
 Infra - Ceramics,2026-10-30,-12,23
 Infra - Ceramics,2026-11-06,1,29
 Infra - Ceramics,2026-11-13,2,32
@@ -21761,7 +21761,7 @@ Infra - Civil & Roads,2026-07-31,-3,47
 Infra - Civil & Roads,2026-08-07,-4,49
 Infra - Civil & Roads,2026-08-14,-5,49
 Infra - Civil & Roads,2026-08-21,-6,47
-Infra - Civil & Roads,2026-08-28,-7,48
+Infra - Civil & Roads,2026-08-28,-7,47
 Infra - Civil & Roads,2026-09-04,-8,48
 Infra - Civil & Roads,2026-09-11,-9,46
 Infra - Civil & Roads,2026-09-18,-10,44
@@ -21895,26 +21895,26 @@ Infra - Construction,2026-05-29,8,47
 Infra - Construction,2026-06-05,9,47
 Infra - Construction,2026-06-12,-1,44
 Infra - Construction,2026-06-19,1,46
-Infra - Construction,2026-06-26,-1,47
-Infra - Construction,2026-07-03,-2,45
-Infra - Construction,2026-07-10,-3,43
-Infra - Construction,2026-07-17,-4,42
-Infra - Construction,2026-07-24,-5,40
-Infra - Construction,2026-07-31,-6,40
-Infra - Construction,2026-08-07,-7,41
-Infra - Construction,2026-08-14,-8,39
-Infra - Construction,2026-08-21,-9,38
-Infra - Construction,2026-08-28,-10,38
-Infra - Construction,2026-09-04,-11,37
-Infra - Construction,2026-09-11,-12,37
-Infra - Construction,2026-09-18,-13,36
-Infra - Construction,2026-09-25,-14,36
-Infra - Construction,2026-10-02,-15,36
-Infra - Construction,2026-10-09,-16,34
-Infra - Construction,2026-10-16,-17,34
-Infra - Construction,2026-10-23,-18,31
-Infra - Construction,2026-10-30,-19,30
-Infra - Construction,2026-11-06,-20,34
+Infra - Construction,2026-06-26,2,47
+Infra - Construction,2026-07-03,-1,45
+Infra - Construction,2026-07-10,-2,43
+Infra - Construction,2026-07-17,-3,42
+Infra - Construction,2026-07-24,-4,40
+Infra - Construction,2026-07-31,-5,40
+Infra - Construction,2026-08-07,-6,41
+Infra - Construction,2026-08-14,-7,39
+Infra - Construction,2026-08-21,-8,38
+Infra - Construction,2026-08-28,-9,38
+Infra - Construction,2026-09-04,-10,37
+Infra - Construction,2026-09-11,-11,38
+Infra - Construction,2026-09-18,-12,36
+Infra - Construction,2026-09-25,-13,37
+Infra - Construction,2026-10-02,-14,36
+Infra - Construction,2026-10-09,-15,34
+Infra - Construction,2026-10-16,-16,35
+Infra - Construction,2026-10-23,-17,31
+Infra - Construction,2026-10-30,-18,30
+Infra - Construction,2026-11-06,-19,34
 Infra - Construction,2026-11-13,1,40
 Infra - Construction,2026-11-20,2,39
 Infra - Construction,2026-11-27,3,39
@@ -22183,7 +22183,7 @@ Infra - EPC Power T&D,2026-06-12,-1,47
 Infra - EPC Power T&D,2026-06-19,1,52
 Infra - EPC Power T&D,2026-06-26,2,52
 Infra - EPC Power T&D,2026-07-03,3,51
-Infra - EPC Power T&D,2026-07-10,-1,49
+Infra - EPC Power T&D,2026-07-10,-1,50
 Infra - EPC Power T&D,2026-07-17,-2,48
 Infra - EPC Power T&D,2026-07-24,-3,45
 Infra - EPC Power T&D,2026-07-31,-4,45
@@ -22328,17 +22328,17 @@ Infra - Engg Consultancy,2026-06-26,-3,47
 Infra - Engg Consultancy,2026-07-03,-4,46
 Infra - Engg Consultancy,2026-07-10,-5,45
 Infra - Engg Consultancy,2026-07-17,-6,44
-Infra - Engg Consultancy,2026-07-24,-7,42
+Infra - Engg Consultancy,2026-07-24,-7,41
 Infra - Engg Consultancy,2026-07-31,-8,41
 Infra - Engg Consultancy,2026-08-07,-9,44
 Infra - Engg Consultancy,2026-08-14,1,46
 Infra - Engg Consultancy,2026-08-21,2,45
 Infra - Engg Consultancy,2026-08-28,3,45
-Infra - Engg Consultancy,2026-09-04,4,46
+Infra - Engg Consultancy,2026-09-04,4,45
 Infra - Engg Consultancy,2026-09-11,5,46
 Infra - Engg Consultancy,2026-09-18,-1,44
 Infra - Engg Consultancy,2026-09-25,-2,46
-Infra - Engg Consultancy,2026-10-02,-3,46
+Infra - Engg Consultancy,2026-10-02,-3,45
 Infra - Engg Consultancy,2026-10-09,-4,43
 Infra - Engg Consultancy,2026-10-16,-5,43
 Infra - Engg Consultancy,2026-10-23,-6,40
@@ -22612,7 +22612,7 @@ Infra - Water & Env,2026-06-19,1,52
 Infra - Water & Env,2026-06-26,2,62
 Infra - Water & Env,2026-07-03,3,61
 Infra - Water & Env,2026-07-10,4,58
-Infra - Water & Env,2026-07-17,5,58
+Infra - Water & Env,2026-07-17,5,59
 Infra - Water & Env,2026-07-24,6,56
 Infra - Water & Env,2026-07-31,7,54
 Infra - Water & Env,2026-08-07,8,53
@@ -22651,7 +22651,7 @@ Iron & Steel Products,2026-05-29,1,70
 Iron & Steel Products,2026-06-05,2,71
 Iron & Steel Products,2026-06-12,3,72
 Iron & Steel Products,2026-06-19,-1,61
-Iron & Steel Products,2026-06-26,-2,52
+Iron & Steel Products,2026-06-26,-2,53
 Iron & Steel Products,2026-07-03,-3,51
 Iron & Steel Products,2026-07-10,-4,52
 Iron & Steel Products,2026-07-17,-5,58
@@ -22793,7 +22793,7 @@ Leisure - Misc,2026-05-29,8,44
 Leisure - Misc,2026-06-05,9,41
 Leisure - Misc,2026-06-12,10,39
 Leisure - Misc,2026-06-19,11,43
-Leisure - Misc,2026-06-26,12,43
+Leisure - Misc,2026-06-26,12,42
 Leisure - Misc,2026-07-03,-1,40
 Leisure - Misc,2026-07-10,-2,40
 Leisure - Misc,2026-07-17,1,42
@@ -22936,25 +22936,25 @@ Logistics - Airlines,2026-05-29,8,43
 Logistics - Airlines,2026-06-05,9,40
 Logistics - Airlines,2026-06-12,10,43
 Logistics - Airlines,2026-06-19,11,49
-Logistics - Airlines,2026-06-26,12,51
+Logistics - Airlines,2026-06-26,12,53
 Logistics - Airlines,2026-07-03,13,53
-Logistics - Airlines,2026-07-10,14,52
+Logistics - Airlines,2026-07-10,14,51
 Logistics - Airlines,2026-07-17,15,50
 Logistics - Airlines,2026-07-24,16,48
 Logistics - Airlines,2026-07-31,17,49
-Logistics - Airlines,2026-08-07,18,52
-Logistics - Airlines,2026-08-14,19,49
-Logistics - Airlines,2026-08-21,-1,45
-Logistics - Airlines,2026-08-28,-2,44
-Logistics - Airlines,2026-09-04,-3,44
-Logistics - Airlines,2026-09-11,-4,42
-Logistics - Airlines,2026-09-18,-5,40
-Logistics - Airlines,2026-09-25,-6,41
-Logistics - Airlines,2026-10-02,-7,40
-Logistics - Airlines,2026-10-09,-8,40
-Logistics - Airlines,2026-10-16,-9,38
-Logistics - Airlines,2026-10-23,-10,35
-Logistics - Airlines,2026-10-30,-11,36
+Logistics - Airlines,2026-08-07,18,51
+Logistics - Airlines,2026-08-14,-1,49
+Logistics - Airlines,2026-08-21,-2,45
+Logistics - Airlines,2026-08-28,-3,44
+Logistics - Airlines,2026-09-04,-4,44
+Logistics - Airlines,2026-09-11,-5,42
+Logistics - Airlines,2026-09-18,-6,40
+Logistics - Airlines,2026-09-25,-7,41
+Logistics - Airlines,2026-10-02,-8,40
+Logistics - Airlines,2026-10-09,-9,40
+Logistics - Airlines,2026-10-16,-10,38
+Logistics - Airlines,2026-10-23,-11,35
+Logistics - Airlines,2026-10-30,-12,36
 Logistics - Airlines,2026-11-06,1,49
 Logistics - Airlines,2026-11-13,2,55
 Logistics - Airlines,2026-11-20,3,57
@@ -23079,8 +23079,8 @@ Logistics - Express,2026-05-29,-2,43
 Logistics - Express,2026-06-05,-3,42
 Logistics - Express,2026-06-12,-4,44
 Logistics - Express,2026-06-19,1,49
-Logistics - Express,2026-06-26,2,51
-Logistics - Express,2026-07-03,3,49
+Logistics - Express,2026-06-26,2,52
+Logistics - Express,2026-07-03,3,50
 Logistics - Express,2026-07-10,4,52
 Logistics - Express,2026-07-17,5,60
 Logistics - Express,2026-07-24,-1,56
@@ -23101,10 +23101,10 @@ Logistics - Express,2026-10-30,-10,43
 Logistics - Express,2026-11-06,-11,48
 Logistics - Express,2026-11-13,1,51
 Logistics - Express,2026-11-20,2,51
-Logistics - Express,2026-11-27,3,49
+Logistics - Express,2026-11-27,3,50
 Logistics - Express,2026-12-04,4,49
 Logistics - Express,2026-12-11,5,50
-Logistics - Express,2026-12-18,6,50
+Logistics - Express,2026-12-18,6,51
 Logistics - Express,2026-12-25,-1,48
 Logistics - Freight & 3PL,2024-04-05,-1,41
 Logistics - Freight & 3PL,2024-04-12,1,46
@@ -23222,8 +23222,8 @@ Logistics - Freight & 3PL,2026-05-29,8,46
 Logistics - Freight & 3PL,2026-06-05,9,47
 Logistics - Freight & 3PL,2026-06-12,10,49
 Logistics - Freight & 3PL,2026-06-19,11,52
-Logistics - Freight & 3PL,2026-06-26,12,51
-Logistics - Freight & 3PL,2026-07-03,13,53
+Logistics - Freight & 3PL,2026-06-26,12,52
+Logistics - Freight & 3PL,2026-07-03,13,52
 Logistics - Freight & 3PL,2026-07-10,14,52
 Logistics - Freight & 3PL,2026-07-17,15,51
 Logistics - Freight & 3PL,2026-07-24,16,51
@@ -23366,7 +23366,7 @@ Logistics - Ports,2026-06-05,8,57
 Logistics - Ports,2026-06-12,9,55
 Logistics - Ports,2026-06-19,10,58
 Logistics - Ports,2026-06-26,11,59
-Logistics - Ports,2026-07-03,12,58
+Logistics - Ports,2026-07-03,12,57
 Logistics - Ports,2026-07-10,13,57
 Logistics - Ports,2026-07-17,-1,56
 Logistics - Ports,2026-07-24,-2,53
@@ -23374,14 +23374,14 @@ Logistics - Ports,2026-07-31,-3,51
 Logistics - Ports,2026-08-07,-4,53
 Logistics - Ports,2026-08-14,-5,55
 Logistics - Ports,2026-08-21,1,56
-Logistics - Ports,2026-08-28,2,59
+Logistics - Ports,2026-08-28,2,58
 Logistics - Ports,2026-09-04,3,57
-Logistics - Ports,2026-09-11,4,56
+Logistics - Ports,2026-09-11,4,55
 Logistics - Ports,2026-09-18,-1,55
 Logistics - Ports,2026-09-25,1,57
-Logistics - Ports,2026-10-02,-1,55
+Logistics - Ports,2026-10-02,-1,54
 Logistics - Ports,2026-10-09,-2,54
-Logistics - Ports,2026-10-16,-3,56
+Logistics - Ports,2026-10-16,-3,55
 Logistics - Ports,2026-10-23,-4,49
 Logistics - Ports,2026-10-30,-5,46
 Logistics - Ports,2026-11-06,-6,53
@@ -23508,7 +23508,7 @@ Logistics - Rail & Whsg,2026-05-29,8,44
 Logistics - Rail & Whsg,2026-06-05,-1,43
 Logistics - Rail & Whsg,2026-06-12,-2,45
 Logistics - Rail & Whsg,2026-06-19,1,51
-Logistics - Rail & Whsg,2026-06-26,2,51
+Logistics - Rail & Whsg,2026-06-26,2,52
 Logistics - Rail & Whsg,2026-07-03,3,51
 Logistics - Rail & Whsg,2026-07-10,4,50
 Logistics - Rail & Whsg,2026-07-17,5,49
@@ -23518,21 +23518,21 @@ Logistics - Rail & Whsg,2026-08-07,2,52
 Logistics - Rail & Whsg,2026-08-14,3,50
 Logistics - Rail & Whsg,2026-08-21,-1,48
 Logistics - Rail & Whsg,2026-08-28,-2,46
-Logistics - Rail & Whsg,2026-09-04,-3,45
+Logistics - Rail & Whsg,2026-09-04,-3,46
 Logistics - Rail & Whsg,2026-09-11,-4,44
-Logistics - Rail & Whsg,2026-09-18,-5,40
+Logistics - Rail & Whsg,2026-09-18,-5,41
 Logistics - Rail & Whsg,2026-09-25,-6,39
 Logistics - Rail & Whsg,2026-10-02,-7,35
-Logistics - Rail & Whsg,2026-10-09,-8,33
+Logistics - Rail & Whsg,2026-10-09,-8,34
 Logistics - Rail & Whsg,2026-10-16,-9,34
-Logistics - Rail & Whsg,2026-10-23,-10,30
+Logistics - Rail & Whsg,2026-10-23,-10,31
 Logistics - Rail & Whsg,2026-10-30,-11,28
 Logistics - Rail & Whsg,2026-11-06,-12,31
 Logistics - Rail & Whsg,2026-11-13,1,38
 Logistics - Rail & Whsg,2026-11-20,2,37
 Logistics - Rail & Whsg,2026-11-27,3,37
 Logistics - Rail & Whsg,2026-12-04,4,43
-Logistics - Rail & Whsg,2026-12-11,5,45
+Logistics - Rail & Whsg,2026-12-11,5,46
 Logistics - Rail & Whsg,2026-12-18,6,42
 Logistics - Rail & Whsg,2026-12-25,7,39
 Logistics - Shipping,2024-04-05,1,43
@@ -23651,7 +23651,7 @@ Logistics - Shipping,2026-05-29,-1,59
 Logistics - Shipping,2026-06-05,-2,60
 Logistics - Shipping,2026-06-12,-3,57
 Logistics - Shipping,2026-06-19,-4,61
-Logistics - Shipping,2026-06-26,-5,60
+Logistics - Shipping,2026-06-26,-5,61
 Logistics - Shipping,2026-07-03,-6,59
 Logistics - Shipping,2026-07-10,-7,57
 Logistics - Shipping,2026-07-17,-8,57
@@ -23666,15 +23666,15 @@ Logistics - Shipping,2026-09-11,1,59
 Logistics - Shipping,2026-09-18,-1,57
 Logistics - Shipping,2026-09-25,1,60
 Logistics - Shipping,2026-10-02,2,60
-Logistics - Shipping,2026-10-09,3,61
+Logistics - Shipping,2026-10-09,3,60
 Logistics - Shipping,2026-10-16,4,61
 Logistics - Shipping,2026-10-23,5,59
-Logistics - Shipping,2026-10-30,-1,58
+Logistics - Shipping,2026-10-30,-1,57
 Logistics - Shipping,2026-11-06,-2,59
 Logistics - Shipping,2026-11-13,1,64
 Logistics - Shipping,2026-11-20,2,62
 Logistics - Shipping,2026-11-27,3,61
-Logistics - Shipping,2026-12-04,4,63
+Logistics - Shipping,2026-12-04,4,62
 Logistics - Shipping,2026-12-11,5,62
 Logistics - Shipping,2026-12-18,-1,57
 Logistics - Shipping,2026-12-25,-2,56
@@ -24225,7 +24225,7 @@ Media - Content,2026-06-12,-4,49
 Media - Content,2026-06-19,-5,50
 Media - Content,2026-06-26,-6,47
 Media - Content,2026-07-03,-7,50
-Media - Content,2026-07-10,1,55
+Media - Content,2026-07-10,1,54
 Media - Content,2026-07-17,2,56
 Media - Content,2026-07-24,3,56
 Media - Content,2026-07-31,4,55
@@ -24371,13 +24371,13 @@ Media - Films,2026-07-17,-1,36
 Media - Films,2026-07-24,-2,35
 Media - Films,2026-07-31,-3,35
 Media - Films,2026-08-07,-4,36
-Media - Films,2026-08-14,-5,34
+Media - Films,2026-08-14,-5,35
 Media - Films,2026-08-21,-6,33
 Media - Films,2026-08-28,-7,32
 Media - Films,2026-09-04,-8,33
 Media - Films,2026-09-11,-9,31
 Media - Films,2026-09-18,-10,32
-Media - Films,2026-09-25,-11,31
+Media - Films,2026-09-25,-11,32
 Media - Films,2026-10-02,-12,33
 Media - Films,2026-10-09,1,33
 Media - Films,2026-10-16,-1,33
@@ -24385,7 +24385,7 @@ Media - Films,2026-10-23,1,35
 Media - Films,2026-10-30,2,35
 Media - Films,2026-11-06,3,35
 Media - Films,2026-11-13,4,35
-Media - Films,2026-11-20,5,35
+Media - Films,2026-11-20,5,36
 Media - Films,2026-11-27,6,34
 Media - Films,2026-12-04,-1,33
 Media - Films,2026-12-11,-2,32
@@ -24524,9 +24524,9 @@ Media - Films & Gaming,2026-09-25,1,54
 Media - Films & Gaming,2026-10-02,2,53
 Media - Films & Gaming,2026-10-09,-1,51
 Media - Films & Gaming,2026-10-16,-2,52
-Media - Films & Gaming,2026-10-23,-3,49
+Media - Films & Gaming,2026-10-23,-3,50
 Media - Films & Gaming,2026-10-30,-4,48
-Media - Films & Gaming,2026-11-06,-5,51
+Media - Films & Gaming,2026-11-06,-5,52
 Media - Films & Gaming,2026-11-13,1,54
 Media - Films & Gaming,2026-11-20,2,55
 Media - Films & Gaming,2026-11-27,3,52
@@ -24650,7 +24650,7 @@ Media - Print & Pub,2026-05-29,8,49
 Media - Print & Pub,2026-06-05,9,48
 Media - Print & Pub,2026-06-12,10,44
 Media - Print & Pub,2026-06-19,11,50
-Media - Print & Pub,2026-06-26,12,49
+Media - Print & Pub,2026-06-26,12,50
 Media - Print & Pub,2026-07-03,13,50
 Media - Print & Pub,2026-07-10,14,53
 Media - Print & Pub,2026-07-17,15,54
@@ -24936,7 +24936,7 @@ Media - TV Broadcast,2026-05-29,1,28
 Media - TV Broadcast,2026-06-05,-1,27
 Media - TV Broadcast,2026-06-12,-2,25
 Media - TV Broadcast,2026-06-19,1,32
-Media - TV Broadcast,2026-06-26,2,32
+Media - TV Broadcast,2026-06-26,2,33
 Media - TV Broadcast,2026-07-03,3,30
 Media - TV Broadcast,2026-07-10,4,29
 Media - TV Broadcast,2026-07-17,5,29
@@ -25103,7 +25103,7 @@ Metals - Aluminium,2026-11-13,-9,50
 Metals - Aluminium,2026-11-20,-10,47
 Metals - Aluminium,2026-11-27,-11,46
 Metals - Aluminium,2026-12-04,1,47
-Metals - Aluminium,2026-12-11,2,47
+Metals - Aluminium,2026-12-11,2,46
 Metals - Aluminium,2026-12-18,3,47
 Metals - Aluminium,2026-12-25,4,47
 Metals - Casting/Forging,2024-04-05,-1,43
@@ -25222,8 +25222,8 @@ Metals - Casting/Forging,2026-05-29,1,54
 Metals - Casting/Forging,2026-06-05,-1,47
 Metals - Casting/Forging,2026-06-12,-2,45
 Metals - Casting/Forging,2026-06-19,-3,49
-Metals - Casting/Forging,2026-06-26,1,50
-Metals - Casting/Forging,2026-07-03,-1,50
+Metals - Casting/Forging,2026-06-26,1,51
+Metals - Casting/Forging,2026-07-03,-1,49
 Metals - Casting/Forging,2026-07-10,1,53
 Metals - Casting/Forging,2026-07-17,2,54
 Metals - Casting/Forging,2026-07-24,3,51
@@ -25235,7 +25235,7 @@ Metals - Casting/Forging,2026-08-28,4,63
 Metals - Casting/Forging,2026-09-04,5,61
 Metals - Casting/Forging,2026-09-11,6,61
 Metals - Casting/Forging,2026-09-18,7,62
-Metals - Casting/Forging,2026-09-25,8,66
+Metals - Casting/Forging,2026-09-25,8,65
 Metals - Casting/Forging,2026-10-02,9,62
 Metals - Casting/Forging,2026-10-09,-1,51
 Metals - Casting/Forging,2026-10-16,-2,49
@@ -25374,13 +25374,13 @@ Metals - Copper & Base Mtl,2026-07-31,-9,49
 Metals - Copper & Base Mtl,2026-08-07,1,53
 Metals - Copper & Base Mtl,2026-08-14,2,55
 Metals - Copper & Base Mtl,2026-08-21,3,55
-Metals - Copper & Base Mtl,2026-08-28,4,57
-Metals - Copper & Base Mtl,2026-09-04,5,54
+Metals - Copper & Base Mtl,2026-08-28,4,56
+Metals - Copper & Base Mtl,2026-09-04,5,53
 Metals - Copper & Base Mtl,2026-09-11,6,54
 Metals - Copper & Base Mtl,2026-09-18,7,53
 Metals - Copper & Base Mtl,2026-09-25,8,60
 Metals - Copper & Base Mtl,2026-10-02,9,58
-Metals - Copper & Base Mtl,2026-10-09,-1,49
+Metals - Copper & Base Mtl,2026-10-09,-1,50
 Metals - Copper & Base Mtl,2026-10-16,1,54
 Metals - Copper & Base Mtl,2026-10-23,-1,50
 Metals - Copper & Base Mtl,2026-10-30,-2,41
@@ -25527,7 +25527,7 @@ Metals - Diversified,2026-10-09,1,53
 Metals - Diversified,2026-10-16,2,55
 Metals - Diversified,2026-10-23,3,52
 Metals - Diversified,2026-10-30,-1,45
-Metals - Diversified,2026-11-06,1,55
+Metals - Diversified,2026-11-06,1,54
 Metals - Diversified,2026-11-13,2,56
 Metals - Diversified,2026-11-20,3,52
 Metals - Diversified,2026-11-27,-1,50
@@ -25651,7 +25651,7 @@ Metals - Iron & Steel,2026-05-29,8,73
 Metals - Iron & Steel,2026-06-05,9,69
 Metals - Iron & Steel,2026-06-12,10,61
 Metals - Iron & Steel,2026-06-19,11,68
-Metals - Iron & Steel,2026-06-26,12,66
+Metals - Iron & Steel,2026-06-26,12,65
 Metals - Iron & Steel,2026-07-03,-1,65
 Metals - Iron & Steel,2026-07-10,-2,63
 Metals - Iron & Steel,2026-07-17,-3,61
@@ -26084,7 +26084,7 @@ Metals - Pipe & Tube,2026-06-26,2,37
 Metals - Pipe & Tube,2026-07-03,3,36
 Metals - Pipe & Tube,2026-07-10,4,36
 Metals - Pipe & Tube,2026-07-17,5,36
-Metals - Pipe & Tube,2026-07-24,-1,33
+Metals - Pipe & Tube,2026-07-24,-1,34
 Metals - Pipe & Tube,2026-07-31,-2,33
 Metals - Pipe & Tube,2026-08-07,1,36
 Metals - Pipe & Tube,2026-08-14,2,38
@@ -26092,7 +26092,7 @@ Metals - Pipe & Tube,2026-08-21,-1,38
 Metals - Pipe & Tube,2026-08-28,-2,34
 Metals - Pipe & Tube,2026-09-04,-3,33
 Metals - Pipe & Tube,2026-09-11,-4,32
-Metals - Pipe & Tube,2026-09-18,-5,30
+Metals - Pipe & Tube,2026-09-18,-5,31
 Metals - Pipe & Tube,2026-09-25,1,35
 Metals - Pipe & Tube,2026-10-02,2,35
 Metals - Pipe & Tube,2026-10-09,-1,33
@@ -26717,12 +26717,12 @@ Non Banking Financial Company (NBFC),2026-05-29,-1,36
 Non Banking Financial Company (NBFC),2026-06-05,-2,36
 Non Banking Financial Company (NBFC),2026-06-12,-3,34
 Non Banking Financial Company (NBFC),2026-06-19,1,41
-Non Banking Financial Company (NBFC),2026-06-26,2,42
-Non Banking Financial Company (NBFC),2026-07-03,-1,39
+Non Banking Financial Company (NBFC),2026-06-26,2,41
+Non Banking Financial Company (NBFC),2026-07-03,-1,38
 Non Banking Financial Company (NBFC),2026-07-10,-2,35
 Non Banking Financial Company (NBFC),2026-07-17,-3,34
 Non Banking Financial Company (NBFC),2026-07-24,-4,32
-Non Banking Financial Company (NBFC),2026-07-31,-5,32
+Non Banking Financial Company (NBFC),2026-07-31,-5,31
 Non Banking Financial Company (NBFC),2026-08-07,1,36
 Non Banking Financial Company (NBFC),2026-08-14,-1,35
 Non Banking Financial Company (NBFC),2026-08-21,-2,33
@@ -26737,11 +26737,11 @@ Non Banking Financial Company (NBFC),2026-10-16,-1,35
 Non Banking Financial Company (NBFC),2026-10-23,-2,30
 Non Banking Financial Company (NBFC),2026-10-30,-3,32
 Non Banking Financial Company (NBFC),2026-11-06,-4,31
-Non Banking Financial Company (NBFC),2026-11-13,-5,34
-Non Banking Financial Company (NBFC),2026-11-20,1,37
-Non Banking Financial Company (NBFC),2026-11-27,2,41
-Non Banking Financial Company (NBFC),2026-12-04,3,40
-Non Banking Financial Company (NBFC),2026-12-11,4,39
+Non Banking Financial Company (NBFC),2026-11-13,1,34
+Non Banking Financial Company (NBFC),2026-11-20,2,37
+Non Banking Financial Company (NBFC),2026-11-27,3,41
+Non Banking Financial Company (NBFC),2026-12-04,4,39
+Non Banking Financial Company (NBFC),2026-12-11,5,39
 Non Banking Financial Company (NBFC),2026-12-18,-1,35
 Non Banking Financial Company (NBFC),2026-12-25,-2,31
 Oil and Gas,2024-04-05,-1,43
@@ -26892,7 +26892,7 @@ Other Electrical Equipment,2026-05-29,16,61
 Other Electrical Equipment,2026-06-05,17,64
 Other Electrical Equipment,2026-06-12,18,59
 Other Electrical Equipment,2026-06-19,19,60
-Other Electrical Equipment,2026-06-26,-1,57
+Other Electrical Equipment,2026-06-26,-1,58
 Other Electrical Equipment,2026-07-03,1,59
 Other Electrical Equipment,2026-07-10,2,61
 Other Electrical Equipment,2026-07-17,3,62
@@ -26904,7 +26904,7 @@ Other Electrical Equipment,2026-08-21,1,60
 Other Electrical Equipment,2026-08-28,2,61
 Other Electrical Equipment,2026-09-04,-1,57
 Other Electrical Equipment,2026-09-11,-2,58
-Other Electrical Equipment,2026-09-18,-3,56
+Other Electrical Equipment,2026-09-18,-3,57
 Other Electrical Equipment,2026-09-25,-4,55
 Other Electrical Equipment,2026-10-02,-5,48
 Other Electrical Equipment,2026-10-09,-6,46
@@ -26915,7 +26915,7 @@ Other Electrical Equipment,2026-11-06,-10,36
 Other Electrical Equipment,2026-11-13,-11,41
 Other Electrical Equipment,2026-11-20,-12,38
 Other Electrical Equipment,2026-11-27,-13,36
-Other Electrical Equipment,2026-12-04,-14,40
+Other Electrical Equipment,2026-12-04,-14,39
 Other Electrical Equipment,2026-12-11,1,42
 Other Electrical Equipment,2026-12-18,2,42
 Other Electrical Equipment,2026-12-25,-1,38
@@ -27050,7 +27050,7 @@ Others,2026-09-11,6,55
 Others,2026-09-18,7,55
 Others,2026-09-25,8,54
 Others,2026-10-02,-1,47
-Others,2026-10-09,-2,47
+Others,2026-10-09,-2,46
 Others,2026-10-16,-3,49
 Others,2026-10-23,-4,47
 Others,2026-10-30,-5,46
@@ -27464,11 +27464,11 @@ Paper & Pkg - Flexible,2026-05-29,8,51
 Paper & Pkg - Flexible,2026-06-05,9,50
 Paper & Pkg - Flexible,2026-06-12,10,51
 Paper & Pkg - Flexible,2026-06-19,11,54
-Paper & Pkg - Flexible,2026-06-26,12,55
+Paper & Pkg - Flexible,2026-06-26,12,56
 Paper & Pkg - Flexible,2026-07-03,13,57
 Paper & Pkg - Flexible,2026-07-10,14,59
 Paper & Pkg - Flexible,2026-07-17,15,59
-Paper & Pkg - Flexible,2026-07-24,16,62
+Paper & Pkg - Flexible,2026-07-24,16,61
 Paper & Pkg - Flexible,2026-07-31,17,62
 Paper & Pkg - Flexible,2026-08-07,18,61
 Paper & Pkg - Flexible,2026-08-14,19,64
@@ -27479,7 +27479,7 @@ Paper & Pkg - Flexible,2026-09-11,23,63
 Paper & Pkg - Flexible,2026-09-18,-1,60
 Paper & Pkg - Flexible,2026-09-25,-2,60
 Paper & Pkg - Flexible,2026-10-02,-3,57
-Paper & Pkg - Flexible,2026-10-09,-4,55
+Paper & Pkg - Flexible,2026-10-09,-4,54
 Paper & Pkg - Flexible,2026-10-16,-5,55
 Paper & Pkg - Flexible,2026-10-23,-6,50
 Paper & Pkg - Flexible,2026-10-30,-7,48
@@ -27751,19 +27751,19 @@ Paper & Pkg - Printing,2026-06-05,-1,44
 Paper & Pkg - Printing,2026-06-12,-2,45
 Paper & Pkg - Printing,2026-06-19,1,49
 Paper & Pkg - Printing,2026-06-26,2,52
-Paper & Pkg - Printing,2026-07-03,3,52
+Paper & Pkg - Printing,2026-07-03,3,51
 Paper & Pkg - Printing,2026-07-10,4,50
 Paper & Pkg - Printing,2026-07-17,-1,47
 Paper & Pkg - Printing,2026-07-24,-2,46
-Paper & Pkg - Printing,2026-07-31,-3,46
+Paper & Pkg - Printing,2026-07-31,-3,47
 Paper & Pkg - Printing,2026-08-07,-4,47
 Paper & Pkg - Printing,2026-08-14,-5,43
 Paper & Pkg - Printing,2026-08-21,-6,41
-Paper & Pkg - Printing,2026-08-28,-7,37
-Paper & Pkg - Printing,2026-09-04,-8,35
-Paper & Pkg - Printing,2026-09-11,-9,35
+Paper & Pkg - Printing,2026-08-28,-7,38
+Paper & Pkg - Printing,2026-09-04,-8,36
+Paper & Pkg - Printing,2026-09-11,-9,36
 Paper & Pkg - Printing,2026-09-18,-10,33
-Paper & Pkg - Printing,2026-09-25,-11,32
+Paper & Pkg - Printing,2026-09-25,-11,33
 Paper & Pkg - Printing,2026-10-02,-12,32
 Paper & Pkg - Printing,2026-10-09,-13,30
 Paper & Pkg - Printing,2026-10-16,-14,32
@@ -28036,7 +28036,7 @@ Power - Equipment,2026-05-29,8,52
 Power - Equipment,2026-06-05,9,50
 Power - Equipment,2026-06-12,-1,47
 Power - Equipment,2026-06-19,-2,51
-Power - Equipment,2026-06-26,-3,48
+Power - Equipment,2026-06-26,-3,47
 Power - Equipment,2026-07-03,-4,46
 Power - Equipment,2026-07-10,-5,45
 Power - Equipment,2026-07-17,-6,43
@@ -28322,16 +28322,16 @@ Power - Green,2026-05-29,8,53
 Power - Green,2026-06-05,9,53
 Power - Green,2026-06-12,10,51
 Power - Green,2026-06-19,11,57
-Power - Green,2026-06-26,12,56
+Power - Green,2026-06-26,12,57
 Power - Green,2026-07-03,13,57
 Power - Green,2026-07-10,14,55
 Power - Green,2026-07-17,-1,52
-Power - Green,2026-07-24,-2,50
+Power - Green,2026-07-24,-2,49
 Power - Green,2026-07-31,-3,48
 Power - Green,2026-08-07,-4,46
 Power - Green,2026-08-14,-5,44
 Power - Green,2026-08-21,-6,42
-Power - Green,2026-08-28,-7,41
+Power - Green,2026-08-28,-7,40
 Power - Green,2026-09-04,-8,40
 Power - Green,2026-09-11,-9,38
 Power - Green,2026-09-18,-10,37
@@ -28479,7 +28479,7 @@ Power - Misc,2026-09-04,-13,36
 Power - Misc,2026-09-11,-14,36
 Power - Misc,2026-09-18,-15,35
 Power - Misc,2026-09-25,-16,35
-Power - Misc,2026-10-02,-17,31
+Power - Misc,2026-10-02,-17,32
 Power - Misc,2026-10-09,-18,31
 Power - Misc,2026-10-16,-19,31
 Power - Misc,2026-10-23,-20,28
@@ -28608,26 +28608,26 @@ Power - Renewables Gen,2026-05-29,11,54
 Power - Renewables Gen,2026-06-05,12,53
 Power - Renewables Gen,2026-06-12,-1,54
 Power - Renewables Gen,2026-06-19,1,56
-Power - Renewables Gen,2026-06-26,-1,56
-Power - Renewables Gen,2026-07-03,-2,56
-Power - Renewables Gen,2026-07-10,-3,56
-Power - Renewables Gen,2026-07-17,-4,55
-Power - Renewables Gen,2026-07-24,-5,54
-Power - Renewables Gen,2026-07-31,-6,52
-Power - Renewables Gen,2026-08-07,-7,52
-Power - Renewables Gen,2026-08-14,-8,52
-Power - Renewables Gen,2026-08-21,-9,48
-Power - Renewables Gen,2026-08-28,-10,48
-Power - Renewables Gen,2026-09-04,-11,48
-Power - Renewables Gen,2026-09-11,-12,48
-Power - Renewables Gen,2026-09-18,-13,46
-Power - Renewables Gen,2026-09-25,-14,49
-Power - Renewables Gen,2026-10-02,-15,47
-Power - Renewables Gen,2026-10-09,-16,45
-Power - Renewables Gen,2026-10-16,-17,43
-Power - Renewables Gen,2026-10-23,-18,37
-Power - Renewables Gen,2026-10-30,-19,36
-Power - Renewables Gen,2026-11-06,-20,40
+Power - Renewables Gen,2026-06-26,2,57
+Power - Renewables Gen,2026-07-03,-1,56
+Power - Renewables Gen,2026-07-10,-2,56
+Power - Renewables Gen,2026-07-17,-3,55
+Power - Renewables Gen,2026-07-24,-4,54
+Power - Renewables Gen,2026-07-31,-5,52
+Power - Renewables Gen,2026-08-07,-6,53
+Power - Renewables Gen,2026-08-14,-7,52
+Power - Renewables Gen,2026-08-21,-8,48
+Power - Renewables Gen,2026-08-28,-9,48
+Power - Renewables Gen,2026-09-04,-10,48
+Power - Renewables Gen,2026-09-11,-11,48
+Power - Renewables Gen,2026-09-18,-12,46
+Power - Renewables Gen,2026-09-25,-13,49
+Power - Renewables Gen,2026-10-02,-14,47
+Power - Renewables Gen,2026-10-09,-15,45
+Power - Renewables Gen,2026-10-16,-16,43
+Power - Renewables Gen,2026-10-23,-17,38
+Power - Renewables Gen,2026-10-30,-18,36
+Power - Renewables Gen,2026-11-06,-19,40
 Power - Renewables Gen,2026-11-13,1,44
 Power - Renewables Gen,2026-11-20,-1,43
 Power - Renewables Gen,2026-11-27,-2,43
@@ -28763,7 +28763,7 @@ Power - Tran & Distr,2026-08-21,-2,47
 Power - Tran & Distr,2026-08-28,-3,46
 Power - Tran & Distr,2026-09-04,-4,42
 Power - Tran & Distr,2026-09-11,-5,40
-Power - Tran & Distr,2026-09-18,-6,39
+Power - Tran & Distr,2026-09-18,-6,40
 Power - Tran & Distr,2026-09-25,-7,40
 Power - Tran & Distr,2026-10-02,-8,40
 Power - Tran & Distr,2026-10-09,-9,38
@@ -28900,7 +28900,7 @@ Power - Wiring,2026-08-14,-9,43
 Power - Wiring,2026-08-21,-10,38
 Power - Wiring,2026-08-28,1,50
 Power - Wiring,2026-09-04,2,47
-Power - Wiring,2026-09-11,3,49
+Power - Wiring,2026-09-11,3,50
 Power - Wiring,2026-09-18,4,47
 Power - Wiring,2026-09-25,-1,44
 Power - Wiring,2026-10-02,-2,41
@@ -29043,10 +29043,10 @@ Real Estate,2026-08-14,3,48
 Real Estate,2026-08-21,-1,46
 Real Estate,2026-08-28,-2,47
 Real Estate,2026-09-04,-3,45
-Real Estate,2026-09-11,-4,42
+Real Estate,2026-09-11,-4,41
 Real Estate,2026-09-18,-5,37
 Real Estate,2026-09-25,-6,39
-Real Estate,2026-10-02,-7,38
+Real Estate,2026-10-02,-7,37
 Real Estate,2026-10-09,-8,33
 Real Estate,2026-10-16,-9,34
 Real Estate,2026-10-23,-10,31
@@ -29181,11 +29181,11 @@ Real Estate - Comm & REITs,2026-07-10,14,51
 Real Estate - Comm & REITs,2026-07-17,15,48
 Real Estate - Comm & REITs,2026-07-24,-1,46
 Real Estate - Comm & REITs,2026-07-31,-2,46
-Real Estate - Comm & REITs,2026-08-07,-3,46
+Real Estate - Comm & REITs,2026-08-07,-3,47
 Real Estate - Comm & REITs,2026-08-14,-4,46
 Real Estate - Comm & REITs,2026-08-21,1,48
 Real Estate - Comm & REITs,2026-08-28,2,51
-Real Estate - Comm & REITs,2026-09-04,3,50
+Real Estate - Comm & REITs,2026-09-04,3,51
 Real Estate - Comm & REITs,2026-09-11,4,51
 Real Estate - Comm & REITs,2026-09-18,5,51
 Real Estate - Comm & REITs,2026-09-25,6,51
@@ -29461,7 +29461,7 @@ Telecom,2026-05-29,7,68
 Telecom,2026-06-05,8,73
 Telecom,2026-06-12,9,68
 Telecom,2026-06-19,10,69
-Telecom,2026-06-26,11,63
+Telecom,2026-06-26,11,62
 Telecom,2026-07-03,-1,61
 Telecom,2026-07-10,-2,59
 Telecom,2026-07-17,-3,56
@@ -29469,7 +29469,7 @@ Telecom,2026-07-24,-4,52
 Telecom,2026-07-31,-5,50
 Telecom,2026-08-07,-6,51
 Telecom,2026-08-14,-7,52
-Telecom,2026-08-21,-8,54
+Telecom,2026-08-21,-8,53
 Telecom,2026-08-28,-9,55
 Telecom,2026-09-04,-10,54
 Telecom,2026-09-11,1,55
@@ -29761,7 +29761,7 @@ Telecom - Infrastructure,2026-09-04,-7,49
 Telecom - Infrastructure,2026-09-11,-8,49
 Telecom - Infrastructure,2026-09-18,-9,49
 Telecom - Infrastructure,2026-09-25,-10,48
-Telecom - Infrastructure,2026-10-02,-11,44
+Telecom - Infrastructure,2026-10-02,-11,45
 Telecom - Infrastructure,2026-10-09,-12,44
 Telecom - Infrastructure,2026-10-16,-13,44
 Telecom - Infrastructure,2026-10-23,-14,39
@@ -30032,10 +30032,10 @@ Textile - Innerwear,2026-05-29,8,54
 Textile - Innerwear,2026-06-05,9,51
 Textile - Innerwear,2026-06-12,10,48
 Textile - Innerwear,2026-06-19,11,49
-Textile - Innerwear,2026-06-26,12,49
+Textile - Innerwear,2026-06-26,12,50
 Textile - Innerwear,2026-07-03,13,48
 Textile - Innerwear,2026-07-10,-1,46
-Textile - Innerwear,2026-07-17,-2,42
+Textile - Innerwear,2026-07-17,-2,43
 Textile - Innerwear,2026-07-24,-3,39
 Textile - Innerwear,2026-07-31,-4,38
 Textile - Innerwear,2026-08-07,-5,37
@@ -30050,12 +30050,12 @@ Textile - Innerwear,2026-10-02,3,39
 Textile - Innerwear,2026-10-09,4,38
 Textile - Innerwear,2026-10-16,-1,35
 Textile - Innerwear,2026-10-23,-2,31
-Textile - Innerwear,2026-10-30,-3,28
+Textile - Innerwear,2026-10-30,-3,29
 Textile - Innerwear,2026-11-06,-4,31
 Textile - Innerwear,2026-11-13,-5,33
-Textile - Innerwear,2026-11-20,1,36
-Textile - Innerwear,2026-11-27,-1,34
-Textile - Innerwear,2026-12-04,-2,34
+Textile - Innerwear,2026-11-20,1,37
+Textile - Innerwear,2026-11-27,-1,35
+Textile - Innerwear,2026-12-04,-2,35
 Textile - Innerwear,2026-12-11,-3,32
 Textile - Innerwear,2026-12-18,-4,29
 Textile - Innerwear,2026-12-25,-5,26
@@ -30175,7 +30175,7 @@ Textile - Misc,2026-05-29,8,44
 Textile - Misc,2026-06-05,-1,38
 Textile - Misc,2026-06-12,-2,40
 Textile - Misc,2026-06-19,-3,40
-Textile - Misc,2026-06-26,-4,37
+Textile - Misc,2026-06-26,-4,36
 Textile - Misc,2026-07-03,-5,35
 Textile - Misc,2026-07-10,-6,36
 Textile - Misc,2026-07-17,-7,37
@@ -30185,7 +30185,7 @@ Textile - Misc,2026-08-07,2,46
 Textile - Misc,2026-08-14,3,42
 Textile - Misc,2026-08-21,-1,38
 Textile - Misc,2026-08-28,-2,36
-Textile - Misc,2026-09-04,-3,35
+Textile - Misc,2026-09-04,-3,36
 Textile - Misc,2026-09-11,-4,34
 Textile - Misc,2026-09-18,-5,37
 Textile - Misc,2026-09-25,1,40
@@ -30336,14 +30336,14 @@ Textile - Spinning/Yarn,2026-10-02,-4,39
 Textile - Spinning/Yarn,2026-10-09,-5,35
 Textile - Spinning/Yarn,2026-10-16,-6,34
 Textile - Spinning/Yarn,2026-10-23,-7,32
-Textile - Spinning/Yarn,2026-10-30,-8,31
+Textile - Spinning/Yarn,2026-10-30,-8,32
 Textile - Spinning/Yarn,2026-11-06,-9,32
 Textile - Spinning/Yarn,2026-11-13,-10,34
 Textile - Spinning/Yarn,2026-11-20,-11,33
 Textile - Spinning/Yarn,2026-11-27,-12,31
 Textile - Spinning/Yarn,2026-12-04,-13,30
 Textile - Spinning/Yarn,2026-12-11,-14,30
-Textile - Spinning/Yarn,2026-12-18,1,34
+Textile - Spinning/Yarn,2026-12-18,1,35
 Textile - Spinning/Yarn,2026-12-25,-1,32
 Textiles - Apparel,2024-04-05,1,33
 Textiles - Apparel,2024-04-12,2,37
@@ -30619,7 +30619,7 @@ Textiles - Fabrics,2026-09-11,-4,56
 Textiles - Fabrics,2026-09-18,-5,53
 Textiles - Fabrics,2026-09-25,-6,53
 Textiles - Fabrics,2026-10-02,-7,52
-Textiles - Fabrics,2026-10-09,-8,49
+Textiles - Fabrics,2026-10-09,-8,50
 Textiles - Fabrics,2026-10-16,-9,49
 Textiles - Fabrics,2026-10-23,-10,45
 Textiles - Fabrics,2026-10-30,-11,43
@@ -30747,11 +30747,11 @@ Textiles - Home Txtl,2026-05-29,7,55
 Textiles - Home Txtl,2026-06-05,8,57
 Textiles - Home Txtl,2026-06-12,9,55
 Textiles - Home Txtl,2026-06-19,10,63
-Textiles - Home Txtl,2026-06-26,11,67
-Textiles - Home Txtl,2026-07-03,12,68
+Textiles - Home Txtl,2026-06-26,11,68
+Textiles - Home Txtl,2026-07-03,12,67
 Textiles - Home Txtl,2026-07-10,13,65
-Textiles - Home Txtl,2026-07-17,14,62
-Textiles - Home Txtl,2026-07-24,-1,60
+Textiles - Home Txtl,2026-07-17,14,61
+Textiles - Home Txtl,2026-07-24,-1,59
 Textiles - Home Txtl,2026-07-31,-2,58
 Textiles - Home Txtl,2026-08-07,-3,59
 Textiles - Home Txtl,2026-08-14,-4,58
@@ -30762,16 +30762,16 @@ Textiles - Home Txtl,2026-09-11,-8,60
 Textiles - Home Txtl,2026-09-18,-9,57
 Textiles - Home Txtl,2026-09-25,-10,57
 Textiles - Home Txtl,2026-10-02,-11,56
-Textiles - Home Txtl,2026-10-09,-12,55
+Textiles - Home Txtl,2026-10-09,-12,56
 Textiles - Home Txtl,2026-10-16,-13,53
 Textiles - Home Txtl,2026-10-23,-14,48
 Textiles - Home Txtl,2026-10-30,-15,47
-Textiles - Home Txtl,2026-11-06,1,61
+Textiles - Home Txtl,2026-11-06,1,60
 Textiles - Home Txtl,2026-11-13,2,66
 Textiles - Home Txtl,2026-11-20,3,68
 Textiles - Home Txtl,2026-11-27,4,68
 Textiles - Home Txtl,2026-12-04,5,70
-Textiles - Home Txtl,2026-12-11,6,75
+Textiles - Home Txtl,2026-12-11,6,74
 Textiles - Home Txtl,2026-12-18,7,77
 Textiles - Home Txtl,2026-12-25,8,71
 Textiles - Leather,2024-04-05,1,37
@@ -30890,7 +30890,7 @@ Textiles - Leather,2026-05-29,8,62
 Textiles - Leather,2026-06-05,9,56
 Textiles - Leather,2026-06-12,10,57
 Textiles - Leather,2026-06-19,11,60
-Textiles - Leather,2026-06-26,12,60
+Textiles - Leather,2026-06-26,12,62
 Textiles - Leather,2026-07-03,13,61
 Textiles - Leather,2026-07-10,14,60
 Textiles - Leather,2026-07-17,15,59
@@ -30898,13 +30898,13 @@ Textiles - Leather,2026-07-24,-1,58
 Textiles - Leather,2026-07-31,-2,54
 Textiles - Leather,2026-08-07,-3,56
 Textiles - Leather,2026-08-14,1,59
-Textiles - Leather,2026-08-21,2,60
-Textiles - Leather,2026-08-28,3,61
+Textiles - Leather,2026-08-21,2,59
+Textiles - Leather,2026-08-28,3,60
 Textiles - Leather,2026-09-04,4,61
-Textiles - Leather,2026-09-11,5,64
-Textiles - Leather,2026-09-18,6,63
+Textiles - Leather,2026-09-11,5,63
+Textiles - Leather,2026-09-18,6,62
 Textiles - Leather,2026-09-25,7,61
-Textiles - Leather,2026-10-02,-1,56
+Textiles - Leather,2026-10-02,-1,55
 Textiles - Leather,2026-10-09,-2,56
 Textiles - Leather,2026-10-16,1,60
 Textiles - Leather,2026-10-23,-1,54
@@ -30915,8 +30915,8 @@ Textiles - Leather,2026-11-20,-5,52
 Textiles - Leather,2026-11-27,-6,50
 Textiles - Leather,2026-12-04,-7,52
 Textiles - Leather,2026-12-11,-8,52
-Textiles - Leather,2026-12-18,1,58
-Textiles - Leather,2026-12-25,2,55
+Textiles - Leather,2026-12-18,1,57
+Textiles - Leather,2026-12-25,2,54
 Textiles - Man-made Fibre,2024-04-05,-1,45
 Textiles - Man-made Fibre,2024-04-12,1,47
 Textiles - Man-made Fibre,2024-04-19,-1,44
@@ -31181,7 +31181,7 @@ Textiles - Polyester,2026-07-03,2,48
 Textiles - Polyester,2026-07-10,3,50
 Textiles - Polyester,2026-07-17,4,51
 Textiles - Polyester,2026-07-24,5,52
-Textiles - Polyester,2026-07-31,-1,37
+Textiles - Polyester,2026-07-31,-1,36
 Textiles - Polyester,2026-08-07,-2,36
 Textiles - Polyester,2026-08-14,-3,33
 Textiles - Polyester,2026-08-21,-4,32
@@ -31319,32 +31319,32 @@ Textiles - Processing,2026-05-29,8,53
 Textiles - Processing,2026-06-05,9,42
 Textiles - Processing,2026-06-12,10,41
 Textiles - Processing,2026-06-19,11,44
-Textiles - Processing,2026-06-26,12,53
+Textiles - Processing,2026-06-26,12,51
 Textiles - Processing,2026-07-03,13,48
 Textiles - Processing,2026-07-10,14,46
 Textiles - Processing,2026-07-17,15,45
 Textiles - Processing,2026-07-24,-1,44
-Textiles - Processing,2026-07-31,-2,46
+Textiles - Processing,2026-07-31,-2,45
 Textiles - Processing,2026-08-07,1,54
-Textiles - Processing,2026-08-14,2,53
+Textiles - Processing,2026-08-14,2,54
 Textiles - Processing,2026-08-21,3,48
 Textiles - Processing,2026-08-28,4,50
-Textiles - Processing,2026-09-04,5,50
+Textiles - Processing,2026-09-04,5,51
 Textiles - Processing,2026-09-11,-1,47
-Textiles - Processing,2026-09-18,-2,47
+Textiles - Processing,2026-09-18,-2,46
 Textiles - Processing,2026-09-25,-3,45
 Textiles - Processing,2026-10-02,-4,45
-Textiles - Processing,2026-10-09,-5,44
+Textiles - Processing,2026-10-09,-5,43
 Textiles - Processing,2026-10-16,-6,41
 Textiles - Processing,2026-10-23,-7,39
 Textiles - Processing,2026-10-30,-8,37
-Textiles - Processing,2026-11-06,-9,37
-Textiles - Processing,2026-11-13,-10,34
-Textiles - Processing,2026-11-20,-11,35
-Textiles - Processing,2026-11-27,-12,32
-Textiles - Processing,2026-12-04,-13,34
+Textiles - Processing,2026-11-06,-9,36
+Textiles - Processing,2026-11-13,-10,33
+Textiles - Processing,2026-11-20,-11,34
+Textiles - Processing,2026-11-27,-12,31
+Textiles - Processing,2026-12-04,-13,33
 Textiles - Processing,2026-12-11,-14,30
-Textiles - Processing,2026-12-18,-15,29
+Textiles - Processing,2026-12-18,-15,28
 Textiles - Processing,2026-12-25,-16,27
 Textiles - Yarn & Spinning,2024-04-05,-1,41
 Textiles - Yarn & Spinning,2024-04-12,1,47
@@ -31462,8 +31462,8 @@ Textiles - Yarn & Spinning,2026-05-29,8,58
 Textiles - Yarn & Spinning,2026-06-05,9,57
 Textiles - Yarn & Spinning,2026-06-12,10,55
 Textiles - Yarn & Spinning,2026-06-19,11,57
-Textiles - Yarn & Spinning,2026-06-26,12,57
-Textiles - Yarn & Spinning,2026-07-03,-1,57
+Textiles - Yarn & Spinning,2026-06-26,12,58
+Textiles - Yarn & Spinning,2026-07-03,-1,56
 Textiles - Yarn & Spinning,2026-07-10,-2,56
 Textiles - Yarn & Spinning,2026-07-17,-3,56
 Textiles - Yarn & Spinning,2026-07-24,-4,56
@@ -31622,7 +31622,7 @@ Trading - Diversified,2026-09-25,-4,47
 Trading - Diversified,2026-10-02,-5,46
 Trading - Diversified,2026-10-09,-6,44
 Trading - Diversified,2026-10-16,-7,46
-Trading - Diversified,2026-10-23,-8,43
+Trading - Diversified,2026-10-23,-8,44
 Trading - Diversified,2026-10-30,-9,41
 Trading - Diversified,2026-11-06,-10,44
 Trading - Diversified,2026-11-13,1,48
@@ -31754,14 +31754,14 @@ Trading - IT Products,2026-07-10,4,70
 Trading - IT Products,2026-07-17,5,68
 Trading - IT Products,2026-07-24,6,64
 Trading - IT Products,2026-07-31,7,67
-Trading - IT Products,2026-08-07,8,69
-Trading - IT Products,2026-08-14,9,70
+Trading - IT Products,2026-08-07,8,68
+Trading - IT Products,2026-08-14,9,69
 Trading - IT Products,2026-08-21,10,70
 Trading - IT Products,2026-08-28,11,70
 Trading - IT Products,2026-09-04,-1,66
 Trading - IT Products,2026-09-11,-2,63
 Trading - IT Products,2026-09-18,-3,61
-Trading - IT Products,2026-09-25,-4,63
+Trading - IT Products,2026-09-25,-4,62
 Trading - IT Products,2026-10-02,-5,64
 Trading - IT Products,2026-10-09,-6,65
 Trading - IT Products,2026-10-16,-7,62
@@ -31891,7 +31891,7 @@ Transport - Logistics,2026-05-29,8,48
 Transport - Logistics,2026-06-05,9,45
 Transport - Logistics,2026-06-12,10,43
 Transport - Logistics,2026-06-19,11,44
-Transport - Logistics,2026-06-26,-1,42
+Transport - Logistics,2026-06-26,-1,43
 Transport - Logistics,2026-07-03,1,45
 Transport - Logistics,2026-07-10,2,45
 Transport - Logistics,2026-07-17,-1,41
@@ -31901,12 +31901,12 @@ Transport - Logistics,2026-08-07,1,44
 Transport - Logistics,2026-08-14,2,48
 Transport - Logistics,2026-08-21,3,52
 Transport - Logistics,2026-08-28,4,56
-Transport - Logistics,2026-09-04,5,56
+Transport - Logistics,2026-09-04,5,57
 Transport - Logistics,2026-09-11,6,56
 Transport - Logistics,2026-09-18,7,52
 Transport - Logistics,2026-09-25,8,50
 Transport - Logistics,2026-10-02,-1,45
-Transport - Logistics,2026-10-09,-2,42
+Transport - Logistics,2026-10-09,-2,41
 Transport - Logistics,2026-10-16,-3,41
 Transport - Logistics,2026-10-23,-4,36
 Transport - Logistics,2026-10-30,-5,35
@@ -32036,7 +32036,7 @@ Transport - Shipping,2026-07-03,-5,45
 Transport - Shipping,2026-07-10,-6,42
 Transport - Shipping,2026-07-17,-7,39
 Transport - Shipping,2026-07-24,-8,37
-Transport - Shipping,2026-07-31,-9,37
+Transport - Shipping,2026-07-31,-9,36
 Transport - Shipping,2026-08-07,-10,38
 Transport - Shipping,2026-08-14,-11,35
 Transport - Shipping,2026-08-21,-12,32
