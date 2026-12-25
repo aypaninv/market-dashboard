@@ -26,13 +26,13 @@ const HA_WEEK_FILTERS = { HA_1W: 1, HA_2W: 2, HA_3W: 3, HA_4W: 4 };
 const HA_WEEK_COLS = Object.keys(HA_WEEK_FILTERS);
 const TREND_MIN = 5;
 const COLS_SECTOR = [
-  "Sector", "Count", "Trend", "D_HA", "W_HA", "M_HA", ...HA_WEEK_COLS, "SD_RS", "SW_RS", "SM_RS", "DD_RSI", "WD_RSI", "MD_RSI"
+  "Sector", "Count", "Trend", "F_BO", "D_HA", "W_HA", "M_HA", ...HA_WEEK_COLS, "SD_RS", "SW_RS", "SM_RS", "DD_RSI", "WD_RSI", "MD_RSI"
 ];
 
 const COLS_SECTOR_DRILLDOWN = [
   "Symbol", "Chart", "MarketCap",
   "DD_ATH", "DD_52W",
-  "D_HA", "W_HA", "M_HA",
+  "F_BO", "D_HA", "W_HA", "M_HA",
   "DSL", "DSL_VAL", "WSL", "WSL_VAL",
   "Trend", "Close"
 ];
