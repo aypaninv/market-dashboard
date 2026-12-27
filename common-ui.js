@@ -518,10 +518,12 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
 
       const candleCount = CHART_CANDLE_COUNTS[tf] || 30;
       const displayRows = rows.slice(-candleCount);
+      // Trade markers and stop-loss lines (WSL_VAL / DSL_VAL) are shown only for symbols charted from the portfolio tables.
+      const isPortfolioChart = sourceType === "symbol" && !!(chartState.sourceTable?.closest?.("#portfolioFeature"));
       const chartMeta = {
-        trades: sourceType === "symbol" ? computeTradeMarks(symbol, rows, tradeData) : {},
-        slVal: sourceType === "symbol" ? parseFloat(rowMeta.WSL_VAL) : NaN,
-        dslVal: sourceType === "symbol" ? parseFloat(rowMeta.DSL_VAL) : NaN,
+        trades: isPortfolioChart ? computeTradeMarks(symbol, rows, tradeData) : {},
+        slVal: isPortfolioChart ? parseFloat(rowMeta.WSL_VAL) : NaN,
+        dslVal: isPortfolioChart ? parseFloat(rowMeta.DSL_VAL) : NaN,
       };
       window.showChart(symbol, tf, displayRows, rows, refDate, chartMeta);
       setActiveChartTfButton(tf);
