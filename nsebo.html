@@ -30,8 +30,9 @@ const HEADER_LABELS_NSEBO = {
 // Only symbols passing ALL conditions are shown in the table.
 const NSEBO_FILTER = {
   DD_ATH: r => parseFloat(r.DD_ATH) <= 15,
-  W_HA_GT: r => parseFloat(r.W_HA) >= 0,
-  W_HA_LT: r => parseFloat(r.W_HA) <= 2,
+  F_BO: r => parseFloat(r.F_BO) >= 1,
+  // W_HA_GT: r => parseFloat(r.W_HA) >= 0,
+  // W_HA_LT: r => parseFloat(r.W_HA) <= 2,
 };
 
 let rawNseBo = [];
