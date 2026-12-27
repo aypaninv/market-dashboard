@@ -432,7 +432,7 @@ function getChartRowMetaFromTable(symbol, table) {
   const symbolIdx = headerNames.indexOf("SYMBOL");
   if (symbolIdx < 0) return {};
 
-  const metaFields = ["F_BO", "D_BO", "W_BO", "M_BO", "WSL_VAL", "DSL_VAL"];
+  const metaFields = ["F_BO", "D_BO", "W_BO", "M_BO"];
   const rows = [...table.querySelectorAll("tr")].slice(1);
   for (const row of rows) {
     const cells = [...row.querySelectorAll("td")];
@@ -518,12 +518,10 @@ window.renderCandleChart = function(symbol, tf, sourceType = "symbol") {
 
       const candleCount = CHART_CANDLE_COUNTS[tf] || 30;
       const displayRows = rows.slice(-candleCount);
-      // Trade markers and stop-loss lines (WSL_VAL / DSL_VAL) are shown only for symbols charted from the portfolio tables.
+      // Trade markers are shown only for symbols charted from the portfolio tables.
       const isPortfolioChart = sourceType === "symbol" && !!(chartState.sourceTable?.closest?.("#portfolioFeature"));
       const chartMeta = {
         trades: isPortfolioChart ? computeTradeMarks(symbol, rows, tradeData) : {},
-        slVal: isPortfolioChart ? parseFloat(rowMeta.WSL_VAL) : NaN,
-        dslVal: isPortfolioChart ? parseFloat(rowMeta.DSL_VAL) : NaN,
       };
       window.showChart(symbol, tf, displayRows, rows, refDate, chartMeta);
       setActiveChartTfButton(tf);
@@ -592,10 +590,6 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
   const W = canvas.width, H = canvas.height;
   const trades = chartMeta.trades || {};
   const hasTrades = Object.keys(trades).length > 0;
-  const slVal = +chartMeta.slVal;
-  const hasSL = Number.isFinite(slVal) && slVal > 0;
-  const dslVal = +chartMeta.dslVal;
-  const hasDSL = Number.isFinite(dslVal) && dslVal > 0;
   const P = { t: hasTrades ? 44 : 22, r: 16, b: 28, l: 62 };
   const cW = W - P.l - P.r, cH = H - P.t - P.b;
   const priceBottom = P.t + cH;
@@ -615,16 +609,6 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
   });
 
   if (!isFinite(minP)) return;
-
-  // Keep the stop-loss lines inside the visible price range
-  if (hasSL) {
-    minP = Math.min(minP, slVal);
-    maxP = Math.max(maxP, slVal);
-  }
-  if (hasDSL) {
-    minP = Math.min(minP, dslVal);
-    maxP = Math.max(maxP, dslVal);
-  }
 
   const pad = (maxP - minP) * 0.05 || 1;
   const lo = minP - pad, hi = maxP + pad, rng = hi - lo;
@@ -766,37 +750,6 @@ window.drawCandles = function(canvas, candles, allRows, tf, refDate, chartMeta =
         ctx.closePath();
         ctx.fill();
       }
-    });
-
-    // Stop-loss: dashed lines at WSL_VAL (red) and DSL_VAL (blue) with the label at the left end of each line
-    const slLines = [];
-    if (hasSL) slLines.push({ val: slVal, color: "#dc2626", tag: "WSL_VAL " + slVal.toFixed(0) });
-    if (hasDSL) slLines.push({ val: dslVal, color: "#2563eb", tag: "DSL_VAL " + dslVal.toFixed(0) });
-    let prevTagY = null;
-    slLines.forEach(sl => {
-      const ySL = py(sl.val);
-      ctx.strokeStyle = sl.color;
-      ctx.lineWidth = 1.2;
-      ctx.setLineDash([6, 4]);
-      ctx.beginPath();
-      ctx.moveTo(P.l, ySL);
-      ctx.lineTo(W - P.r, ySL);
-      ctx.stroke();
-      ctx.setLineDash([]);
-
-      ctx.font = "bold 10px Courier New";
-      const slW = ctx.measureText(sl.tag).width + 8;
-      let slY = Math.max(P.t + 12, Math.min(priceBottom, ySL - 3));
-      // Keep the two tags from overlapping when the lines are close together
-      if (prevTagY !== null && Math.abs(slY - prevTagY) < 14) {
-        slY = Math.min(priceBottom, prevTagY + 14);
-      }
-      prevTagY = slY;
-      ctx.fillStyle = dark ? "rgba(22,27,34,0.88)" : "rgba(255,255,255,0.9)";
-      ctx.fillRect(P.l + 2, slY - 11, slW, 13);
-      ctx.fillStyle = sl.color;
-      ctx.textAlign = "left";
-      ctx.fillText(sl.tag, P.l + 6, slY - 1);
     });
 
     // X-axis date labels (every ~4 candles)

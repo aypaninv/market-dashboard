@@ -16,7 +16,6 @@ const DEFAULT_COLUMN_ORDER = [
   "DD_52W","DD_ATH",
   "LB_D","LB_P",
   "F_BO","D_HA","W_HA","M_HA",
-  "DSL","DSL_VAL","WSL","WSL_VAL",
   "AvgPrice","Trend",
   "CurPrice",
   "MarketCap","Sector","SW_RS","SM_RS",
@@ -33,7 +32,6 @@ const COLUMN_ORDER_BY_FOLIO = {
     "DD_52W","DD_ATH",
     "LB_D","LB_P",
     "F_BO","D_HA","W_HA","M_HA",
-    "DSL","DSL_VAL","WSL","WSL_VAL",
     "AvgPrice","Trend",
     "CurPrice",
     "MarketCap","Sector","SW_RS","SM_RS",
@@ -45,7 +43,6 @@ const COLUMN_ORDER_BY_FOLIO = {
     "DD_52W","DD_ATH",
     "LB_D","LB_P",
     "F_BO","D_HA","W_HA","M_HA",
-    "DSL","DSL_VAL","WSL","WSL_VAL",
     "AvgPrice","Trend",
     "CurPrice",
     "MarketCap","Sector","SW_RS","SM_RS",
@@ -153,31 +150,18 @@ const addConditionsByFolio = {
   },
 };
 
-const trimConditionsByFolio = {
-  Sate: d => {
-    const dsl = toNumber(d["DSL"]);
-    return (dsl < 0);
-  },
-  Core: d => {
-    const wsl = toNumber(d["WSL"]);
-    const mHA = toNumber(d["M_HA"]);
-    return (wsl > 30 && mHA < 0);
-  },
-};
+const trimConditionsByFolio = {};
 
 const exitConditionsByFolio = {
   Sate: d => {
     const pnl = toNumber(d["PnL"]);
-    const wsl = toNumber(d["WSL"]);
-    const dsl = toNumber(d["DSL"]);
     const wHA = toNumber(d["W_HA"]);
-    return (pnl <= -8 || wsl < 0 || (pnl < 0 && (dsl < 0 || wHA < 0)));
+    return (pnl <= -8 || (pnl < 0 && wHA < 0));
   },
   Core: d => {
     const pnl = toNumber(d["PnL"]);
-    const wsl = toNumber(d["WSL"]);
     const wHA = toNumber(d["W_HA"]);
-    return (pnl <= -8 || wsl < 0 || (pnl < 0 && wHA < 0));
+    return (pnl <= -8 || (pnl < 0 && wHA < 0));
   },
 };
   
