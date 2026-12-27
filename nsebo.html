@@ -14,6 +14,7 @@ const COLS_NSEBO = [
   "Symbol","Chart","Folio",
   "DD_52W","DD_ATH",
   "F_BO","D_HA","W_HA","M_HA",
+  "DSL","DSL_VAL","WSL","WSL_VAL",
   "Trend",
   "CurPrice",
   "MarketCap","Sector","SW_RS","SM_RS",
@@ -29,9 +30,8 @@ const HEADER_LABELS_NSEBO = {
 // Only symbols passing ALL conditions are shown in the table.
 const NSEBO_FILTER = {
   DD_ATH: r => parseFloat(r.DD_ATH) <= 15,
-  F_BO: r => parseFloat(r.F_BO) >= 1,
-  // W_HA_GT: r => parseFloat(r.W_HA) >= 0,
-  // W_HA_LT: r => parseFloat(r.W_HA) <= 2,
+  W_HA_GT: r => parseFloat(r.W_HA) >= 0,
+  W_HA_LT: r => parseFloat(r.W_HA) <= 2,
 };
 
 let rawNseBo = [];
