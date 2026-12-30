@@ -22,7 +22,7 @@ AAVAS,27.5,66.5,-11,6,3,-5,12,3,-4,-49,-4,-5,2,2,1119.8,Financials - NBFC Housin
 ABAN,67.1,95.9,-11,-11,-4,-2,-10,-3,3,-11,-4,-2,-10,0,11.57,Oil and Gas,Small Cap
 ABANSENT,,29.7,-11,1,-2,-2,-6,,,-47,-2,-4,-6,0,26.92,Financials - Broking & Wlth,Small Cap
 ABB,4.7,17.5,-2,-1,9,1,-1,8,1,-2,-1,-4,32,6,7550.0,Cap Goods - Elec Equip,Large Cap
-ABCAPITAL,6.2,6.2,-17,3,-3,2,1,8,-4,-21,-5,-1,-6,2,404.0,Financials - Holding Comp,Mid Cap
+ABCAPITAL,8.3,8.3,-17,-1,-3,2,-24,-1,-4,-21,-5,-1,-6,2,395.1,Financials - Holding Comp,Mid Cap
 ABCIND,69.9,73.4,-18,-12,-6,-10,-12,-4,-14,-48,-5,-5,-63,4,137.11,Textiles - Yarn & Spinning,Small Cap
 ABDL,8.7,8.7,-16,3,1,4,3,1,3,-16,-3,-1,3,7,836.9,Cons Staples - Alcohol,Small Cap
 ABFRL,59.0,91.1,-18,-4,-21,-26,-15,-20,-5,-49,-4,-4,-92,4,32.36,Cons Disc - Retail Apparel,Mid Cap
@@ -39,7 +39,7 @@ ACEINTEG,36.8,81.3,-20,-3,-6,-5,5,-1,-3,-31,-5,-5,-24,1,15.35,Human Resources,Sm
 ACGL,,17.4,-17,-1,-6,-1,-1,,,-31,-4,-4,-17,0,1620.0,Auto - Ancs Components,Small Cap
 ACI,8.6,32.2,-5,-2,5,1,-4,5,1,-5,-1,3,17,4,568.25,Chem - Commodity,Small Cap
 ACL,52.6,95.2,-13,-5,-5,-7,-5,-1,-11,-30,-5,-5,-19,1,36.04,Build Mat - Cement,Small Cap
-ACMESOLAR,13.7,13.7,-11,4,1,10,4,-13,2,-21,-4,-2,-17,7,411.65,Power - Renewables Gen,Small Cap
+ACMESOLAR,13.9,13.9,-11,4,1,10,4,-13,2,-21,-4,-2,-17,7,410.55,Power - Renewables Gen,Small Cap
 ACSTECH,,11.2,-4,-3,3,4,-1,,,-4,-1,-3,11,0,80.77,IT - Services Mid & Sml,Small Cap
 ADAIPORTS,,,,,,,,,,,,,,,,,
 ADANIENSOL,30.1,70.5,-16,-8,-6,-1,-7,-5,-4,-27,-5,-4,-20,4,1249.7,Power - Tran & Distr,Large Cap
@@ -90,14 +90,14 @@ AJANTPHARM,13.9,13.9,-19,-1,-1,-3,-1,-18,-2,-38,-4,-3,-54,5,3269.1,Healthcare - 
 AJAXENGG,6.6,6.6,-2,4,4,1,4,7,,-2,-1,0,30,5,719.4,Cap Goods - Mining Equip,Small Cap
 AJMERA,33.3,44.8,-17,-2,-4,3,-2,-3,2,-21,-4,-1,-10,2,135.27,Real Estate - Developers,Small Cap
 AKASH,35.1,92.0,-12,-1,-6,-7,9,-5,-5,-31,-4,-5,-24,3,22.54,Infra - EPC,Small Cap
-AKCAPIT,,13.2,-19,-1,-4,2,-21,,,-23,-4,-1,-7,0,1935.0,Financials - Invst Banking,Small Cap
+AKCAPIT,,13.1,-19,-1,-4,2,-21,,,-23,-4,-1,-7,0,1938.6,Financials - Invst Banking,Small Cap
 AKSHARCHEM,32.3,66.2,-20,-2,-10,-2,4,-13,7,-48,-4,-3,-39,0,319.55,Chem - Perf & Indl,Small Cap
 AKUMS,3.6,20.5,-3,-1,5,11,-1,5,5,-3,-1,2,20,3,934.65,Healthcare - Pharma CDMO,Small Cap
 ALBERTDAVD,18.1,56.5,-8,-7,-1,-2,-4,-1,5,-8,-1,-3,11,5,763.15,Healthcare - Pharma Dom Fmtn,Small Cap
 ALEMBICLTD,6.8,34.8,-3,-2,3,2,-1,8,6,-31,-1,0,33,3,110.14,Financials - Holding Comp,Small Cap
 ALGOQUANT,20.6,20.6,-15,-1,-6,-1,-1,-5,,-27,-5,-1,-19,0,69.41,Financials - Fintech,Small Cap
 ALICON,4.6,31.2,-13,3,2,5,2,17,4,-24,-5,0,72,4,1060.4,Auto - Ancs Forgings,Small Cap
-ALIVUS,3.3,3.3,-4,8,3,12,8,2,9,-37,0,0,7,5,1541.0,Healthcare - Pharma API,Small Cap
+ALIVUS,4.0,4.0,-4,8,3,12,8,2,9,-37,0,0,7,5,1530.6,Healthcare - Pharma API,Small Cap
 ALKALI,34.3,59.8,-20,1,-11,-2,-11,-10,-1,-44,-5,-3,-46,3,69.89,Chem - Agro & Pharma Int,Small Cap
 ALKEM,10.4,17.4,-5,3,3,1,10,9,-10,-31,-1,-4,7,4,5319.0,Healthcare - Pharma Dom Fmtn,Mid Cap
 ALKYLAMINE,30.7,69.1,-19,-4,-11,-3,3,-17,-2,-49,-5,-4,-71,4,1466.7,Chem - Agro & Pharma Int,Small Cap
@@ -135,7 +135,7 @@ ANTELOPUS,41.3,41.3,-16,-1,-9,-2,4,-12,-2,-42,-3,-3,-40,3,758.35,Energy - Upstre
 ANTHEM,3.7,3.7,-14,3,9,2,3,8,,-14,-1,0,35,5,1067.9,Healthcare - Pharma CDMO,Mid Cap
 ANUHPHR,22.4,37.2,-16,1,-4,-2,1,-13,1,-38,-3,-1,-56,0,77.19,Healthcare - Pharma API,Small Cap
 ANUP,31.2,58.1,-13,-4,-2,1,-12,8,-5,-28,-5,-5,-1,5,1619.0,Cap Goods - Process Equip,Small Cap
-ANURAS,12.8,12.8,-6,-6,-2,2,-6,-1,-10,-6,-1,-1,-2,3,1265.0,Healthcare - Pharma CDMO,Small Cap
+ANURAS,12.4,12.4,-6,-6,-2,2,-6,-1,-10,-6,-1,-1,-2,3,1271.1,Healthcare - Pharma CDMO,Small Cap
 ANZEN,,,,,,,,,,,,,,,,,
 AONESTEELS,,4.1,-5,-4,-1,3,-4,,,-5,-1,0,32,0,482.15,Metals - Steel Integrated,Small Cap
 APCL,50.5,85.3,-19,-5,-6,-7,-4,-2,-10,-30,-5,-5,-22,1,73.58,Build Mat - Cement,Small Cap
@@ -195,7 +195,7 @@ ASKAUTOLTD,10.4,10.4,-8,3,-2,9,-1,-2,6,-31,-4,-3,-6,8,615.95,Auto - Ancs Compone
 ASPINWALL,31.3,64.4,-16,-4,-7,-3,-4,-14,-3,-45,-5,-4,-27,0,206.02,Cons Staples - Tea & Coffee,Small Cap
 ASTAR,,29.4,-12,-3,-3,-1,-3,,,-27,-3,-3,-3,0,598.4,Cons Disc - Gems & Jewellery,Small Cap
 ASTEC,42.6,78.7,-13,-12,-3,-3,-11,-10,-2,-48,-3,-3,-46,3,487.5,Chem - Agrochemicals,Small Cap
-ASTERDM,4.4,4.4,-7,-1,9,2,-3,8,-4,-7,-2,3,37,9,861.3,Healthcare - Hospitals,Small Cap
+ASTERDM,3.7,3.7,-7,-1,9,2,-3,8,-4,-7,-2,3,37,9,868.2,Healthcare - Hospitals,Small Cap
 ASTRAL,36.1,53.9,-19,-9,-11,-4,-5,-17,-3,-49,-4,-3,-45,5,1131.0,Build Mat - Pipes,Mid Cap
 ASTRAZEN,32.5,41.7,-5,1,1,-7,3,10,-13,-32,-2,-4,1,6,6228.0,Healthcare - Pharma MNC,Small Cap
 ATALREAL,60.5,60.5,-2,6,2,-4,6,8,-4,-35,-1,-4,3,4,14.51,Real Estate,Small Cap
@@ -217,7 +217,7 @@ AUSTENG,,25.4,-19,-3,-4,-1,-1,,,-19,-4,-2,-15,0,132.73,Cap Goods - Industrial Mc
 AUTOAXLES,17.4,35.1,-19,2,1,2,1,8,-8,-28,-2,-4,-5,3,1747.8,Auto - Ancs Components,Small Cap
 AUTOIND,32.7,57.6,-18,-1,-4,-4,-1,-4,-2,-47,-5,-4,-14,1,70.03,Auto - Ancs Components,Small Cap
 AVADHSUGAR,22.2,22.2,-13,-11,-3,10,-10,-3,10,-47,-2,-1,-6,4,796.25,Cons Staples - Sugar,Small Cap
-AVALON,18.1,18.1,-5,-3,5,1,-3,3,-2,-5,-1,-4,17,5,2144.9,Cons Disc - EMS,Small Cap
+AVALON,18.2,18.2,-5,-3,5,1,-3,3,-2,-5,-1,-4,17,5,2142.7,Cons Disc - EMS,Small Cap
 AVANTEL,28.3,34.1,-16,-4,-4,1,-4,-1,2,-29,-4,-5,-9,3,141.72,Cap Goods - Defence & Aero,Small Cap
 AVANTIFEED,48.2,51.6,-9,-3,4,1,-3,8,-7,-9,-1,-5,14,0,771.75,Cons Staples - Poultry & Seafood,Small Cap
 AVG,35.7,77.4,-18,6,-7,-5,5,-6,-1,-30,-4,-4,-27,2,150.86,Logistics - Freight & 3PL,Small Cap
@@ -262,7 +262,7 @@ BANCOINDIA,18.3,22.5,-17,-8,-2,2,-8,-1,1,-26,-3,-1,-1,3,681.6,Auto - Ancs Compon
 BANDHANBNK,31.8,79.7,-19,-1,-5,-6,2,-5,-3,-30,-5,-5,-17,0,150.49,Financials - Pvt Bank Mid & Sml,Mid Cap
 BANG,44.3,71.5,-14,-4,-1,-3,-2,-11,-15,-46,-5,-4,-3,2,27.47,Textiles - Apparel,Small Cap
 BANKA,27.6,58.1,-2,-3,-6,-5,-2,-1,-3,-31,-5,-5,-17,3,69.95,Engineering,Small Cap
-BANKBARODA,11.5,11.5,-7,-3,-1,2,-10,10,1,-7,-2,0,42,4,288.1,Financials - PSU Bank,Large Cap
+BANKBARODA,9.7,9.7,-7,-3,-1,2,-10,10,1,-7,-2,0,42,4,293.85,Financials - PSU Bank,Large Cap
 BANKINDIA,13.5,26.6,-12,-5,-2,2,-11,-1,1,-12,-3,-1,-1,0,159.21,Financials - PSU Bank,Mid Cap
 BANSALWIRE,85.2,89.1,15,5,2,-5,6,2,-5,-34,-5,-5,-56,0,54.78,Cap Goods - Cables & Wires,Small Cap
 BANSWRAS,21.2,42.6,-6,-5,-1,1,-5,8,1,-6,-1,-5,20,4,108.25,Textiles - Fabrics,Small Cap
@@ -286,7 +286,7 @@ BEEKAY,,30.4,-8,-5,-13,-2,-5,,,-36,-5,-2,-49,0,334.1,Metals - Steel Prod & Tubes
 BEL,12.6,12.6,-8,-3,-1,2,-3,9,-13,-8,-2,-3,36,6,413.8,Cap Goods - Defence & Aero,Large Cap
 BELLACASA,56.4,66.2,-14,-1,-14,-3,-1,-11,,-47,-4,-5,-57,0,168.25,Textiles - Apparel,Small Cap
 BELRISE,2.8,2.8,-2,10,3,1,8,7,,-2,-1,0,28,5,289.56,Auto - Ancs Components,Small Cap
-BEML,8.3,12.9,-5,2,9,6,2,8,5,-5,-1,0,40,5,2391.0,Cap Goods - Industrial Mchny,Small Cap
+BEML,8.1,12.7,-5,2,9,6,2,8,5,-5,-1,0,40,5,2395.6,Cap Goods - Industrial Mchny,Small Cap
 BENARAS,,11.3,-12,-2,-3,1,-2,,,-46,-3,-3,-18,0,10201.0,Cons Disc - Hotels,Small Cap
 BENGALASM,,25.5,-10,-10,-3,-4,-10,,,-49,-3,-3,-72,0,4993.0,Financials - Holding Comp,Small Cap
 BEPL,27.4,43.2,-13,-1,-3,-3,-10,-14,-1,-49,-2,-2,-47,1,100.51,Chem - Petchem,Small Cap
@@ -593,7 +593,7 @@ EMAMILTD,23.3,52.7,-18,-2,-4,2,-2,9,2,-22,-5,-1,-7,0,407.2,Cons Staples - FMCG H
 EMAMIPAP,15.8,15.8,-18,2,2,-1,2,-16,3,-49,-1,-3,-28,3,112.62,Paper & Pkg - Paper,Small Cap
 EMAMIREAL,27.6,83.3,-9,-9,-2,1,-7,4,-15,-9,-2,-5,-1,0,67.95,Real Estate - Developers,Small Cap
 EMBDL,34.1,82.2,-7,-6,-2,-4,-4,-2,-2,-49,-1,-5,-80,0,48.12,Real Estate - Developers,Small Cap
-EMCURE,7.3,7.3,-20,1,-1,2,-3,-1,6,-31,-5,-1,8,3,2229.0,Healthcare - Pharma Dom Fmtn,Small Cap
+EMCURE,8.0,8.0,-20,-3,-1,2,-3,-1,6,-31,-5,-1,8,3,2211.4,Healthcare - Pharma Dom Fmtn,Small Cap
 EMIL,39.7,51.1,-6,-4,-2,-2,-3,-12,-2,-49,-1,-3,-49,2,128.14,Cap Goods - Industrial Mchny,Small Cap
 EMKAY,20.4,40.1,-20,-5,-1,-2,-2,-1,-2,-40,-1,-3,-1,1,245.4,Financials - Broking & Wlth,Small Cap
 EMMBI,35.2,74.5,-20,-4,-7,-3,-15,-14,-3,-48,-4,-5,-57,0,66.76,Chem - Plastics & Rubber,Small Cap
@@ -783,7 +783,7 @@ GULFPETRO,16.9,41.9,-14,-1,-2,9,-8,-16,9,-14,-2,-3,-4,0,60.41,Energy - Lubricant
 GULPOLY,39.8,61.3,-17,-17,-6,-4,-13,-3,-3,-30,-5,-4,-24,1,137.04,Chem - Surfactants,Small Cap
 GVPIL,48.8,54.4,-18,-1,-4,-5,2,-27,-5,-49,-4,-5,-52,1,494.2,Cap Goods - Elec Equip,Small Cap
 GVT,,,,,,,,,,,,,,,,,
-GVT&D,24.2,29.9,-20,-1,-4,-1,-6,-1,-6,-20,-4,-5,-12,4,3960.0,Power - Equipment,Mid Cap
+GVT&D,26.2,31.8,-20,-1,-4,-1,-6,-1,-6,-20,-4,-5,-12,4,3854.7,Power - Equipment,Mid Cap
 GYFTR,,18.0,-11,-10,-4,2,-10,-1,,-27,-5,-1,-5,0,191.89,Media - Consumer Internet,Small Cap
 HALDER,6.0,6.0,-12,-4,10,2,-5,9,,-12,-3,0,39,0,372.15,Cons Staples - Poultry & Seafood,Small Cap
 HALDYNGL,,6.1,-3,1,8,1,5,,,-3,-1,1,24,0,169.09,Paper & Pkg - Rigid,Small Cap
@@ -922,7 +922,7 @@ INDOBORAX,28.6,28.6,-13,-4,-1,-3,-4,2,-2,-49,-2,-3,13,6,387.3,Chem - Perf & Indl
 INDOCO,14.2,53.4,-1,2,2,1,2,6,7,-1,-1,-3,2,2,246.89,Healthcare - Pharma Dom Fmtn,Small Cap
 INDOFARM,53.4,64.3,-17,-1,-7,-4,-15,-7,,-47,-4,-4,-94,0,104.62,Auto - OEM PV & Trac,Small Cap
 INDOKEM,,41.2,-17,-5,-7,-2,6,,,-46,-5,-1,-38,0,452.95,Chem - Dyes & Pigments,Small Cap
-INDOMIM,,7.9,-7,-3,9,6,-3,,,-7,-2,0,39,0,1510.0,Cap Goods - Machine Tools,Mid Cap
+INDOMIM,,8.3,-7,-3,9,6,-3,,,-7,-2,0,39,0,1502.2,Cap Goods - Machine Tools,Mid Cap
 INDORAMA,32.9,32.9,-18,-9,-2,1,-9,-11,6,-47,-2,-3,-8,3,75.39,Chem - Petchem,Small Cap
 INDOSTAR,40.2,71.3,-16,-5,-6,-5,-5,-1,-3,-30,-1,-3,-27,0,174.49,Financials - NBFC Diversified,Small Cap
 INDOTECH,42.6,42.6,-18,3,1,-3,3,1,-2,-41,-4,-3,-71,2,2311.3,Cap Goods - Elec Equip,Small Cap
@@ -942,7 +942,7 @@ INNOVACAP,27.5,27.5,-14,3,1,-2,3,-13,-1,-29,-3,-2,-26,2,981.45,Healthcare - Phar
 INNOVANA,47.8,70.7,-15,-14,-7,-15,-19,-6,-11,-29,-4,-5,-91,4,234.7,IT - Software & SaaS,Small Cap
 INNOVISION,,56.6,-19,-8,-6,-10,-8,-1,,-31,-5,-5,-23,0,204.02,Biz Svcs - Staffing,Small Cap
 INOXGREEN,42.5,55.5,0,6,4,-6,6,4,-12,-49,0,-5,5,6,124.13,Power - Renewables Gen,Small Cap
-INOXINDIA,6.1,6.1,-4,-1,8,2,-3,6,10,-4,-1,0,29,8,2615.0,Cap Goods - Process Equip,Small Cap
+INOXINDIA,6.1,6.1,-4,-1,8,2,-3,6,10,-4,-1,0,29,8,2613.2,Cap Goods - Process Equip,Small Cap
 INOXWIND,58.2,79.4,19,3,1,-8,3,1,-15,-32,-5,-5,-61,2,53.9,Power - Equipment,Small Cap
 INSECTICID,32.3,52.8,-20,-3,-4,-7,-2,-1,-15,-49,-5,-5,-14,1,517.8,Chem - Agrochemicals,Small Cap
 INSPIRISYS,38.7,58.0,-11,-5,-3,-7,-9,-2,-5,-34,-2,-5,-9,4,80.96,IT - Services Mid & Sml,Small Cap
@@ -1061,7 +1061,7 @@ KANOHAR,,23.0,-17,3,-4,4,2,,,-28,-4,-1,-12,0,930.4,Cap Goods - Elec Equip,Small 
 KANORICHEM,26.9,32.0,-17,2,1,-2,2,-13,9,-48,-5,-2,-28,1,150.61,Chem - Perf & Indl,Small Cap
 KANPRPLA,29.0,29.0,-17,-5,-6,-1,-27,-7,-1,-28,-5,-3,-24,3,200.95,Paper & Pkg - Flexible,Small Cap
 KANSAINER,26.7,60.9,-20,-7,-5,-1,-6,-2,2,-31,-5,-5,-16,1,177.32,Build Mat - Paints,Mid Cap
-KAPSTON,81.2,63.6,-12,-3,-2,-2,-3,-16,-3,-48,-2,-3,-60,6,116.0,Biz Svcs - Staffing,Small Cap
+KAPSTON,81.2,63.8,-12,-3,-2,-2,-3,-16,-3,-48,-2,-3,-60,6,115.55,Biz Svcs - Staffing,Small Cap
 KARAMTARA,,20.4,-16,-1,-3,1,-13,,,-16,-3,-3,-9,0,353.25,Cap Goods - Elec Equip,Small Cap
 KARMAENG,37.1,67.3,-7,-1,-5,-8,-5,-1,-15,-48,-5,-5,-18,1,33.19,Power - Renewables Gen,Small Cap
 KARURVYSYA,21.1,21.1,-14,-5,-5,-1,-5,-5,-1,-27,-5,-2,-18,4,313.8,Financials - Pvt Bank Mid & Sml,Small Cap
@@ -1086,8 +1086,8 @@ KHAITANLTD,28.1,28.1,-6,-5,-5,-1,-2,-15,-1,-45,-5,-2,-21,6,128.0,Diversified - I
 KHANDSE,32.0,64.3,-20,-1,-7,-3,3,-4,6,-32,-4,-5,-20,1,15.99,Financials - Broking,Small Cap
 KICL,26.6,48.1,-19,-12,-3,-4,-11,-2,-4,-41,-2,-4,-8,2,4270.2,Financials - Holding Comp,Small Cap
 KILITCH,30.4,30.4,-20,-7,-4,-1,-24,-6,4,-27,-4,-1,-16,4,186.34,Healthcare - Pharma Dom Fmtn,Small Cap
-KIMS,10.4,10.4,-20,2,-4,2,2,8,-4,-26,-5,-5,1,8,769.0,Healthcare - Hospitals,Small Cap
-KINGFA,20.0,20.0,-11,-6,-9,-1,-6,-11,-1,-41,-4,-1,-35,5,5600.0,Chem - Plastics & Rubber,Small Cap
+KIMS,10.3,10.3,-20,2,-4,2,2,8,-4,-26,-5,-5,1,8,770.05,Healthcare - Hospitals,Small Cap
+KINGFA,19.8,19.8,-11,-6,-9,-1,-6,-11,-1,-41,-4,-1,-35,5,5610.5,Chem - Plastics & Rubber,Small Cap
 KIOCL,25.8,50.9,-18,2,-1,-4,2,2,-4,-31,-1,-5,-45,2,311.25,Metals - Mining,Small Cap
 KIRANVYPAR,,10.1,-4,-1,3,2,6,,,-4,-1,-3,5,0,204.96,Financials - Holding Comp,Small Cap
 KIRIINDUS,39.8,39.8,-17,-1,-8,-1,3,-12,4,-38,-4,-1,-35,3,468.6,Chem - Dyes & Pigments,Small Cap
@@ -1126,7 +1126,7 @@ KPRMILL,3.3,11.1,-6,-1,-1,2,-8,9,7,-6,-2,0,38,5,1235.0,Textiles - Apparel,Mid Ca
 KRBL,19.0,45.7,-15,1,-5,2,-23,-3,2,-29,-5,-4,-12,0,366.55,Cons Staples - Food Products,Small Cap
 KREBSBIO,24.6,75.9,-13,-1,-4,-2,-5,-4,-2,-42,-4,-5,-13,2,55.03,Healthcare - Pharma API,Small Cap
 KRISHIVAL,23.0,31.8,-7,1,-1,-3,-2,1,-3,-44,-5,-3,-4,4,346.25,Cons Staples - Food Products,Small Cap
-KRISHNADEF,13.5,13.5,-5,-4,-1,3,-4,13,1,-5,-3,0,59,8,1409.0,Cap Goods - Defence & Aero,Small Cap
+KRISHNADEF,13.9,13.9,-5,-4,-1,3,-4,13,1,-5,-3,0,59,8,1402.9,Cap Goods - Defence & Aero,Small Cap
 KRISHNAGVK,34.2,45.8,-19,-13,-7,-4,-17,-4,-13,-31,-5,-4,-27,4,286.3,Cons Disc - Hotels,Small Cap
 KRITI,51.1,83.7,-13,-2,-20,-8,-2,-19,-15,-47,-5,-5,-91,2,44.05,Build Mat - Pipes,Small Cap
 KRITINUT,37.3,62.8,-13,-8,-3,-7,-8,-2,-3,-34,-3,-3,-6,4,62.01,Cons Staples - Edible Oils,Small Cap
@@ -1139,7 +1139,7 @@ KRYSTAL,16.6,43.1,-19,-2,-1,-3,-1,-1,-3,-31,-4,-3,4,0,581.55,Biz Svcs - Staffing
 KSB,38.8,42.2,-12,-11,-13,-5,-11,-13,-5,-49,-5,-5,-54,4,613.15,Cap Goods - Pumps & Valves,Small Cap
 KSCL,20.2,50.8,0,4,2,1,3,8,-15,0,0,-5,3,4,788.15,Agri - Seeds & Inputs,Small Cap
 KSE,,30.2,-18,1,-14,-4,1,,,-40,-5,-4,-86,0,143.19,Cons Staples - Poultry & Seafood,Small Cap
-KSHINTL,6.9,6.9,-3,-1,2,10,6,5,,-3,-1,0,37,5,1115.5,Cap Goods - Cables & Wires,Small Cap
+KSHINTL,6.6,6.6,-3,-1,2,10,6,5,,-3,-1,0,37,5,1118.6,Cap Goods - Cables & Wires,Small Cap
 KSL,27.2,41.2,-16,-13,-7,-3,-12,-11,-2,-30,-4,-2,-46,2,751.45,Metals - Steel Integrated,Small Cap
 KSOLVES,46.2,74.4,-12,-11,-3,-5,-9,-23,-3,-47,-5,-5,-106,4,187.71,IT - Services Mid & Sml,Small Cap
 KSR,41.0,41.0,-18,-2,-14,-2,-1,-11,,-47,-5,-2,-50,5,28.81,Cons Disc - Footwear,Small Cap
@@ -1206,7 +1206,7 @@ M,,,,,,,,,,,,,,,,,
 M&M,10.1,10.1,-9,-2,-1,2,-2,9,1,-24,-5,-1,35,6,3452.0,Auto - PV/Trucks,Large Cap
 M&MFIN,37.4,37.4,-18,1,-5,-4,-9,-18,-4,-22,-5,-4,-80,2,259.65,Financials - NBFC,Mid Cap
 MAANALU,48.7,67.3,-18,-4,-4,-8,6,-3,-11,-34,-4,-3,-16,4,84.73,Metals - Aluminium,Small Cap
-MACPOWER,14.7,14.7,-14,-7,-1,7,-13,-1,7,-14,-3,0,22,6,2360.0,Cap Goods - Machine Tools,Small Cap
+MACPOWER,15.4,15.4,-14,-7,-1,7,-13,-1,7,-14,-3,0,22,6,2341.4,Cap Goods - Machine Tools,Small Cap
 MADHAV,24.2,63.7,-19,2,-5,-8,-5,8,-8,-29,-5,-5,-8,0,33.34,Build Mat - Stone & Quartz,Small Cap
 MADRASFERT,31.6,56.3,-16,-4,-2,1,-4,8,1,-16,-1,-5,-1,2,58.5,Chem - Fertilizers,Small Cap
 MAFATIND,,29.0,-18,3,-2,1,-11,8,,-18,-2,-5,-5,0,111.98,Textiles - Fabrics,Small Cap
@@ -1251,7 +1251,7 @@ MAPMYINDIA,53.8,70.7,-19,3,1,-4,7,1,-15,-49,-5,-4,-27,2,804.65,IT - Software & S
 MARALOVER,22.9,61.6,-17,1,-7,-2,1,-7,8,-34,-5,-5,-28,1,53.1,Textiles - Yarn & Spinning,Small Cap
 MARATHON,28.2,48.2,-19,-5,-4,2,-18,-1,2,-19,-4,-1,-4,2,398.6,Real Estate - Developers,Small Cap
 MARICO,1.4,1.4,-5,2,9,2,-4,9,1,-5,-2,0,37,7,958.4,Cons Staples - FMCG HPC,Large Cap
-MARINE,20.2,20.2,-15,-4,-2,9,-10,-2,9,-15,-2,-3,-4,7,397.8,Cap Goods - Elec Equip,Small Cap
+MARINE,20.5,20.5,-15,-4,-2,9,-10,-2,9,-15,-2,-3,-4,7,395.9,Cap Goods - Elec Equip,Small Cap
 MARKOLINES,10.4,10.4,0,6,4,-4,6,2,,-47,0,-5,5,5,171.79,Infra - Civil & Roads,Small Cap
 MARKSANS,20.3,22.0,-5,-1,-2,-2,-1,-14,-1,-30,-1,-3,-28,3,279.65,Healthcare - Pharma US Gen,Small Cap
 MARSONS,,50.2,-6,-4,-2,4,-4,-2,,-6,-2,-1,-2,0,106.52,Cap Goods - Elec Equip,Small Cap
@@ -1275,13 +1275,13 @@ MCCHRLS-B,,24.4,-16,-2,2,-4,14,,,-39,-5,-3,-47,0,603.95,Cons Disc - Hotels,Small
 MCL,49.9,66.6,-15,-16,-4,-3,-13,-3,-11,-48,-3,-2,-26,2,46.73,Metals - Copper & Base Mtl,Small Cap
 MCLEODRUSS,54.7,86.6,-20,-5,-7,-7,-5,-6,-7,-47,-5,-5,-40,0,33.41,Cons Staples - Tea & Coffee,Small Cap
 MCLOUD,39.9,80.3,-9,-8,-2,-5,-7,-2,,-31,-2,-5,-30,0,20.76,IT - Services Mid & Sml,Small Cap
-MEDANTA,2.4,2.4,-7,5,9,2,5,8,2,-7,-1,2,38,8,1605.3,Healthcare - Hospitals,Small Cap
+MEDANTA,3.0,3.0,-7,5,9,2,5,8,2,-7,-1,2,38,8,1596.2,Healthcare - Hospitals,Small Cap
 MEDIASSIST,48.4,66.1,-18,-18,-8,-7,-17,-20,-12,-48,-5,-5,-94,0,242.45,Financials - Insurance Genl,Small Cap
 MEDICAMEQ,40.4,80.2,-16,-5,-6,-2,1,-11,4,-27,-5,-3,-22,0,242.25,Healthcare - Pharma Dom Fmtn,Small Cap
 MEDICAPQ,,45.5,-12,-4,-3,-3,-10,,,-42,-3,-2,-62,0,20.06,Healthcare - Pharma Pkg,Small Cap
 MEDICO,70.8,84.3,-18,-2,-20,-4,6,-18,-4,-41,-5,-4,-86,2,15.86,Healthcare - Pharma,Small Cap
 MEDPLUS,31.7,54.0,-9,1,-2,-7,-8,8,-7,-9,-3,-5,-2,0,618.0,Cons Disc - Retail Specialty,Small Cap
-MEESHO,1.6,1.6,-15,2,9,9,2,8,,-15,0,0,37,5,273.9,Media - Consumer Internet,Mid Cap
+MEESHO,1.5,1.5,-15,2,9,9,2,8,,-15,0,0,37,5,274.35,Media - Consumer Internet,Mid Cap
 MEGASTAR,23.6,26.1,-14,-8,-2,2,-12,-1,-5,-14,-4,-5,-3,2,299.4,Cons Staples - Food Products,Small Cap
 MEIL,46.4,64.2,-14,-10,-3,-6,-8,-3,,-49,-2,-5,-45,0,205.51,Cap Goods - Elec Equip,Small Cap
 MENNPIS,,11.1,-5,-1,9,1,-4,,,-5,-2,2,33,0,76.29,Auto - Ancs Powertrain,Small Cap
@@ -1381,7 +1381,7 @@ NAUKRI,17.3,37.0,-12,-7,-2,-3,-7,-2,5,-12,-2,-3,-2,5,1149.7,Media - Consumer Int
 NAVA,22.0,29.2,-12,2,-5,-8,1,-2,-8,-30,-5,-5,-9,4,523.55,Power - Generation,Small Cap
 NAVKARCORP,35.0,68.2,-13,-11,-2,-5,-11,8,-15,-13,-2,-5,-4,0,78.61,Logistics - Rail & Whsg,Small Cap
 NAVNETEDUL,24.8,35.5,-3,-1,3,-7,9,3,-5,-35,-1,-5,5,0,124.77,Cons Disc - Education & Edtech,Small Cap
-NAZARA,14.3,14.3,-6,-2,-6,-1,7,-6,7,-30,-5,-1,-24,2,373.0,Media - Films & Gaming,Small Cap
+NAZARA,14.5,14.5,-6,-2,-6,-1,7,-6,7,-30,-5,-1,-24,2,372.1,Media - Films & Gaming,Small Cap
 NBCC,42.9,49.2,-19,-1,-6,-6,-1,-2,-12,-32,-5,-5,-20,2,71.02,Infra - Civil & Roads,Small Cap
 NBIFIN,25.9,55.7,-17,1,-3,-4,-13,6,-4,-17,-4,-5,-8,2,1817.0,Financials - Holding Comp,Small Cap
 NCC,32.2,69.0,-20,-18,-5,-8,-25,-3,-15,-31,-5,-3,-16,2,112.93,Infra - Civil & Roads,Small Cap
@@ -1438,7 +1438,7 @@ NOVAAGRI,50.9,78.4,-14,-13,-6,-7,-13,-2,-12,-31,-5,-4,-13,0,20.31,Agri - Seeds &
 NOVARTIND,,41.8,-17,6,2,-2,6,1,,-46,-4,-2,-46,4,1505.6,Healthcare - Pharma,Small Cap
 NPST,11.6,52.2,-12,2,-3,7,2,-3,7,-47,-4,-1,-9,5,1708.8,Financials - Fintech,Small Cap
 NRAIL,15.5,15.5,-2,7,3,6,7,2,5,-49,-1,1,5,2,704.5,Paper & Pkg - Paper,Small Cap
-NRBBEARING,9.3,9.3,-9,-1,5,1,-7,4,9,-9,-2,-3,21,3,508.05,Cap Goods - Bearings,Small Cap
+NRBBEARING,9.1,9.1,-9,-1,5,1,-7,4,9,-9,-2,-3,21,3,508.85,Cap Goods - Bearings,Small Cap
 NRL,5.4,5.4,-9,1,9,9,-6,3,8,-9,-1,0,108,4,207.12,Metals - Recycling,Small Cap
 NSIL,26.5,51.2,-18,-1,2,-4,5,5,-15,-45,-3,-4,-1,4,4866.0,Financials - Holding Comp,Small Cap
 NSLNISP,30.2,53.2,-18,-18,-7,-4,-17,-7,-3,-31,-5,-4,-27,0,34.5,Metals - Steel Integrated,Small Cap
@@ -1508,8 +1508,8 @@ PANSARI,42.5,42.5,-9,-4,-3,-4,-7,-2,-12,-29,-3,-4,-4,4,223.45,Real Estate - Deve
 PAR,43.7,70.9,-12,1,-3,-3,-11,-13,6,-39,-5,-2,-11,4,101.41,Healthcare - Pharma API,Small Cap
 PARACABLES,26.1,52.1,-17,1,-7,-1,-5,-6,9,-34,-4,-5,-25,2,55.92,Cap Goods - Cables & Wires,Small Cap
 PARADEEP,12.4,37.2,-5,-5,-1,1,-4,3,1,-5,-1,-3,10,6,147.15,Chem - Fertilizers,Small Cap
-PARAGMILK,15.7,15.7,-7,-6,-1,5,-6,-1,4,-7,-2,0,37,1,340.5,Cons Staples - Dairy,Small Cap
-PARAS,11.1,11.1,-5,-3,8,2,-3,5,9,-5,-1,3,22,3,1478.0,Cap Goods - Defence & Aero,Small Cap
+PARAGMILK,16.4,16.4,-7,-6,-1,5,-6,-1,4,-7,-2,0,37,1,337.65,Cons Staples - Dairy,Small Cap
+PARAS,11.6,11.6,-5,-3,8,2,-3,5,9,-5,-1,3,22,3,1470.0,Cap Goods - Defence & Aero,Small Cap
 PARIN,17.8,17.8,-14,1,-1,-3,1,-13,-10,-47,-5,-2,-57,7,648.55,Cons Disc - Home & Furn,Small Cap
 PARKHOSPS,23.4,23.4,-18,2,1,-4,2,1,,-32,-5,-5,-26,5,233.73,Healthcare - Hospitals,Small Cap
 PARKHOTELS,26.6,57.0,-19,-4,-2,-5,6,9,-3,-47,-1,-4,-25,0,101.0,Cons Disc - Hotels,Small Cap
@@ -1625,7 +1625,7 @@ QUESS,18.7,75.7,-11,-6,-3,-3,-10,-3,8,-31,-2,-3,-9,0,316.05,Biz Svcs - Staffing,
 QUICKHEAL,29.3,71.7,-5,-3,-1,1,-3,5,1,-5,-2,4,14,2,233.39,IT - Software & SaaS,Small Cap
 QUINT,,5.2,-4,-2,10,5,-5,,,-4,-2,0,78,0,85.28,Media - Print & Pub,Small Cap
 RACE,34.7,78.8,-19,-5,-7,-2,-5,-6,-2,-48,-5,-2,-29,2,97.34,Trading - Diversified,Small Cap
-RACLGEAR,17.3,17.3,-11,-10,-2,2,-13,-1,1,-11,-2,-1,-2,7,1675.0,Auto - Ancs Components,Small Cap
+RACLGEAR,17.4,17.4,-11,-10,-2,2,-13,-1,1,-11,-2,-1,-2,7,1672.6,Auto - Ancs Components,Small Cap
 RADHIKAJWE,43.2,64.8,-12,-4,-7,-3,-1,-15,-2,-46,-4,-4,-62,4,55.4,Cons Disc - Gems & Jewellery,Small Cap
 RADIANTCMS,43.3,74.5,-15,-1,-7,-7,-1,-4,-2,-49,-3,-3,-27,0,29.74,Biz Svcs - BFSI & eGov,Small Cap
 RADICO,12.0,12.0,-19,-1,-3,2,-13,-3,2,-19,-5,-1,-9,7,4229.4,Cons Staples - Alcohol,Mid Cap
@@ -1814,7 +1814,7 @@ SGMART,36.0,36.0,-20,1,-5,-1,1,-5,,-24,-5,-1,-18,5,802.5,Trading - Diversified,S
 SGRL,,12.4,-4,-2,5,1,-2,,,-4,-2,2,20,0,805.15,Chem - Agro & Pharma Int,Small Cap
 SHADOWFAX,8.3,8.3,-6,-5,-1,11,-5,-2,,-6,-2,-1,68,0,312.6,Logistics - Express,Small Cap
 SHAHALLOYS,44.3,51.8,-12,-5,-2,-3,-5,-14,-2,-49,-5,-4,-60,5,65.13,Metals - Steel Stainless,Small Cap
-SHAILY,3.3,3.3,-3,2,9,2,24,6,2,-3,-1,0,24,8,3815.0,Chem - Plastics & Rubber,Small Cap
+SHAILY,3.6,3.6,-3,2,9,2,24,6,2,-3,-1,0,24,8,3803.9,Chem - Plastics & Rubber,Small Cap
 SHAKTIPUMP,54.7,75.2,-16,-1,-3,-6,3,5,-15,-49,-3,-5,-118,3,344.1,Cap Goods - Pumps & Valves,Small Cap
 SHALBY,38.1,62.3,-16,-1,-2,-6,-12,7,-14,-16,-4,-5,-3,1,128.15,Healthcare - Hospitals,Small Cap
 SHALPAINTS,27.2,49.9,-4,-4,-2,6,-4,-1,9,-4,-1,-1,33,1,115.52,Build Mat - Paints,Small Cap
@@ -2010,7 +2010,7 @@ SWIGGY,46.4,65.8,-7,1,4,-4,-3,4,-2,-47,-2,-5,11,0,211.0,Media - Consumer Interne
 SWSOLAR,42.5,82.2,-17,-4,-3,-5,-4,-1,-3,-48,-4,-5,-9,4,147.56,Power - Green,Small Cap
 SYMBIOTEC,,3.9,-5,2,14,3,2,,,-5,-1,0,59,0,1761.6,Healthcare - Pharma CDMO,Small Cap
 SYMPHONY,47.8,77.1,-20,-2,-5,-8,-2,8,-15,-25,-5,-4,-18,0,506.1,Cons Disc - AC,Small Cap
-SYNCOMF,7.0,7.0,-4,2,7,5,-3,5,5,-4,-1,1,29,6,30.31,Healthcare - Pharma Dom Fmtn,Small Cap
+SYNCOMF,7.3,7.3,-4,2,7,5,-3,5,5,-4,-1,1,29,6,30.23,Healthcare - Pharma Dom Fmtn,Small Cap
 SYNGENE,34.4,53.6,-14,3,1,2,2,12,2,-14,-5,-1,1,5,445.65,Healthcare - Pharma CDMO,Mid Cap
 SYSTMTXC,33.4,45.0,4,8,5,4,8,5,,4,0,0,68,0,97.85,Financials - Broking & Wlth,Small Cap
 TAALTECH,,35.1,-17,-4,-3,-2,-10,,,-36,-3,-3,-49,0,801.4,IT - ER&D,Small Cap
@@ -2142,7 +2142,7 @@ UNICHEMLAB,26.1,45.8,-6,-4,-1,1,-1,3,7,-6,-2,-3,7,2,507.9,Healthcare - Pharma US
 UNIDT,44.4,75.0,-9,-4,-2,-3,-4,-1,-2,-49,-1,-4,-53,1,151.1,Energy - Oilfield Svcs,Small Cap
 UNIECOM,41.5,70.7,-14,-1,-3,-14,-12,-2,-1,-14,-4,-3,-10,0,77.48,IT - Software & SaaS,Small Cap
 UNIENTER,35.3,49.7,-10,-5,-2,2,-14,9,2,-10,-2,-1,-2,4,98.31,Trading - Diversified,Small Cap
-UNIONBANK,9.9,9.9,-20,2,-3,5,1,-2,2,-26,-5,-1,-9,2,197.95,Financials - PSU Bank,Mid Cap
+UNIONBANK,9.7,9.7,-20,2,-3,5,1,-2,2,-26,-5,-1,-9,2,198.46,Financials - PSU Bank,Mid Cap
 UNIPARTS,28.9,28.9,-15,-2,-4,-3,-12,-16,-2,-35,-3,-3,-12,4,651.4,Auto - Ancs Components,Small Cap
 UNITDSPR,14.8,21.6,-13,-5,-4,-1,-20,-2,-1,-22,-4,-5,-8,3,1332.2,Cons Staples - Alcohol,Large Cap
 UNITECH,41.4,80.5,-20,-12,-3,2,-12,-2,-15,-20,-4,-5,-7,0,3.86,Infra - Construction,Small Cap
@@ -2257,7 +2257,7 @@ WELSPLSOL,,33.8,-13,1,-3,-3,1,,,-49,-4,-2,-58,0,41.01,Metals - Steel Stainless,S
 WENDT,29.6,64.5,-20,-18,-7,-3,-27,-14,-1,-49,-5,-5,-58,4,6405.5,Engineering,Small Cap
 WESTLIFE,20.0,43.5,-13,1,-6,7,-9,-6,7,-25,-5,-1,-18,5,579.15,Cons Disc - QSR,Small Cap
 WEWIN,28.4,63.8,-18,-3,-11,-2,-3,-10,-2,-49,-5,-2,-42,3,41.5,Biz Svcs - Diversified,Small Cap
-WEWORK,21.3,21.3,-16,-1,-3,-1,-12,-2,,-16,-2,-4,-7,5,625.4,Real Estate - Comm & REITs,Small Cap
+WEWORK,21.2,21.2,-16,-1,-3,-1,-12,-2,,-16,-2,-4,-7,5,625.85,Real Estate - Comm & REITs,Small Cap
 WHBRADY,,15.8,-13,2,1,2,2,,,-13,-2,-1,17,0,496.85,Trading - Diversified,Small Cap
 WHEELS,16.2,16.2,-13,-3,-3,4,-4,-10,15,-47,-3,-1,-12,1,2135.1,Auto - Ancs Components,Small Cap
 WHIRLPOOL,26.0,73.3,-9,-9,-3,-2,-8,-6,-1,-47,-5,-3,-9,2,743.35,Cons Disc - White Goods,Mid Cap
