@@ -28,13 +28,14 @@ const HEADER_LABELS_NSEBO = {
 // ── Hardcoded entry-quality filter ──────────────────────────────────────────
 // Only symbols passing ALL conditions are shown in the table.
 const NSEBO_FILTER = {
-  DD_ATH: r => parseFloat(r.DD_ATH) <= 15,
-  D9x21_GT: r => parseFloat(r.D9x21) >= 0,
-  D9x21_LT: r => parseFloat(r.D9x21) <= 5,
+  DD_ATH: r => parseFloat(r.DD_ATH) <= 10,
+  // D9x21_GT: r => parseFloat(r.D9x21) >= 0,
+  // D9x21_LT: r => parseFloat(r.D9x21) <= 5,
+  F_BO: r => parseFloat(r.F_BO) >= 1,
 };
 
 let rawNseBo = [];
-let nseboSortState = { col: "D9x21", asc: true };
+let nseboSortState = { col: "F_BO", asc: false };
 let nseboColWidths = {};
 
 function toNumberNseBo(value) {
